@@ -1,6 +1,479 @@
 {
- "updated_at": "2026-11-28T04:46:43.871Z",
+ "updated_at": "2026-11-29T03:47:42.203Z",
  "items": [
+  {
+   "id": "d20261129-ci24t",
+   "created_at": "2026-11-29T03:47:42.190Z",
+   "source": "auto",
+   "title": "长沙气温将大幅回暖或创破纪录高点",
+   "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739473.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-11-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "11月底至12月初，江南多地最高气温将冲上25℃，长沙等地可能暖到破纪录。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "【我国大部地区持续偏暖 新疆北部仍多降雪】冷空气频繁来袭，但总体不会改变我国大部偏暖格局，11月底至12月初江南多地最高",
+       "ref": "N50"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739473.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
+       "ref": "N56"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "未来几天长江中下游以北地区气温快速反弹，中东部大部保持晴朗干燥天气。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "【中东部晴朗干燥格局持续 本月底至下月初迎大回暖】今天（11月28日），冷空气继续影响我国，东北等地有明显降温。明后两天",
+       "ref": "N217"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙近期气温将回暖至25℃且晴朗干燥，适合户外活动",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住在长沙，11月底至12月初当地气温将明显回暖并保持晴朗。",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-11-29T03:47:42.190Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261129-04zkp",
+   "created_at": "2026-11-29T03:47:42.190Z",
+   "source": "auto",
+   "title": "后续：电视开机广告新规落地实测进展",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "11月27日有线电视与IPTV开机禁用广告新规生效后，湖南移动等部分IPTV实测开机可直达直播画面。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "【实测有线广播电视新规落地：江苏广电开机带公益广告页面，可直达全屏直播】11月27日，有线广播电视、交互式网络电视运营服",
+       "ref": "N68"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "部分互联网电视品牌客服表示其电视产品开机仍有广告，但可由客服协助关闭。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "【实测三家品牌电视开机仍有广告，小米：我们属于互联网电视，但可协助关闭】有线电视与IPTV管理规定11月27日起施行，要",
+       "ref": "N169"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南移动等IPTV开机广告禁用新规落地实测生效",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你生活在长沙，家中若使用湖南移动IPTV，开机电视广告体验将得到改善。",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-11-29T03:47:42.190Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261129-cppfu",
+   "created_at": "2026-11-29T03:47:42.190Z",
+   "source": "auto",
+   "title": "农业部提醒防范今冬阶段性雨雪冰冻风险",
+   "url": "https://wallstreetcn.com/livenews/3207370",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-11-28",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "受超强厄尔尼诺影响，今年冬季我国气温总体偏高但寒潮频次偏多，冷暖起伏大。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3207370",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管理有序展开。受超强厄尔尼诺影响，今年冬季我国气温总体偏高、",
+       "ref": "N114"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "【农业农村部：加强小麦冬春田管 全力夯实明年夏粮生产基础】从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管",
+       "ref": "N116"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "农业农村部已发布应对通知，指出今冬阶段性低温雨雪冰冻风险突出。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3207370",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管理有序展开。受超强厄尔尼诺影响，今年冬季我国气温总体偏高、",
+       "ref": "N114"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "【农业农村部：加强小麦冬春田管 全力夯实明年夏粮生产基础】从农业农村部了解到，当前全国冬小麦播种进入扫尾阶段，冬前田间管",
+       "ref": "N116"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "今冬气温起伏大且雨雪冰冻风险高，需注意长途出行安全",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你周末常长途开车去常德澧县和石门钓鱼，今冬阶段性雨雪冰冻风险可能影响道路通行与出行安全。",
+   "profile_refs": [
+    "long_trip",
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "今冬寒潮频次偏多且阶段性低温雨雪冰冻风险突出（依据0、1）",
+      "direct": "前往常德等地的长途高速公路可能出现结冰或恶劣天气",
+      "intermediate": "长途驾驶风险增加，混动车型冬季电池续航亦受一定影响",
+      "user_effect": "增加你周末长途钓鱼出行的安全隐患与用车准备成本"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-11-29T03:47:42.190Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261129-x4goz",
+   "created_at": "2026-11-29T03:47:42.190Z",
+   "source": "auto",
+   "title": "国际原油期货价格27日收盘微跌",
+   "url": "https://wallstreetcn.com/livenews/3207254",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-11-28",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至11月27日收盘，纽约WTI原油期货下跌0.72%，收于每桶83.08美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "【国际油价27日微跌】截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格下跌60美分，收于每桶83.08美元，跌幅为",
+       "ref": "N252"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收报83.08美元/桶。NYMEX 1月天然气期货收报3.4910美元/百万英热单位。NYMEX 1",
+       "ref": "N264"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3207254",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收跌0.60美元，跌幅0.72%，报83.08美元/桶。 布伦特1月原油期货收跌1.13美元，跌幅1",
+       "ref": "N265"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "伦敦布伦特原油期货27日收盘下跌1.17%，收于每桶95.44美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "【国际油价27日微跌】截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格下跌60美分，收于每桶83.08美元，跌幅为",
+       "ref": "N252"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3207254",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收跌0.60美元，跌幅0.72%，报83.08美元/桶。 布伦特1月原油期货收跌1.13美元，跌幅1",
+       "ref": "N265"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油期货价格收盘微跌，对油价影响极小",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你拥有混动车辆，国际油价微幅下跌对国内成品油价格影响有限。",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-11-29T03:47:42.190Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261129-c2m2g",
+   "created_at": "2026-11-29T03:47:42.190Z",
+   "source": "auto",
+   "title": "深蓝汽车发布搭载华为智驾系统新车型",
+   "url": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahrch9368601.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-11-28",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "深蓝汽车在2026广州车展发布全新深蓝S07与L07 AI激光版。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahrch9368601.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "全新深蓝L07和S07广州车展发布：首批搭载华为引望星驰，限时14.99万元起",
+       "ref": "N157"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "两款新车首批搭载华为引望星驰辅助驾驶解决方案，限时售价14.99万元起。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/china/gncj/2026-11-28/doc-inkahrch9368601.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-11-28",
+       "stance": "支持",
+       "note": "全新深蓝L07和S07广州车展发布：首批搭载华为引望星驰，限时14.99万元起",
+       "ref": "N157"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "深蓝汽车发布新车型，搭载华为智驾系统",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你拥有混动车型，深蓝新车上市信息可作为新能源汽车市场行情参考。",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-11-29T03:47:42.190Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261129-jtk5v",
+   "created_at": "2026-11-29T03:47:42.190Z",
+   "source": "auto",
+   "title": "物流行业平台化转型报告发布",
+   "url": "https://wallstreetcn.com/livenews/3207388",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-11-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中国物流与采购联合会发布《2026物流平台与运力发展报告》，显示物流行业平台化转型意愿明显。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3207388",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "中国物流与采购联合会今天（29日）发布《2026物流平台与运力发展报告》。根据报告，物流行业平台化转型意愿较为明显，网络",
+       "ref": "N33"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "【中国物流与采购联合会：物流行业平台化转型意愿较为明显】中国物流与采购联合会今天（29日）发布《2026物流平台与运力发",
+       "ref": "N35"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "网络货运平台在运力筛选、在途监控及高价值电子产品运输等方面的数字化能力持续增强。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3207388",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "中国物流与采购联合会今天（29日）发布《2026物流平台与运力发展报告》。根据报告，物流行业平台化转型意愿较为明显，网络",
+       "ref": "N33"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-11-29",
+       "stance": "支持",
+       "note": "【中国物流与采购联合会：物流行业平台化转型意愿较为明显】中国物流与采购联合会今天（29日）发布《2026物流平台与运力发",
+       "ref": "N35"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "物流平台与运力报告发布，数字化监控能力提升",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司负责运营管理与流程改进，物流平台数字化进展可提供行业参考。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-11-29T03:47:42.190Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261128-tosog",
    "created_at": "2026-11-28T04:46:43.854Z",
