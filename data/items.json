@@ -1,6 +1,557 @@
 {
- "updated_at": "2026-12-01T11:56:11.012Z",
+ "updated_at": "2026-12-01T16:34:32.808Z",
  "items": [
+  {
+   "id": "d20261202-1tax2",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "国家能源局赴湖南调研能源新质生产力与防灾减灾",
+   "url": "https://wallstreetcn.com/livenews/3208662",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家能源局党组书记、局长王宏志带队于11月30日至12月1日赴湖南调研，与湖南省委省政府座谈，实地了解能源新质生产力培育和电网防灾减灾等工作。",
+     "kind": "事实",
+     "level": "A",
+     "note": "关乎湖南能源与电网防灾建设",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【湖南省政府与国家能源局举行工作会谈 谢卫江王宏志出席】12月1日，湖南省政府与国家能源局在长沙举行工作会谈，省委副书记",
+       "ref": "N122"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3208662",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "11月30日至12月1日，国家能源局党组书记、局长王宏志带队赴湖南调研。王宏志一行与湖南省委省政府进行座谈交流，实地调研",
+       "ref": "N222"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【国家能源局主要负责同志赴湖南调研能源新质生产力培育和电网防灾减灾等工作】11月30日至12月1日，国家能源局党组书记、",
+       "ref": "N236"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国家能源局赴湖南调研能源与电网防灾，长沙电网稳定性有望进一步提升",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你住在长沙，湖南电网防灾与能源建设关系到你的日常生活稳定性",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-9ciqm",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "交通运输部部署公路低温雨雪冰冻灾害防范应对",
+   "url": "https://wallstreetcn.com/livenews/3208604",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "交通运输部召开视频部署会，要求高度警醒并聚焦高速公路这一重中之重，切实做好公路领域低温雨雪冰冻灾害防范应对工作。",
+     "kind": "事实",
+     "level": "A",
+     "note": "长途出行及高速路况相关",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3208604",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "会议强调，要高度警醒，切实增强做好公路领域低温雨雪冰冻灾害防范应对工作的责任感和紧迫感，坚持人民至上、生命至上，牢固树立",
+       "ref": "N294"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【交通运输部召开全国公路领域低温雨雪冰冻灾害防范应对工作视频部署会】交通运输部召开全国公路领域低温雨雪冰冻灾害防范应对工",
+       "ref": "N307"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "交通运输部部署公路低温雨雪防范，你周末常跑的高速可能加强巡查",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你周末常去常德澧县和石门钓鱼，长途出行需关注高速公路恶劣天气应对",
+   "profile_refs": [
+    "city",
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "交通运输部部署公路低温雨雪冰冻灾害防范应对",
+      "direct": "高速公路管理部门将加强对低温雨雪天气的巡查与管控",
+      "intermediate": "你周末长途驾车行经的高速可能遇到限速或防滑提示",
+      "user_effect": "出行通行效率或受到一定影响"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-q6upl",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "沪农商行拟推进湖南地区村镇银行改革",
+   "url": "https://finance.sina.com.cn/jryx/bank/2026-12-01/doc-inkarxea9684267.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "沪农商行召开董事会审议并通过了关于推进湖南地区沪农商村镇银行改革的议案。",
+     "kind": "事实",
+     "level": "B",
+     "note": "湖南本地金融民生动态",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jryx/bank/2026-12-01/doc-inkarxea9684267.shtml",
+       "publisher": "金融一线",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "沪农商行拟推进湖南地区沪农商村镇银行改革",
+       "ref": "N109"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "",
+   "undetermined": {
+    "reason": "村镇银行改革属于宏观金融供给侧调整，对普通居民日常存款及个人财务无直接且紧密的传导路径",
+    "missing": "缺乏对本地村镇银行客户具体服务变化的影响路径数据"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-qdoxu",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "373项国家标准12月起正式实施",
+   "url": "https://wallstreetcn.com/livenews/3208687",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "自12月1日起，包括玩具材料中总铅含量测定、汽车软件质量与缺陷管理、儿童救生衣、客运枢纽服务等373项国家标准开始实施。",
+     "kind": "事实",
+     "level": "B",
+     "note": "新规与车生活及消费相关",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3208687",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "1日起，373项国家标准开始实施。其中，玩具及儿童用品材料中总铅含量测定、汽车软件质量与缺陷管理、儿童救生衣、客运枢纽服",
+       "ref": "N161"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "373项国家标准12月起实施，包含汽车软件质量与缺陷管理新规",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你开的是混动车，汽车软件相关国家标准的实施有助于保障车辆软件质量",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-64qt3",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "地震预警信息第三方播发服务新规施行",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中国地震局发布《地震预警信息第三方播发服务管理办法(试行)》，明确公益播发不得收费和广告营销。",
+     "kind": "事实",
+     "level": "B",
+     "note": "民生安全信息规范",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
+       "ref": "N53"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "地震预警信息第三方播发新规施行，公共灾害预警将更加规范免费",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在长沙生活，规范的地震预警播发关乎你的公众安全知情权",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-bdeys",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "腾讯拟于12月起大面积推广混元大模型",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "腾讯拟自12月1日起大面积推广混元HY4，非技术岗位外部大模型额度传压至总额度的10%，2027年起全体员工默认使用混元模型。",
+     "kind": "事实",
+     "level": "B",
+     "note": "企业运营管理与内部AI工具调整",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【腾讯要让全员用混元】市场消息称，腾讯拟自12月1日起大面积推广混元HY4，非技术岗位外部大模型额度传压至总额度的10%",
+       "ref": "N103"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "",
+   "undetermined": {
+    "reason": "新闻宣称腾讯拟大面积推广混元大模型，但未提供官方证实且具体业务单元的落地细节不足",
+    "missing": "缺乏腾讯内部各岗位具体推行时间表及非技术岗运营管理影响的确切依据"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-v6pc0",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "前程无忧发布2026企业AI应用调研报告",
+   "url": "https://wallstreetcn.com/livenews/3208677",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "前程无忧调研显示，中国企业AI普及率已达高位，近95%的企业已不同程度开启AI应用，但绝大多数企业仍处于应用的“浅水区”。",
+     "kind": "事实",
+     "level": "A",
+     "note": "职场与行业AI应用现状",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3208677",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "前程无忧的调研显示，中国企业AI普及率已达高位：尚未使用AI的企业仅占5.13%，近95%的企业已不同程度开启AI应用。",
+       "ref": "N180"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【前程无忧《2026企业AI应用概况调查》：近95%企业已引入AI，但深度应用不到三成】12月1日消息，前程无忧调研显示",
+       "ref": "N188"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "企业AI应用调研显示普及率高但处于浅水区，对你从事的运营管理项目有参考价值",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理与项目管理工作，行业AI应用现状可作为你流程改进的参考背景",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-413v0",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "京东JoyAI智能分身开启邀请制公测",
+   "url": "https://wallstreetcn.com/livenews/3208611",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "京东旗下能办事的AI分身—JoyAI近日开启邀请制公测，基于京东服务生态为用户处理各种日常生活事务。",
+     "kind": "事实",
+     "level": "A",
+     "note": "个人消费与办公AI工具动态",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3208611",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "据京东黑板报，近日，京东旗下能办事的AI分身—JoyAI开启邀请制公测。它基于京东服务生态，靠“说了就办”、“主动跟进”",
+       "ref": "N280"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【京东JoyAI开启邀请制公测】据京东黑板报，近日，京东旗下能办事的AI分身—JoyAI开启邀请制公测。它基于京东服务生",
+       "ref": "N282"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "京东JoyAI智能分身开启公测，日常智能处理工具多了一个选择",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "作为职场上班族，你可能会关注此类日常生活和办公效率辅助工具",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-8si18",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "浙江天气迎大回暖局地或冲击30℃",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740991.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "浙江多地迎来大回暖，升温顶峰将在6日出现，局部地区会冲击30℃，或将突破该省12月最高气温纪录。",
+     "kind": "事实",
+     "level": "B",
+     "note": "南方极端回暖天气",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740991.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "浙江天气迎“大回暖” 将冲击12月最高气温纪录",
+       "ref": "N67"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "",
+   "undetermined": {
+    "reason": "浙江天气回暖局地冲30度，与你常住的湖南长沙无空间关联",
+    "missing": "气象报道地点为浙江，对湖南无直接影响"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261202-u6wzd",
+   "created_at": "2026-12-01T16:34:32.674Z",
+   "source": "auto",
+   "title": "欧元区11月通胀率五个月来首次放缓",
+   "url": "https://wallstreetcn.com/livenews/3208600",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "欧盟统计局公布的数据显示，欧元区11月消费者价格同比上涨3.7%，低于10月的4%，但仍接近欧洲央行2%目标的两倍。",
+     "kind": "事实",
+     "level": "A",
+     "note": "宏观经济物价数据",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3208600",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "欧元区通胀五个月来首次放缓，但可能仍不足以阻止欧洲央行进一步加息。欧盟统计局周二公布的数据显示，11月消费者价格同比上涨",
+       "ref": "N297"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-01",
+       "stance": "支持",
+       "note": "【欧元区通胀率五个月来首次放缓 但料无碍欧洲央行加息】欧元区通胀五个月来首次放缓，但可能仍不足以阻止欧洲央行进一步加息。",
+       "ref": "N310"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "",
+   "undetermined": {
+    "reason": "欧元区通胀率放缓属于海外宏观经济数据，对身处国内长沙的你缺乏直接传导路径",
+    "missing": "缺乏海外通胀数据对国内普通居民消费或理财的具体影响链条"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-01T16:34:32.674Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261201-q4e7i",
    "created_at": "2026-12-01T11:56:10.999Z",
@@ -39847,670 +40398,6 @@
     "analysis_time": "2026-10-07T11:09:32.745Z"
    },
    "search_sources": []
-  },
-  {
-   "id": "c20261007-etc",
-   "created_at": "2026-10-07T00:29:00.000Z",
-   "source": "auto",
-   "title": "央视提醒ETC异常短信骗局",
-   "url": "https://tech.ifeng.com/c/8wxNK1WOqQr",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-04",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-04",
-       "publisher": "凤凰网科技（转央视新闻）",
-       "stance": "支持",
-       "url": "https://tech.ifeng.com/c/8wxNK1WOqQr"
-      },
-      {
-       "note": "",
-       "published_at": "2026-10-04",
-       "publisher": "17173（转 IT之家）",
-       "stance": "支持",
-       "url": "https://news.17173.com/content/10042026/220037661.shtml"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "B",
-     "note": "原始来源为央视新闻",
-     "text": "近期有短信冒称 ETC“停用”“认证失效”“需升级”，附链接诱导填写银行卡号、密码、身份证号；正规 ETC 通知一般不带链接，可通过 95022 或银行 App 核实"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "节后 ETC“异常”短信骗局多发，带链接的一律不点，经 95022 或银行 App 核实",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开车常走高速、使用 ETC，是这类短信的目标人群",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:29:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-ranyou",
-   "created_at": "2026-10-07T00:28:00.000Z",
-   "source": "auto",
-   "title": "10月10日起机票燃油费上调",
-   "url": "https://m.21jingji.com/article/20261006/herald/94adf6e8372d1a69b039a3e077ea6c8a.html",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-06",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-06",
-       "publisher": "21 世纪经济报道",
-       "stance": "支持",
-       "url": "https://m.21jingji.com/article/20261006/herald/94adf6e8372d1a69b039a3e077ea6c8a.html"
-      },
-      {
-       "note": "",
-       "published_at": "2026-10-06",
-       "publisher": "第一财经（搜狐转载）",
-       "stance": "支持",
-       "url": "https://www.sohu.com/a/1084552574_121300363"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "text": "10 月 10 日起国内航线燃油附加费上调：800 公里及以下每人 50 元（原 40 元），800 公里以上每人 90 元（原 70 元）"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "10 日起国内机票燃油费每段涨 10–20 元；有出差或飞行计划时成本略增",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在长沙工作生活，出差或家庭出行坐飞机时每段多 10–20 元，金额小",
-   "profile_refs": [
-    "city",
-    "occupation",
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:28:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-yibao",
-   "created_at": "2026-10-07T00:27:00.000Z",
-   "source": "auto",
-   "title": "2027年度居民医保开缴400元",
-   "url": "https://hunan.voc.com.cn/news/202609/33891979.html",
-   "raw_text": "",
-   "source_type": "官方发布",
-   "published_at": "2026-09-30",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-09-30",
-       "publisher": "华声在线（湖南省医保局）",
-       "stance": "支持",
-       "url": "https://hunan.voc.com.cn/news/202609/33891979.html"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "B",
-     "note": "单一权威来源",
-     "text": "2027 年度湖南城乡居民医保 10 月 1 日起缴费，截至 2027 年 1 月 31 日，个人缴 400 元/人，财政补助提高到 724 元；连续参保且当年零报销的，大病保险限额提高 5000 元"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "居民医保 2027 年度开缴，400 元/人，1 月底截止；你有单位职工医保，家人如参居民医保需缴",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你是企业员工通常参加职工医保；已婚，家人若参加居民医保需在期限内缴费",
-   "profile_refs": [
-    "occupation",
-    "family",
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:27:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-guobu",
-   "created_at": "2026-10-07T00:26:00.000Z",
-   "source": "auto",
-   "title": "2500亿以旧换新资金全部下达",
-   "url": "https://www.news.cn/fortune/20260930/d95ce2ad56fd4d04bdef5d9f75f337cc/c.html",
-   "raw_text": "",
-   "source_type": "官方发布",
-   "published_at": "2026-09-30",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-09-30",
-       "publisher": "新华网",
-       "stance": "支持",
-       "url": "https://www.news.cn/fortune/20260930/d95ce2ad56fd4d04bdef5d9f75f337cc/c.html"
-      },
-      {
-       "note": "",
-       "published_at": "2026-09-30",
-       "publisher": "中新网",
-       "stance": "支持",
-       "url": "https://www.chinanews.com.cn/cj/2026/09-30/10706052.shtml"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "text": "9 月 30 日第四批 625 亿元超长期特别国债资金下达，今年 2500 亿元消费品以旧换新资金已全部下达"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "今年以旧换新国补已全部下达，四季度换车换家电的补贴资金已到位",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你家庭在长沙消费，换车换家电可用国补；暂无明确换购计划，知道即可",
-   "profile_refs": [
-    "city",
-    "family",
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:26:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-chesh",
-   "created_at": "2026-10-07T00:25:00.000Z",
-   "source": "auto",
-   "title": "9月车市零售同比降29%",
-   "url": "https://finance.sina.com.cn/tech/digi/2026-10-02/doc-initvyex1275651.shtml",
-   "raw_text": "",
-   "source_type": "行业数据",
-   "published_at": "2026-10-02",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-02",
-       "publisher": "IT之家（新浪科技）",
-       "stance": "支持",
-       "url": "https://finance.sina.com.cn/tech/digi/2026-10-02/doc-initvyex1275651.shtml"
-      },
-      {
-       "note": "",
-       "published_at": "2026-10-02",
-       "publisher": "网通社（凤凰汽车）",
-       "stance": "支持",
-       "url": "https://auto.ifeng.com/c/8wu7O2dLN4y"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "B",
-     "note": "均转引乘联分会周度初步数据",
-     "text": "乘联分会：9 月 1–27 日全国乘用车零售 125.8 万辆，同比降 29%；新能源零售渗透率 65.7%"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "9 月车市零售同比降近三成，新能源占比升到约三分之二；你暂不换车影响不大",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开混动车，车市冷热影响以后置换时的行情，眼下无直接影响",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:25:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-wangcheng",
-   "created_at": "2026-10-07T00:24:00.000Z",
-   "source": "auto",
-   "title": "望城两段道路长期封闭",
-   "url": "https://i.ifeng.com/c/8wrwU9rFGmq",
-   "raw_text": "",
-   "source_type": "官方通告",
-   "published_at": "2026-09-30",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-09-30",
-       "publisher": "凤凰网（转长沙交警等通告）",
-       "stance": "支持",
-       "url": "https://i.ifeng.com/c/8wrwU9rFGmq"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "B",
-     "note": "单一转载来源",
-     "text": "10 月 8 日至 2027 年 5 月 19 日，望城八曲河团山湖垸堤防道路（三叉河桥至乌山大桥段）封闭施工，可走 G240、高乌大道、黄桥大道等绕行"
-    },
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-09-28",
-       "publisher": "凤凰网（转长沙交警通告）",
-       "stance": "支持",
-       "url": "https://i.ifeng.com/c/8wrRmlmJSiX"
-      }
-     ],
-     "idx": 1,
-     "kind": "事实",
-     "level": "B",
-     "note": "单一转载来源",
-     "text": "9 月 30 日至 12 月 29 日，郭亮北路（八曲河路口至黄桥大道路口段）全封闭，禁止车辆通行"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "望城黄桥大道一带两段路长期封闭；途经望城出城时注意绕行",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在长沙开车，往常德方向出城可能经过望城一带",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:24:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-g0421",
-   "created_at": "2026-10-07T00:23:00.000Z",
-   "source": "auto",
-   "title": "许广高速湘潭至衡阳段封闭8天",
-   "url": "https://hunan.voc.com.cn/news/202610/33914024.html",
-   "raw_text": "",
-   "source_type": "官方通告",
-   "published_at": "2026-10-04",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-04",
-       "publisher": "华声在线",
-       "stance": "支持",
-       "url": "https://hunan.voc.com.cn/news/202610/33914024.html"
-      },
-      {
-       "note": "",
-       "published_at": "2026-10-04",
-       "publisher": "凤凰网",
-       "stance": "支持",
-       "url": "https://i.ifeng.com/c/8wwPxJzkPNb"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "text": "10 月 9 日 6 时至 16 日 17 时，G0421 许广高速射埠枢纽（湘潭）至铁市枢纽（衡阳）北往南方向主线封闭施工，沿线多个收费站入口关闭，可经 G6022、G4、G60 绕行"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "9–16 日许广高速湘潭往衡阳方向封闭；往常德不受影响，南下需绕行",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在长沙开车，南下衡阳方向会受影响；常去的常德方向不受影响",
-   "profile_refs": [
-    "city",
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:23:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-brent",
-   "created_at": "2026-10-07T00:22:00.000Z",
-   "source": "auto",
-   "title": "布伦特跌破100美元",
-   "url": "https://finance.sina.com.cn/stock/marketresearch/2026-10-06/doc-iniuhpzm5698825.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-06",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-06",
-       "publisher": "券商中国（新浪财经）",
-       "stance": "支持",
-       "url": "https://finance.sina.com.cn/stock/marketresearch/2026-10-06/doc-iniuhpzm5698825.shtml"
-      },
-      {
-       "note": "接近 98 美元，连跌三日",
-       "published_at": "2026-10-06",
-       "publisher": "Trading Economics",
-       "stance": "支持",
-       "url": "https://zh.tradingeconomics.com/commodity/brent-crude-oil/news/523076"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "B",
-     "note": "价格口径因时点不同略有差异",
-     "text": "10 月 6 日布伦特原油期货跌破 100 美元/桶、接近 98 美元，连续第三个交易日下跌；WTI 约 88.5 美元"
-    },
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-06",
-       "publisher": "券商中国（新浪财经）",
-       "stance": "支持",
-       "url": "https://finance.sina.com.cn/stock/marketresearch/2026-10-06/doc-iniuhpzm5698825.shtml"
-      },
-      {
-       "note": "出口恢复约战前 98%",
-       "published_at": "2026-10-06",
-       "publisher": "Trading Economics",
-       "stance": "部分",
-       "url": "https://zh.tradingeconomics.com/commodity/brent-crude-oil/news/523076"
-      }
-     ],
-     "idx": 1,
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "text": "中东原油出口量已恢复到接近或超过战前水平，但沙特机场遇袭、霍尔木兹海峡油轮受扰，地缘风险仍在"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价跌回 100 美元下方，与 15 日国内油价预计下调方向一致",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开混动车、周末常跑常德，国际油价影响国内调价；已有 10 月 14 日复核油价的待办，无需新建议",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目",
-    "c20261006-g7 的后续"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:22:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-tianqi",
-   "created_at": "2026-10-07T00:21:00.000Z",
-   "source": "auto",
-   "title": "常德长沙一周晴暖，13日转雨",
-   "url": "http://www.nmc.cn/publish/forecast/AHN/changde.html",
-   "raw_text": "",
-   "source_type": "官方预报",
-   "published_at": "2026-10-07",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-07",
-       "publisher": "中央气象台",
-       "stance": "支持",
-       "url": "http://www.nmc.cn/publish/forecast/AHN/changde.html"
-      },
-      {
-       "note": "",
-       "published_at": "2026-10-07",
-       "publisher": "中国天气网",
-       "stance": "支持",
-       "url": "https://www.weather.com.cn/weather/101250601.shtml"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "A",
-     "note": "两源一致，最低温口径略有差异",
-     "text": "常德 10 月 7 日至 12 日以晴为主，最高 27–30℃、最低 14–20℃，风力 3 级以下；13 日前后转小雨"
-    },
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-07",
-       "publisher": "中央气象台",
-       "stance": "支持",
-       "url": "https://www.nmc.cn/publish/forecast/AHN/changsha.html"
-      }
-     ],
-     "idx": 1,
-     "kind": "事实",
-     "level": "B",
-     "note": "单一来源",
-     "text": "长沙未来一周晴到多云，最高 27–31℃"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "常德、长沙一周晴暖回升，13 日起转雨；本周末去澧县、石门天气合适",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常去常德澧县、石门钓鱼，周末天气决定出行安排",
-   "profile_refs": [
-    "long_trip",
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [
-    "简要条目"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:21:00.000Z"
-   }
-  },
-  {
-   "id": "c20261007-fancheng",
-   "created_at": "2026-10-07T00:20:00.000Z",
-   "source": "auto",
-   "title": "今天返程G5513益阳段易堵",
-   "url": "https://www.sohu.com/a/1084552979_121418600",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-06",
-   "claims": [
-    {
-     "evidence": [
-      {
-       "note": "列出 G5513 益阳段、G5517 长沙段",
-       "published_at": "2026-10-06",
-       "publisher": "益阳广电",
-       "stance": "支持",
-       "url": "https://www.sohu.com/a/1084552979_121418600"
-      },
-      {
-       "note": "列出 G5513 益阳段和长沙段",
-       "published_at": "2026-10-06",
-       "publisher": "光明网（潇湘晨报）",
-       "stance": "部分",
-       "url": "https://m.gmw.cn/2026-10/06/content_1304572263.htm"
-      }
-     ],
-     "idx": 0,
-     "kind": "事实",
-     "level": "B",
-     "note": "两源都点名 G5513，G5517 只有一个来源",
-     "text": "国庆返程期间，G5513 长张高速益阳段、长沙段被列为湖南高速车流较大、易拥堵路段；益阳广电同时列出 G5517 长常北线长沙段"
-    },
-    {
-     "evidence": [
-      {
-       "note": "16–20 时",
-       "published_at": "2026-10-06",
-       "publisher": "益阳广电",
-       "stance": "支持",
-       "url": "https://www.sohu.com/a/1084552979_121418600"
-      },
-      {
-       "note": "7 日 17 时达峰",
-       "published_at": "2026-10-05",
-       "publisher": "华声在线",
-       "stance": "部分",
-       "url": "https://hunan.voc.com.cn/news/202610/33918264.html"
-      }
-     ],
-     "idx": 1,
-     "kind": "事实",
-     "level": "B",
-     "note": "两源时段口径略有差异",
-     "text": "返程高峰集中在每天 16 时至 20 时；10 月 7 日是假期最后一天，进长沙的车流约 17 时达到高峰"
-    },
-    {
-     "evidence": [
-      {
-       "note": "",
-       "published_at": "2026-10-05",
-       "publisher": "华声在线",
-       "stance": "支持",
-       "url": "https://hunan.voc.com.cn/news/202610/33918264.html"
-      }
-     ],
-     "idx": 2,
-     "kind": "事实",
-     "level": "B",
-     "note": "单一权威来源",
-     "text": "长沙二环南段、云栖路、岳麓山大道、长沙大道、湘府路高架等进城路段车流集中"
-    }
-   ],
-   "status": "ok",
-   "one_liner": "今天是返程最后一天，长张高速益阳段 16–20 时易堵，从常德回长沙宜错峰",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末常往返常德澧县、石门，长沙—常德走的正是 G5513/G5517，返程拥堵直接影响路上耗时",
-   "profile_refs": [
-    "long_trip",
-    "city",
-    "vehicle_type"
-   ],
-   "impacts": [
-    {
-     "based_on": [
-      0,
-      1,
-      2
-     ],
-     "confidence": "中",
-     "dimension": "出行与时间",
-     "direction": "利空",
-     "horizon": "1周内",
-     "path": {
-      "direct": "今天下午从常德方向回长沙的车流集中在这条线上",
-      "fact": "G5513 益阳段、长沙段被列为返程易堵路段，高峰在 16–20 时",
-      "intermediate": "高峰时段通行时间会比平时拉长，进城的岳麓山大道等也在 17 时前后集中",
-      "user_effect": "如果你今天从常德回长沙，下午出发路上耗时可能明显变长，上午或 20 时后出发更顺"
-     },
-     "strength": 1
-    }
-   ],
-   "action": null,
-   "validation_notes": [
-    "相关度 2，不满足 relevance=3，按规则不给行动建议",
-    "是否今天返程属本人已知日程，仅作提示"
-   ],
-   "trace": {
-    "verify_model": "Claude（每日定时联网核查）",
-    "analyze_model": "Claude（每日定时联网核查）",
-    "prompt_version": "每日核查-v0.3",
-    "profile_version": 1,
-    "analysis_time": "2026-10-07T00:20:00.000Z"
-   }
   }
  ]
 }
