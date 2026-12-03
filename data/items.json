@@ -1,6 +1,358 @@
 {
- "updated_at": "2026-12-02T18:18:53.467Z",
+ "updated_at": "2026-12-03T22:09:51.227Z",
  "items": [
+  {
+   "id": "d20261204-teiqn",
+   "created_at": "2026-12-03T22:09:51.215Z",
+   "source": "auto",
+   "title": "湖南启动AI进万家与以旧换新活动",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742258.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-03",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月3日，2026“购在湖南·惠民焕新”消费品以旧换新暨“人工智能进万家”活动在长沙启动，重点拓展智能家居、陪伴机器人等消费空间。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742258.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-03",
+       "stance": "支持",
+       "note": "湖南启动“人工智能进万家”活动 以旧换新拓展智能消费空间",
+       "ref": "N288"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙启动消费品以旧换新活动，家庭购买智能家居可关注省内补贴优惠",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙且已建立家庭，本地启动的消费品以旧换新活动提供了智能家居补贴优惠。",
+   "profile_refs": [
+    "city",
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "2026年12月3日长沙启动“购在湖南·惠民焕新”消费品以旧换新活动（idx 0）",
+      "direct": "湖南本地针对智能家居等消费品推出以旧换新优惠政策",
+      "intermediate": "购买相关智能家居设备的门槛与实际支出降低",
+      "user_effect": "若家庭近期有更新智能家电的需求，可获得一定程度的补贴优惠"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-03T22:09:51.215Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261204-2nl75",
+   "created_at": "2026-12-03T22:09:51.215Z",
+   "source": "auto",
+   "title": "湖北6日至9日将迎寒潮雨雪天气",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742292.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-03",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖北省防办与应急厅12月3日发布风险提示，受强冷空气影响，湖北将在12月6日至9日迎来寒潮雨雪天气。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742292.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-03",
+       "stance": "支持",
+       "note": "湖北将迎寒潮雨雪天气 相关部门发布风险提示",
+       "ref": "N238"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖北6日起迎寒潮雨雪天气，跨省往返或周边垂钓出行需注意防寒防滑",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，邻近的湖北省强降温雨雪可能对周边区域天气及交通造成波及。",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "湖北省12月6日至9日将迎来寒潮雨雪天气（idx 0）",
+      "direct": "毗邻湖北的常德北部地区气温急剧下降并伴随湿滑路面",
+      "intermediate": "周末前往澧县、石门钓鱼的路况风险与防寒需求增加",
+      "user_effect": "周末驾车出行需防范道路湿滑并做好钓鱼防寒准备"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-03T22:09:51.215Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261204-ytyls",
+   "created_at": "2026-12-03T22:09:51.215Z",
+   "source": "auto",
+   "title": "后续：国际原油期货价格12月3日显著下跌",
+   "url": "https://wallstreetcn.com/livenews/3210255",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-04",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月3日收盘，纽约WTI 1月原油期货价格下跌3.02%收于每桶84.36美元，布伦特2月原油期货价格下跌2.51%收于每桶92.94美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-04",
+       "stance": "支持",
+       "note": "【国际油价3日显著下跌】截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格下跌2.63美元，收于每桶84.36美元，",
+       "ref": "N19"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-04",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收报84.36美元/桶。NYMEX 1月天然气期货收报3.6590美元/百万英热单位。NYMEX 1",
+       "ref": "N33"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3210255",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-04",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收跌2.63美元，跌幅3.02%，报84.36美元/桶。 布伦特2月原油期货收跌2.39美元，跌幅2",
+       "ref": "N34"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油期货价格显著下跌，你开混动车长途出行的油耗成本预期降低",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你驾驶混动车辆且周末常有远程长途用车需求，油价变动直接影响你的日常与出行加油开支。",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "12月3日WTI和布伦特原油期货价格下跌2.5%以上（idx 0）",
+      "direct": "国内成品油下一调价周期的变化率下行",
+      "intermediate": "国内油价面临下调或稳中有降预期",
+      "user_effect": "你的混动车长途远行加油成本将有所减轻"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-03T22:09:51.215Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261204-ueydd",
+   "created_at": "2026-12-03T22:09:51.215Z",
+   "source": "auto",
+   "title": "消费级小型陪伴机器人市场销量爆发",
+   "url": "https://wallstreetcn.com/livenews/3210117",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-03",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "消费级小型陪伴机器人商业化落地加速，毛绒玩具形态及桌面陪伴机器人等产品功能加快迭代，市场销量呈现爆发态势。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3210117",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-03",
+       "stance": "支持",
+       "note": "今年以来，机器人商业化场景落地提速，其中，消费级小型机器人功能加快迭代，不断拓展新的应用场景，部分主打“陪伴功能”的产品",
+       "ref": "N167"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-03",
+       "stance": "支持",
+       "note": "【陪伴机器人赛道大爆发】今年以来，机器人商业化场景落地提速，其中，消费级小型机器人功能加快迭代，不断拓展新的应用场景，部",
+       "ref": "N170"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "消费级陪伴机器人销量爆发，你可关注作为家庭数码消费的选择",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚建立家庭，陪伴机器人产品的快速丰富为你提供了新的家庭数码产品参考。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "消费级小型陪伴机器人产品加快迭代且销量爆发（idx 0）",
+      "direct": "市场出现更多形态和功能的桌面及毛绒陪伴机器人",
+      "intermediate": "家庭消费选择增加且价格区间更加丰富",
+      "user_effect": "为你的家庭选购智能化生活小物件提供了更多选项"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-03T22:09:51.215Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261204-k9kps",
+   "created_at": "2026-12-03T22:09:51.215Z",
+   "source": "auto",
+   "title": "第四届湖南先进制造新材料博览会举行",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742379.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-03",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月3日，第四届湖南省先进制造新材料博览会在娄底市开幕，近300家省内外企业集中展示新材料及先进制造新技术成果。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742379.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-03",
+       "stance": "支持",
+       "note": "第四届湖南省先进制造新材料博览会举行 “中部钛谷”加速崛起",
+       "ref": "N124"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南举办先进制造博览会，可关注省内先进技术与产业成果",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在湖南从事公司运营管理岗位，省内新材料与制造新技术展会有助于了解本地产业动态。",
+   "profile_refs": [
+    "city",
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "第四届湖南省先进制造新材料博览会在娄底开幕（idx 0）",
+      "direct": "近300家企业集中展示湖南省内新材料与先进制造技术成果",
+      "intermediate": "省内先进制造产业链信息与成果集中释放",
+      "user_effect": "可作为你了解省内相关产业发展趋势的背景参考"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-03T22:09:51.215Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261203-wuklv",
    "created_at": "2026-12-02T18:18:53.455Z",
@@ -40117,391 +40469,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-10T02:24:51.357Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261010-a5eff",
-   "created_at": "2026-10-10T02:24:51.357Z",
-   "source": "auto",
-   "title": "湖南出台16份文件系统推进城市更新",
-   "url": "https://www.chinanews.com.cn/gn/2026/10-09/10709948.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-09",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南省住房和城乡建设厅透露，省级已先后出台16份相关文件，构建起城市更新政策框架。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-09/10709948.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-09",
-       "stance": "支持",
-       "note": "湖南系统推进城市更新 推动存量建筑活化利用",
-       "ref": "N313"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "湖南将系统推进存量土地盘活与存量建筑的活化利用。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-09/10709948.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-09",
-       "stance": "支持",
-       "note": "湖南系统推进城市更新 推动存量建筑活化利用",
-       "ref": "N313"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南系统推进城市更新，长沙的存量土地和建筑活化将推进城市面貌改善",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住长沙，湖南省及长沙市推进的城市更新会直接影响你的居住生活环境。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "中性",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "湖南省住建厅出台16份文件构建城市更新政策框架并系统推进存量土地和建筑活化",
-      "direct": "长沙及省内各市州将加快老旧小区改造和存量资产盘活项目落地",
-      "intermediate": "城市局部基础设施和公共空间得到优化",
-      "user_effect": "你在长沙的日常居住和出行周边的老旧区域面貌将逐步改善"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-10T02:24:51.357Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261010-ymmn5",
-   "created_at": "2026-10-10T02:24:51.357Z",
-   "source": "auto",
-   "title": "中共中央国务院印发发展新质生产力意见",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-10-10/doc-iniustfr2330843.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-10",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中共中央、国务院印发《关于发展新质生产力的意见》，围绕科技创新与产业融合等作部署。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/china/gncj/2026-10-10/doc-iniustfr2330843.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-10-10",
-       "stance": "支持",
-       "note": "中共中央、国务院印发《关于发展新质生产力的意见》",
-       "ref": "N129"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-10/doc-iniustfu0686021.shtml",
-       "publisher": "人民日报",
-       "published_at": "2026-10-10",
-       "stance": "支持",
-       "note": "中共中央国务院关于发展新质生产力的意见",
-       "ref": "N135"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "意见明确提出要进一步强化企业的科技创新主体地位。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-09/10709953.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-09",
-       "stance": "支持",
-       "note": "（经济观察）发展新质生产力 中国明确企业做创新主角",
-       "ref": "N286"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中央印发发展新质生产力意见，强调强化企业科技创新主体地位",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司业务单元管理和项目管理，宏观新质生产力导向会影响你所在企业的业务方向。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "中性",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "中共中央国务院印发关于发展新质生产力的意见明确强化企业科技创新主体地位",
-      "direct": "引导企业加大科技创新与产业融合投入",
-      "intermediate": "企业在项目管理和流程改进上更加强调技术创新与效率协同",
-      "user_effect": "你所在的业务单元在推进项目管理和流程改进时，会更侧重创新与数字化融合"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-10T02:24:51.357Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261010-u1wlx",
-   "created_at": "2026-10-10T02:24:51.357Z",
-   "source": "auto",
-   "title": "财政部安排5500亿地方债务结存限额",
-   "url": "https://finance.sina.com.cn/roll/2026-10-10/doc-iniustfr6293722.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-10",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "财政部安排使用地方政府债务结存限额5500亿元，用于提高县区一般公共预算保障能力并支持扩大有效投资。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-10/doc-iniustfr6293722.shtml",
-       "publisher": "21世纪经济报道",
-       "published_at": "2026-10-10",
-       "stance": "支持",
-       "note": "四季度财政增量政策来了 5500亿元用于补充基层财力和稳投资",
-       "ref": "N114"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-10/doc-iniustfr6285505.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-10-10",
-       "stance": "支持",
-       "note": "财政部安排使用5500亿元地方政府债务结存限额",
-       "ref": "N131"
-      },
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-10/doc-iniusnxx7535958.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-10-10",
-       "stance": "支持",
-       "note": "增强四季度稳增长资金保障 财政部安排使用5500亿元地方政府债务结存限额",
-       "ref": "N186"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "财政部安排5500亿地方债务结存限额支持县区预算和有效投资",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这有助于提升基层财政保障能力并支持地方项目投资，间接影响你所在地区的营商与项目环境。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "财政部安排使用地方债务结存限额5500亿元用于提高县区预算保障与支持有效投资",
-      "direct": "基层地方政府资金流动性改善，相关项目和投资落地加快",
-      "intermediate": "地方实体经济和相关供应链企业的订单与业务活跃度提升",
-      "user_effect": "你在企业从事项目管理时，所接触到的区域市场业务机会和资金回款环境有望获得间接支撑"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-10T02:24:51.357Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261009-iy6hj",
-   "created_at": "2026-10-09T02:59:19.841Z",
-   "source": "auto",
-   "title": "国际油价显著上涨",
-   "url": "https://wallstreetcn.com/livenews/3175817",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-09",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受中东地缘局势紧张及墨西哥湾原油停产等因素刺激，国际油价显著上涨，其中WTI原油期货收于每桶91.49美元，伦敦布伦特原油期货收于每桶104.28美元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-09",
-       "stance": "支持",
-       "note": "【国际油价8日显著上涨】截至当天收盘，纽约商品交易所11月交货的轻质原油期货价格上涨3.21美元，收于每桶91.49美元",
-       "ref": "N192"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3175817",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-09",
-       "stance": "支持",
-       "note": "WTI 11月原油期货收涨3.21美元，涨幅3.64%，报91.49美元/桶。 布伦特12月原油期货收涨4.08美元，涨",
-       "ref": "N232"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-08",
-       "stance": "支持",
-       "note": "【中东地缘局势紧张刺激国际油价大涨】受中东地区地缘局势再度紧张等因素刺激，国际原油期货价格8日早间显著上涨，纽约商品交易",
-       "ref": "N310"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价显著上涨，可能推高你周末长途驾车出行的燃油成本",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你开的是混动车且周末常去常德钓鱼，油价上涨会直接增加你的出行成本",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "国际油价显著上涨，WTI收于91.49美元/桶",
-      "direct": "国内成品油零售价面临上调预期",
-      "intermediate": "你周末驾车去常德钓鱼时的加油单价上升",
-      "user_effect": "长途往返的油费开支小幅增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-09T02:59:19.841Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261009-7l8k1",
-   "created_at": "2026-10-09T02:59:19.841Z",
-   "source": "auto",
-   "title": "中东部天气晴好",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-09/10709459.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-09",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月9日至10日，中东部大部地区仍以晴好天气为主，白天气温偏高，昼夜温差较大。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-09/10709459.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-09",
-       "stance": "支持",
-       "note": "中东部大部天气晴好昼夜温差增大 后天起冷空气携降雨降温来袭",
-       "ref": "N67"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中东部天气晴好且昼夜温差大，利于你周末前往常德钓鱼出行",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常去常德、石门一带钓鱼，当地天气状况直接关系到你的出行体验",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-09T02:59:19.841Z"
    },
    "search_sources": []
   }
