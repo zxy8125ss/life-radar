@@ -1,6 +1,543 @@
 {
- "updated_at": "2026-12-07T04:21:18.295Z",
+ "updated_at": "2026-12-08T08:21:19.412Z",
  "items": [
+  {
+   "id": "d20261208-9kzy6",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "长沙气温将大幅回暖",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744619.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "南方多地创12月高温纪录后将迎来寒潮强降温，长沙气温也将经历大幅回暖及后续的湿冷降温天气。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【中东部大范围雨雪持续 江南华南等地降温明显 】 今天（8日），我国中东部地区雨雪范围较大，降水强度将较前期有所减弱。明",
+       "ref": "N306"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744619.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "中东部仍有大范围雨雪天气 江南南部华南等地有强降温",
+       "ref": "N314"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙将迎气温回暖及后续湿冷降温，你周末前往常德钓鱼需做好保暖防雨",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你生活在长沙且周末常前往常德钓鱼，近期气温大幅波动及湿冷天气将影响你的出行与钓鱼体验",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "长沙及周边气温将经历大幅回暖及后续湿冷降温",
+      "direct": "气温骤降并伴随湿冷天气，户外舒适度下降",
+      "intermediate": "周末前往常德防寒保暖与防雨装备需求增加",
+      "user_effect": "你周末去常德钓鱼时需额外添置或准备保暖防雨衣物装备"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-adls7",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "国际原油价格连续下跌",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3026899.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "因波斯湾原油出口韧性较强压过地缘政治冲突影响，国际原油价格延续跌势，布伦特原油跌破每桶90美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【供应充足盖过油轮遇袭影响 油价延续三日跌势】波斯湾原油出口韧性较强，抵消油轮袭击事件升级冲击，油价延续三日跌势。布伦特",
+       "ref": "N105"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3026899.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "今日原油：国际油价连续第四个交易日走低，波斯湾出口韧性压过地缘政治风险",
+       "ref": "N124"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油价格连续下跌跌破90美元，你驾驶混动车远赴常德加油成本有望降低",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车且周末常长途往返常德，原油价格下跌有助于降低你的日常通勤及长途加油开支",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "国际原油价格连续下跌，布伦特原油跌破每桶90美元",
+      "direct": "国内成品油调价参考的国际原油变化率呈现下行趋势",
+      "intermediate": "国内汽柴油零售限价后续大概率下调",
+      "user_effect": "你驾驶混动车在市区及去常德钓鱼的加油成本将有所降低"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-3g69x",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "16部门部署服务业促就业",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "人社部等16部门印发通知，部署开展服务业发展促就业行动，提出扩大软件和信息服务行业就业容量。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+       "ref": "N38"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【16部门：扩大软件和信息服务行业就业容量】人力资源社会保障部等16部门日前印发《关于开展服务业发展促就业行动的通知》。",
+       "ref": "N89"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【16部门印发通知 部署开展服务业发展促就业行动】人力资源社会保障部等16部门日前印发《关于开展服务业发展促就业行动的通",
+       "ref": "N92"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "16部门部署服务业促就业政策，因未明确你所在公司行业暂无法评估影响",
+   "undetermined": {
+    "reason": "画像仅标注你从事公司运营管理岗，未明确所在公司是否属于软件和信息服务行业，证据不足",
+    "missing": "公司所在行业"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你所在公司的具体行业信息，暂无法准确判断该促就业政策对你的工作影响",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-uv2we",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "央行连续25个月增持黄金",
+   "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-08/doc-inkckxvs6107340.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中国央行持续增持黄金储备，已实现连续25个月增持，黄金储备规模上升至全球第三位。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【外媒：中国黄金储备超过意大利和法国，跃居全球第三】据德国新闻电视频道网站12月7日报道，随着中国央行持续增持黄金，中国",
+       "ref": "N120"
+      },
+      {
+       "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-08/doc-inkckxvs6107340.shtml",
+       "publisher": "滚动播报",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "央行购金浪潮不停，亚洲大国连续25个月增持黄金",
+       "ref": "N200"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "央行连续25个月增持黄金，因缺少你的资产配置信息暂不判断个人影响",
+   "undetermined": {
+    "reason": "画像缺少你的理财偏好与资产配置情况，数据不足无法推导对你的实际影响",
+    "missing": "个人理财及资产配置情况"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你的个人理财及资产配置信息，暂无法判断央行增持黄金对你的财务影响",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-nbm8k",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "中小银行存款利率下调",
+   "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkckxvu2894565.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "临近岁末，部分中小银行及分支机构存款利率调整节奏加快，下调部分存款利率。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-08/doc-inkckxvu2894565.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "存款利率又降了！多家中小银行密集出手，最高下调30个基点",
+       "ref": "N191"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "岁末部分中小银行下调存款利率，因缺少你的存款理财信息暂不判断影响",
+   "undetermined": {
+    "reason": "画像未记录你的存款分布与储蓄习惯，路径不完整无法评估降息对你的影响",
+    "missing": "存款与理财资产配置"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你的存款结构及理财配置信息，暂无法判断存款利率调整对你的收益影响",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-399ba",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "婴幼儿辅食生产许可新规",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "市场监管总局发布《婴幼儿辅助食品生产许可审查细则（2026版）》，从严开展生产许可审查并提升质量安全保障水平。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【婴幼儿辅食生产许可新规发布 】记者今天了解到，市场监管总局近日发布《婴幼儿辅助食品生产许可审查细则（2026版）》，从",
+       "ref": "N205"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "国家发布婴幼儿辅食许可新规，因无法确认你的家庭育儿情况暂不判断影响",
+   "undetermined": {
+    "reason": "画像显示已婚但缺少子女信息，无法确认你是否有婴幼儿辅食采购需求",
+    "missing": "家庭子女及育儿情况"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你的家庭子女情况，暂无法判断辅食新规是否影响你的家庭消费决策",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-49kas",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "多地启动明年以旧换新调研",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "随着今年消费品以旧换新政策进入收官阶段，有关部门近期已组织多地开展调研，听取行业对明年补贴政策安排的意见。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【明年国补怎么补？多地已启动调研】2026年消费品以旧换新政策进入收官阶段，明年的补贴政策如何安排，成为家电行业关注的话",
+       "ref": "N261"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "多地调研明年消费品以旧换新，因缺少你的大件购置计划暂不判断影响",
+   "undetermined": {
+    "reason": "画像未涵盖你是否有购置新车、更换旧家电等大件消费需求，证据不足",
+    "missing": "大件消费及换车换电计划"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你的近期换车或家电购置计划，暂无法判断以旧换新调研对你的消费影响",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-pmm0k",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "美联储年末议息会议开幕",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3082966.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "美联储于当地时间周二启动为期两天的年内最后一次货币政策会议，市场普遍预期将进行一次降息或利率调整决策。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3082966.shtml",
+       "publisher": "中国金融信息网",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "美联储年末加息几无悬念 全球市场紧盯2027年利率路径",
+       "ref": "N65"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcktpu6187692.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "美联储年度收官会议开场，加不加息已不是问题",
+       "ref": "N239"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "美联储年末议息会议开幕，因缺少你的海外资产及基金持仓信息暂不判断影响",
+   "undetermined": {
+    "reason": "画像缺少理财与基金投资细节，无法推导美元利率变动对你资产的具体传导",
+    "missing": "个人理财与基金持仓"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你的个人投资组合与理财偏好信息，暂无法判断美联储货币政策对你的影响",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261208-15zri",
+   "created_at": "2026-12-08T08:21:19.393Z",
+   "source": "auto",
+   "title": "金饰克价维持高位波动",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3061344.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-08",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "受国际金价波动及美联储决议临近影响，国内贵金属及黄金板块在资本市场上表现持续强势。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcmecm3061344.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "今日黄金：或创2013年以来最差年度表现，美联储年内最后一次利率决议临近",
+       "ref": "N87"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-08",
+       "stance": "支持",
+       "note": "【贵金属板块持续走强，四川黄金涨停】贵金属板块持续走强，四川黄金涨停，招金黄金、赤峰黄金、山金国际、山东黄金、西部黄金、",
+       "ref": "N282"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "金饰克价高位波动且黄金板块强势，因缺少你的黄金配置情况暂不判断影响",
+   "undetermined": {
+    "reason": "画像缺少贵金属消费或投资偏好信息，无法分析金价波动对你的财务影响",
+    "missing": "黄金消费需求或投资配置"
+   },
+   "relevance": 0,
+   "relevance_reason": "由于缺少你的金饰购买计划或黄金类理财持仓，暂无法判断黄金板块波动对你的影响",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-08T08:21:19.393Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261207-n3oul",
    "created_at": "2026-12-07T04:21:18.093Z",
@@ -39779,592 +40316,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-oncof",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "中小企业设定2030年效能目标",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-13/10713541.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家相关部门设定中小企业发展目标，规划到2030年规模以上中小企业人均营业收入累计增长15%左右。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-13/10713541.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "中小企业发展目标设定，释放哪些信号？",
-       "ref": "N91"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "该指标引导企业更加重视运营人效比与内部流程改进，而非单纯追求规模扩张。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "相关部门规划中小企业人均营收增长，引导重视流程改进",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你身处普通员工岗位参与业务单元管理与流程改进，该目标与你的日常工作导向直接契合",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "国家相关部门规划到2030年规模以上中小企业人均营业收入累计增长15%",
-      "direct": "企业在发展中将更加侧重于内部运营人效比与流程优化",
-      "intermediate": "你所在的业务单元和管理层会更重视流程改进和项目效率指标",
-      "user_effect": "你在运营管理和流程改进岗位上的工作价值会更加凸显"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-grgmr",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "智谱推出法律大模型GLM-Legal",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "智谱AI基于GLM-5.3-Flash底座架构，正式推出了专为法律行业工作流程打造的垂直领域大模型GLM-Legal。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【智谱推出了基于 GLM-5.3-Flash 底层架构构建的垂直领域法律模型 GLM-Legal】智谱 AI（Z.ai）",
-       "ref": "N157"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "智谱推出法律大模型GLM-Legal，服务垂直行业工作流程",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "垂直领域大模型的推出丰富了行业AI工具选择，了解即可",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-q4di8",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "Meta发布新模型Muse Wonder",
-   "url": "https://finance.sina.com.cn/world/2026-10-13/doc-iniuzeax8303541.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "Meta发布新一代AI模型Muse Wonder及个人代理应用，提供每月20美元或100美元的订阅服务，用于处理复杂专业任务。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/world/2026-10-13/doc-iniuzeax8303541.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "Meta发布新模型Muse Wonder 高管称性能跻身业界前沿水平",
-       "ref": "N263"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-13/doc-iniuyxuw0487254.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "扎克伯格：Meta在人工智能前沿已赶上竞争对手",
-       "ref": "N307"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-13/doc-iniuyxuz8302435.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "Meta推出最新AI模型Muse Wonder",
-       "ref": "N315"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3177402",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "Meta AI负责人亚历山大·王：这些（Muse Wonder）是真正的前沿模型。 我们确实认为它们可与当前最佳模型竞争",
-       "ref": "N316"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "Meta发布新模型Muse Wonder及个人代理付费订阅服务",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "海外高级别AI代理工具的发布反映了行业进展，了解即可",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-ifzw1",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "央行开展650亿逆回购操作",
-   "url": "https://finance.sina.com.cn/money/bank/bank_yhfg/2026-10-13/doc-iniuzuyn0426734.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行于10月13日以固定利率、数量招标方式开展了650亿元7天期逆回购操作，利率维持1.40%，实现公开市场净投放650亿元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/bank/bank_yhfg/2026-10-13/doc-iniuzuyn0426734.shtml",
-       "publisher": "金融一线",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "央行今日开展650亿元7天期逆回购操作",
-       "ref": "N95"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-13/10713526.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "10月13日央行开展650亿元7天期逆回购操作",
-       "ref": "N105"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "央行公开市场今日净投放650.0亿元人民币。",
-       "ref": "N110"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "央行进行 650 亿元 7 天期逆回购操作 操作利率 1.4%。",
-       "ref": "N111"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3177556",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "中国央行今日开展650亿元人民币7天期逆回购操作，利率1.40% （上次为1.40%）。今日无逆回购到期。",
-       "ref": "N112"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行开展650亿逆回购操作，保持流动性合理充裕",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "公开市场逆回购操作维持市场流动性稳定，对宏观经济有支撑",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-ymh86",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "增值税法施行文旅政策迎调整",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-13/10713509.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "随着增值税法施行，国家有关部门对文旅行业的相关税收优惠与扶持政策进行了系统解读与调整。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-13/10713509.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "增值税法施行后，文旅行业这些政策有变化",
-       "ref": "N118"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、李强将出席第140届广交会开幕式及相关活动 2、增值税法施",
-       "ref": "N204"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "增值税法施行推动文旅行业相关税收优惠政策进行系统调整",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "文旅税收政策调整可能会影响家庭旅游度假的成本，了解即可",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-wagy4",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "警惕卖脸兼职与人脸授权风险",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-13/10713508.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "当前市场上出现将个人肖像授权给平台用于AI短剧或广告的商业模式，个人上传照片并签署协议即可获得肖像授权收益。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-13/10713508.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "“3天赚上千元” 普通人“卖脸兼职”真的可行吗？",
-       "ref": "N122"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "此类“卖脸兼职”存在肖像权被滥用、个人信息泄露以及深度伪造风险，公众应保持警惕。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "市场上出现人脸授权兼职模式，存在个人信息与肖像被滥用风险",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "防范个人肖像和人脸信息泄露风险关乎个人隐私与安全，知道即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261012-us2jv",
-   "created_at": "2026-10-12T02:29:04.133Z",
-   "source": "auto",
-   "title": "长沙一周晴暖13日将转雨",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-12/10711186.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-12",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "长沙近期维持晴暖天气，预计13日将转为降雨过程。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-12/10711186.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-12",
-       "stance": "支持",
-       "note": "冷空气继续影响北方 明日起南方有较强降雨过程",
-       "ref": "N61"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-12/10711174.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-12",
-       "stance": "支持",
-       "note": "北方大部地区将有冷空气活动 西南地区东部江南北部等地有一次较强降水过程",
-       "ref": "N93"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙明天将转为降雨天气，对你的周末户外出行计划有一定干扰",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你在长沙常住且周末常去澧县钓鱼，降雨天气直接关系到你的出行安排",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "中性",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "长沙近期维持晴暖天气，预计13日将转为降雨过程",
-      "direct": "长沙市区及周边13日开始出现降水",
-      "intermediate": "降雨天气影响户外水域的水情与垂钓环境",
-      "user_effect": "你本周及周末的户外钓鱼等出行体验可能受到天气干扰"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-12T02:29:04.133Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261012-wnois",
-   "created_at": "2026-10-12T02:29:04.133Z",
-   "source": "auto",
-   "title": "高盛上调布伦特油价至90美元",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-12/doc-iniuxmtr7248554.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-12",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "高盛将12月布伦特原油价格预测上调5美元至每桶90美元，主要由于中东地区供应风险上升。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-12/doc-iniuxmtr7248554.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-12",
-       "stance": "支持",
-       "note": "高盛将12月布伦特原油预测上调至90美元 因中东面临风险",
-       "ref": "N37"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-12",
-       "stance": "支持",
-       "note": "【高盛将12月布伦特原油价格预测上调至每桶90美元】当地时间10月11日，高盛将12月布伦特原油价格预测上调5美元至每桶",
-       "ref": "N43"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "高盛上调布伦特油价至90美元，可能推高国内成品油零售价格预期",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你驾驶混动车型且经常跑长途，国际油价上涨会直接推高你的用车成本",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "高盛将12月布伦特原油价格预测上调5美元至每桶90美元",
-      "direct": "国际原油供给趋紧带动全球油价中枢上移",
-      "intermediate": "国内成品油调价窗口受此影响面临上调预期",
-      "user_effect": "你驾驶混动车长途出行时的燃油补能开支持续增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-12T02:29:04.133Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261012-3svm4",
-   "created_at": "2026-10-12T02:29:04.133Z",
-   "source": "auto",
-   "title": "油轮阿曼湾遭袭运费飙升",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "一艘油轮在阿曼苏哈尔港附近遭到无人机袭击，超大型油轮运费已飙升至60年来最高水平。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-12",
-       "stance": "支持",
-       "note": "【受美以伊战事影响，超大型油轮运费升至60年来最高水平】近日，美以对伊朗发动的军事打击重塑中东原油贸易格局，叠加船队供给",
-       "ref": "N44"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-12",
-       "stance": "支持",
-       "note": "【一油轮在阿曼附近海域遭无人机袭击】当地时间10月11日，英国海上贸易行动办公室（UKMTO）发布通报称，一艘油轮在阿曼",
-       "ref": "N158"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "阿曼湾油轮遭袭推高海运费，进一步加剧全球能源供应成本担忧",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你拥有混动车并常跑长途，国际地缘冲突带动的能源价格波动最终会传导到你的出行成本中",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-12T02:29:04.133Z"
    },
    "search_sources": []
   }
