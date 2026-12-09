@@ -1,6 +1,592 @@
 {
- "updated_at": "2026-12-09T07:44:13.959Z",
+ "updated_at": "2026-12-09T16:32:28.708Z",
  "items": [
+  {
+   "id": "d20261210-ium38",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "12日起强冷空气影响南方局地或迎降雪",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745686.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月12日起将有一股更强冷空气影响我国，南方部分地区可能会出现降雪天气。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745686.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "北方雪又来了！这次南方也要下？",
+       "ref": "N288"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12日起强冷空气影响南方，可能打乱你本周末前往常德钓鱼的驾车计划",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你周末常从长沙驱车前往常德钓鱼，12日（本周六）起强冷空气影响南方及局地降雪将直接威胁你本周末的出行与路况安全",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "2026年12月12日起更强冷空气将影响南方地区并可能带来局地降雪（依据0）",
+      "direct": "本周六（12月12日）湖南及常德地区气温将显著下降，高速公路及山区路面易出现积雪或结冰",
+      "intermediate": "长途驾车视线受阻、路面附着力下降，户外钓鱼的环境体验与安全风险随之恶化",
+      "user_effect": "你本周末从长沙往返常德钓鱼的行车安全风险上升，行程可能受阻"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "在12月11日晚前关注常德及长张高速沿线最新的天气预警与路况通告，评估并决定是否取消或调整本周六的常德钓鱼行程",
+    "trigger": "12月11日（周五）安排周末日程时",
+    "basis": "提前调整行程可避免恶劣天气下长途驾驶打滑出险的隐患以及因道路封锁滞留高速的隐性成本",
+    "confidence": "高",
+    "review_on": "2026-12-11",
+    "status": "已降级"
+   },
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-zrtv6",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "全国社保基金境内投资管理办法落地",
+   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-09/doc-inkcpxzh6806261.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "财政部、人力资源社会保障部公布《全国社会保障基金境内投资管理办法》，这是该制度25年来首次由暂行办法升格为正式部门规章。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-09/doc-inkcpxzh6806261.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "25年来首次由暂行办法转为正式制度，社保基金境内投资办法落地",
+       "ref": "N212"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "社保基金境内投资办法升级为部门规章，属于宏观政策无近期直接影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "社保基金投资规范升格为部门规章属于国家宏观制度建设，对你个人近期的工作与家庭决策无直接作用",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-7yxza",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "WPS Comate在千余企业场景落地",
+   "url": "https://wallstreetcn.com/livenews/3212822",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "金山办公披露，WPS Comate已接触超500家头部客户，在合同审查、地铁排班等超1000个业务场景实现落地。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【服务超500家头部客户、跑通超千场景，金山办公WPS Comate持续推进组织级AI】12月9日，金山办公在珠海披露，",
+       "ref": "N100"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3212822",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "12月9日，金山办公在珠海披露，7月发布的WPS Comate已接触500余家头部客户，跑通半导体良率分析、地铁排班、合",
+       "ref": "N102"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "金山办公判断企业AI应用正从个人提效转向团队提效并深入切入核心业务。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【服务超500家头部客户、跑通超千场景，金山办公WPS Comate持续推进组织级AI】12月9日，金山办公在珠海披露，",
+       "ref": "N100"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3212822",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "12月9日，金山办公在珠海披露，7月发布的WPS Comate已接触500余家头部客户，跑通半导体良率分析、地铁排班、合",
+       "ref": "N102"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "WPS Comate落地企业业务场景，可作为你流程改进的工作参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理与流程改进工作，了解办公及代码AI在企业场景的落地案例有助于拓宽工作视野，但尚无直接部署动作",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-xww4g",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "谷歌推出企业级AI智能体及Minis",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqehz3996148.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-10",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "谷歌自12月9日起在全球上线Gemini企业版AI智能体，并推出可处理重复性业务的虚拟同事“Minis”。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqehz3996148.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板",
+       "ref": "N12"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3212841",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "谷歌公司推出AI智能体Gemini的企业版。 自12月9日起，Gemini代理将在网页端和移动端分阶段全球上线，原生桌面",
+       "ref": "N67"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "谷歌暗示推出新AI“MINIS”，用于处理重复性业务任务。",
+       "ref": "N70"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "谷歌企业级AI智能体不仅能接入内部软件，还允许企业用户调用OpenAI和Anthropic的大模型。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqehz3996148.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板",
+       "ref": "N12"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcqeie6749313.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "谷歌企业级AI智能体将支持调用OpenAI和Anthropic的模型",
+       "ref": "N80"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "谷歌Gemini智能体将接入OpenAI和Anthropic的模型。",
+       "ref": "N85"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "谷歌推出企业级AI智能体，属于AI工具行业动态，知道即可",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "企业级AI虚拟同事概念与你的运营管理和流程改进职责相关，但因缺乏具体的企业引入计划，目前仅需保持关注",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-hefmt",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "信通院发布大模型测试及AI采用率预测",
+   "url": "https://wallstreetcn.com/livenews/3212820",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中国信通院公布的测试结果显示，2026年大模型综合能力提升超过30%，前沿模型已具备博士级问题求解能力。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【中国信通院全球大模型测试结果公布 领先模型已具备博士级问题求解能力 】中国信通院发布2026年12月“方升”大模型基准",
+       "ref": "N266"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "信通院专家指出，A股上市公司AI采用率预计将于2028年达到90%。",
+     "kind": "推测",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3212820",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "12月8日下午，由中国基金报、浙商证券联合主办的首届潮生大会（浙港科创论坛）在杭州举行。中国信息通信研究院人工智能研究所",
+       "ref": "N108"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【中国信通院宋平：2028年A股上市公司AI采用率将达90%】中国信息通信研究院人工智能研究所产业研究部副主任宋平指出，",
+       "ref": "N114"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "信通院发布大模型测试结果，属于技术能力提升背景信息",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "大模型综合能力提升属于AI行业宏观测试数据，对你目前的运营管理工作尚无直接的落地应用影响",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-wmgtu",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "江铃汽车回应新能源车外放电功能定位",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "江铃汽车澄清其新能源车型搭载的外放电功能主要用于满足户外用电等场景，不能等同于储能技术。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【江铃汽车：公司新能源车型目前搭载的外放电功能，主要满足户外用电等场景】有投资者在互动平台向江铃汽车（000550.SZ",
+       "ref": "N238"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "车企明确外放电定位，可作为你户外钓鱼用电的常识参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你开混动车且常去户外钓鱼，了解车企对外放电功能（非储能、主打户外场景）的澄清有助于规范户外用电认知",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-s1drw",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "湖南友阿股份拟收购尚阳通100%股权",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖南本地企业友阿股份公告称，拟通过发行股份及支付现金方式购买深圳尚阳通科技股份有限公司100%股权。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【友阿股份：拟收购尚阳通100%股权并募集配套资金】友阿股份公告称，公司拟通过发行股份及支付现金的方式，购买深圳尚阳通科",
+       "ref": "N232"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "上海勤学堂拟受让湖南友谊阿波罗控股股份有限公司持有的友阿股份5.01%股份。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【友阿股份：上海勤学堂拟受让公司5.01%股份】友阿股份公告称，信息披露义务人上海勤学堂投资控股有限公司拟通过非公开协议",
+       "ref": "N228"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙本地企业友阿股份拟并购半导体公司，属于本地资本并购动态",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "友阿股份为长沙本地企业，其资本重组属于区域商业新闻，对你的工作与个人生活无明确影响",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-91zck",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "上交所召开专家座谈会研究增量政策",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "上交所于12月9日联合券商、基金、外资机构及专家学者召开座谈会，表示将抓紧研究出台更多增量政策以稳定市场。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【上交所召开市场专家座谈会：对A股市场前景充满信心】12月9日，上交所召开市场专家座谈会，与证券公司、基金公司、保险公司",
+       "ref": "N256"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策】展望明年，我国宏观政策持续发力显效，高水平科技自立自强",
+       "ref": "N257"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "上交所研究增量政策，属于资本市场宏观研讨，暂无直接决策影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "交易所政策研讨属于宏观金融动态，在缺乏你个人投资持仓信息的情况下，无法产生具体决策联系",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261210-k5ki6",
+   "created_at": "2026-12-09T16:32:28.589Z",
+   "source": "auto",
+   "title": "创业板指数编制方案将于12月14日修订",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "易方达基金公告，创业板指数编制方案将于2026年12月14日实施修订，单只样本股权重上限由20%下调至15%。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【易方达基金：旗下两创业板指基金落实指数编制方案修订】易方达基金公告称，创业板指数编制方案将于2026年12月14日实施",
+       "ref": "N307"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "创业板指编制规则14日修订，在缺少理财持仓信息下知道即可",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "指数权重上限调整影响相关指数基金，在未掌握你个人理财配置的情况下，暂无明确行动建议",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T16:32:28.589Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261209-odqo2",
    "created_at": "2026-12-09T07:44:13.945Z",
@@ -39971,498 +40557,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-jzupa",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "全固态电池量产线竣工投产",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "广州巨湾技研在南沙举行全固态电池量产升级竣工投产仪式，这是行业首条通过现有产线技改升级生产固态电池的产线。",
-     "kind": "事实",
-     "level": "B",
-     "note": "新能源电池技术进展",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【巨湾技研从极快充电池延伸至固态电池，吉瓦时级产线投产】10月13日，广州巨湾技研在广州南沙总部基地举行全固态电池量产升",
-       "ref": "N23"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "全固态电池量产线竣工投产，为新能源汽车技术升级奠定基础",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动汽车，电池技术突破属于行业长远动态，了解即可。",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-uq2xg",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "前三季度中国民营企业进出口增长",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714246.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "海关总署发布数据，前三季度我国民营企业进出口22.73万亿元，增长19.1%，占外贸总值56.9%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "外贸宏观数据",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714246.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "海关总署：前三季度我国民营企业进出口22.73万亿元，增长19.1%",
-       "ref": "N74"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "前三季度民营企业进出口保持增长，反映外贸运行稳健",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "宏观外贸数据对了解整体经济活力有参考意义。",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-z8kiu",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "湖南湘江新区动漫出海",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714279.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南湘江新区动画连续剧《恰同学少年》入选“中非中阿视听共享项目”，在海外推广。",
-     "kind": "事实",
-     "level": "B",
-     "note": "湖南本地文化产业动态",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714279.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "湖南湘江新区动漫产业出海观察：从“借船”到“造船”",
-       "ref": "N31"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南湘江新区动漫作品出海，丰富了本地文化产业国际化发展",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身处长沙，本地文化产业动态属于常住城市的背景信息。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-k6x0w",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "湖南江永推进蔬菜移栽机械化",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714266.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南江永县供粤港澳蔬菜基地全面推进秋冬蔬菜移栽“机器换人”，提升现代农业生产效率。",
-     "kind": "事实",
-     "level": "B",
-     "note": "湖南省内农业动态",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714266.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "湖南江永蔬菜移栽“机器换人” 筑牢大湾区“菜篮子”",
-       "ref": "N35"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南江永推进蔬菜移栽机械化，提升现代农业生产效率",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "省内农业机械化推进有助于农产品供应稳定，属于背景信息。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-79v9f",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "国家广电总局持续治理AI魔改视频",
-   "url": "https://www.chinanews.com.cn/gn/2026/10-14/10714192.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家广电总局开展的“AI魔改”视频专项治理取得实效，重点网络视听平台9月共清理违规视频近1.3万条。",
-     "kind": "事实",
-     "level": "B",
-     "note": "网络内容规范治理",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-14/10714192.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "9月清理“AI魔改”违规视频近1.3万条 处置违规账号30余个",
-       "ref": "N162"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "广电总局治理AI魔改视频清理违规内容，规范网络视听生态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "网络内容治理属于行业监管常态，知道即可。",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-5xbbb",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "IMF发布最新世界经济展望",
-   "url": "https://finance.sina.com.cn/stock/y/2026-10-14/doc-inivcxxn0387175.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国际货币基金组织（IMF）发布最新报告，将2026年全球经济增长预期小幅上调至3.1%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "宏观经济全球预测",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/y/2026-10-14/doc-inivcxxn0387175.shtml",
-       "publisher": "股市直击",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "四大证券报头版头条内容精华摘要_2026年10月14日_财经新闻",
-       "ref": "N260"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "IMF小幅上调全球经济增长预期，提供宏观经济参考",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "全球经济预期属于宏观背景，了解即可。",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-cw4ks",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "南方将迎新一轮较强降雨",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-13/10713593.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中央气象台10月13日预报，16日至18日长江中下游以北将有大范围降水，西南地区东部及江南北部等地将出现一次较强降水过程。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-13/10713593.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "中央气象台：16-18日长江中下游以北有大范围降水",
-       "ref": "N17"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-13/10713502.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "东北华北黄淮等地气温走低 南方较强降雨过程即将开启",
-       "ref": "N124"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-13/10712362.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "西南地区东部江南北部等地将有一次较强降水过程 冷空气继续影响东北地区",
-       "ref": "N165"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "周末前往常德澧县、石门钓鱼及户外活动可能会受到降雨与降温天气影响。",
-     "kind": "推测",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长江中下游将迎较强降水，可能对你周末跨城出行带来天气影响",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，长江中下游及江南的降雨天气会直接影响你的出行路况与户外钓鱼活动",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "长江中下游及江南等地将出现较强降雨过程",
-      "direct": "高速及户外路段能见度下降、路面湿滑",
-      "intermediate": "行车安全系数降低，长途行车需减速慢行",
-      "user_effect": "你周末驾车往返常德时的路况变差，行车时间可能延长"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-dzo6y",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "中欧就混动汽车贸易达成谅解",
-   "url": "https://wallstreetcn.com/livenews/3177520",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中欧双方于10月9日以符合世贸组织规则的方式，就混动汽车贸易问题达成谅解。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【华泰证券：乘用车龙头全球化进展顺利 国内盈利预计修复】华泰证券研报指出，10月9日，中欧双方以符合世贸组织规则的方式就",
-       "ref": "N185"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3177520",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "财报季乐观预期与中东风险交织，美股三大指数涨跌互现，存储芯片股重挫；油价走高，黄金下跌。 中国财政部：自2027年4月1",
-       "ref": "N196"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "此项进展阶段性缓解了中欧汽车贸易摩擦升级的风险，有利于国内混动车企海外业务的稳定发展。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "undetermined",
-   "one_liner": "",
-   "undetermined": {
-    "reason": "缺少关于国内混动汽车具体厂商和终端售价变动的直接依据",
-    "missing": "终端混动汽车售价是否会因贸易谅解发生变化"
-   },
-   "relevance": 0,
-   "relevance_reason": "",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-z2xit",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "多家车企固态电池上车提速",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "奇瑞汽车、比亚迪、上汽集团等多家国内车企正加快固态电池研发，奇瑞汽车已确认电池事业部的固态电池研发在稳妥推进中。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【奇瑞汽车、比亚迪、上汽集团等都在抓紧研发 固态电池“上车”提速】多家中国车企的固态电池研发业务进程正在提速。10月12",
-       "ref": "N202"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "随着固态电池技术量产落地，未来新能源及混动车型的续航表现与电池安全性有望迎来提升。",
-     "kind": "推测",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "多车企提速固态电池研发，未来混动车型的续航和安全性有望提升",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动车型，固态电池技术的推进与你所使用的车辆类型相关",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
    },
    "search_sources": []
   }
