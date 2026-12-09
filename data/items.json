@@ -1,6 +1,603 @@
 {
- "updated_at": "2026-12-08T08:21:19.412Z",
+ "updated_at": "2026-12-09T07:44:13.959Z",
  "items": [
+  {
+   "id": "d20261209-odqo2",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "12月10日国内成品油调价预计搁浅",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月10日24时，国内成品油零售限价将迎来新一轮调整窗口。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【机构：明晚成品油调价搁浅概率大】按照成品油调价时间表来看，12月10日（周四）24时，国内成品油零售限价将迎来新一轮调",
+       "ref": "N63"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "据机构预测，本轮国际原油变动幅度未达到50元/吨的调整红线，调价搁浅概率较大。",
+     "kind": "推测",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【机构：明晚成品油调价搁浅概率大】按照成品油调价时间表来看，12月10日（周四）24时，国内成品油零售限价将迎来新一轮调",
+       "ref": "N63"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12月10日油价迎来调整窗口，你长途钓鱼的用车加油成本近期保持稳定",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你开混动车且周末常长途往返常德，本轮国内油价迎来调整窗口。",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月10日24时国内成品油限价迎来新一轮调整窗口[idx:0, claim:0]",
+      "direct": "国内成品油价格到达定期的例行调整节点",
+      "intermediate": "油价调整窗口开启但缺乏明确的大幅调价事实依据",
+      "user_effect": "你往返常德的长途驾驶加油支出短期内保持当前水平"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-1ybzo",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "11月CPI同比增0.6%及金饰价格转降",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年11月全国居民消费价格指数（CPI）同比上涨0.6%，环比下降0.2%。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "11月中国CPI同比涨幅回落至0.6%",
+       "ref": "N138"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【国家统计局：11月份CPI温和上涨，PPI涨幅有所回落】国家统计局城市司首席统计师董莉娟解读2026年11月份CPI和",
+       "ref": "N240"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "中国11月CPI年率 0.6%，预期0.60%，前值0.70%。",
+       "ref": "N241"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "11月黄金饰品价格同比下降8.5%，为2022年3月以来首次同比转降。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "11月中国CPI同比涨幅回落至0.6%",
+       "ref": "N138"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比",
+       "ref": "N234"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "11月金饰价格同比转降8.5%，若你有家庭黄金消费需求可节省预算",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚组建家庭，黄金饰品价格下降及整体物价走势属于家庭消费参考信息。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "2026年11月黄金饰品价格同比下降8.5%[idx:1, claim:1]",
+      "direct": "黄金饰品终端零售价格出现明显回落",
+      "intermediate": "购买金饰等家庭消费项的资金支出门槛降低",
+      "user_effect": "若你近期有购买金饰的家庭消费计划可节省一部分开支"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-vn197",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "阿里整合钉钉团队成立企业AI事业部",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "阿里巴巴宣布成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【阿里巴巴成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队】阿里巴巴宣布在ATH成立企业AI事业部（Ente",
+       "ref": "N167"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该部门旨在面向AI时代打造统一的企业级解决方案。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【阿里巴巴成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊团队】阿里巴巴宣布在ATH成立企业AI事业部（Ente",
+       "ref": "N167"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "阿里成立企业AI事业部整合钉钉，你从事的流程改进未来有望获得新工具",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理与流程改进，企业AI与办公软件整合属于相关的行业工具动态。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "阿里整合千问办公、钉钉等团队成立企业AI事业部[idx:2, claim:0]",
+      "direct": "主流企业级办公软件加速进行AI化重构与功能集成",
+      "intermediate": "企业运营管理与办公流程自动化的可选智能化工具增加",
+      "user_effect": "为你后续推进公司项目管理与流程改进提供了潜在的新技术工具选项"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-bxlqi",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "全国长期护理保险参保人数破3.4亿",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpiaq5610088.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家医保局正推动长期护理保险从试点探索转向全国建制与全面推行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpiaq5610088.shtml",
+       "publisher": "央视",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+       "ref": "N126"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "目前长护险参保人数已突破3.4亿人，累计已有超过460万人享受相关待遇。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpiaq5610088.shtml",
+       "publisher": "央视",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+       "ref": "N126"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长护险推动全国建制参保破3.4亿，为你和家庭的长远养老保障提供政策参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "长护险制度推进关乎你及家庭成员未来的长期护理保障政策趋势。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-rp5zo",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "全国铁路12月28日起实行新列车运行图",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月28日零时起，全国铁路将实行2027年一季度列车运行图。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【全国铁路12月28日起实行新的列车运行图 同步实施动车组列车车次变更】12月28日零时起，全国铁路将实行2027年一季",
+       "ref": "N4"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "调图同时将实施第二批列车车次变更，并启用新的动车组列车车次编码体系。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【全国铁路12月28日起实行新的列车运行图 同步实施动车组列车车次变更】12月28日零时起，全国铁路将实行2027年一季",
+       "ref": "N4"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "全国铁路12月底实行新列车运行图，可作为你后续出行安排的备用参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "虽然你周末去常德多为自驾，但全国铁路调图可作为你跨城远行的备用出行参考。",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-wdd1c",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "12月9日至10日南方多地维持阴雨湿冷",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月9日至10日南方地区维持阴雨天气，福建、广东部分地区有大到暴雨。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【南方湿冷持续多地有暴雨 华北东北将再迎降雪】今明两天（9日至10日），南方仍多阴雨天气，福建、广东部分地区雨势较强，有",
+       "ref": "N247"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "阴雨笼罩之下南方多地气温持续低迷，体感明显湿冷。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "【南方湿冷持续多地有暴雨 华北东北将再迎降雪】今明两天（9日至10日），南方仍多阴雨天气，福建、广东部分地区雨势较强，有",
+       "ref": "N247"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "今明两天南方维持阴雨湿冷，你常住长沙出行需做好防寒保暖与降雨防范",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你常住长沙，今明两天南方持续阴雨湿冷将直接影响你的日常出行与体感。",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月9日至10日南方地区维持阴雨且体感湿冷[idx:8, claim:0,1]",
+      "direct": "长沙所在南方区域持续阴雨降温",
+      "intermediate": "室外体感明显湿冷且道路湿滑",
+      "user_effect": "你今明两天的日常工作通勤需注意添加衣物保暖与出行防滑"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-31ap0",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "警惕房企以约定回购为噱头非法集资",
+   "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745501.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "部分房企假借房产销售之名，通过“售后包租”“约定回购”及高额收益吸引公众资金。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745501.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "房企以“五年回购”为噱头非法集资九百余万元",
+       "ref": "N8"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "此类行为属于非法集资变种，一旦企业资金链断裂，投资者极易面临“钱房两空”风险。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745501.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "房企以“五年回购”为噱头非法集资九百余万元",
+       "ref": "N8"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "官方预警房企约定回购等非法集资风险，提醒你在家庭理财置业时避开陷阱",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "房企售后包租及约定回购风险提示，属于你组建家庭后资产避坑的防范资讯。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261209-5i8ix",
+   "created_at": "2026-12-09T07:44:13.945Z",
+   "source": "auto",
+   "title": "官方提醒冬季微波炉加热防范起火隐患",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-09",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "针对冬季居家安全，官方发布安全提醒，指出部分物品切勿放入微波炉加热，以免引发火灾事故。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-09",
+       "stance": "支持",
+       "note": "一加热就起火！这些东西千万别放进微波炉",
+       "ref": "N271"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "官方发布冬季微波炉加热防火提醒，帮你提升家庭日常使用家电的安全防范",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "冬季微波炉使用安全提醒关乎已婚家庭的日常居家安全。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-09T07:44:13.945Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261208-9kzy6",
    "created_at": "2026-12-08T08:21:19.393Z",
@@ -39856,456 +40453,6 @@
    "relevance_reason": "你驾驶混动车型，固态电池技术的推进与你所使用的车辆类型相关",
    "profile_refs": [
     "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-m3d77",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "长沙新增直飞埃塞俄比亚航线",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "南方航空执飞的广州经停长沙至亚的斯亚贝巴航线于10月12日完成首航，成为中国航司目前唯一通航埃塞俄比亚的航线。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【南航广州经长沙至亚的斯亚贝巴航线首航】由中国南方航空公司执飞的CZ8095航班从广州起飞经停长沙，于12日晚抵达埃塞俄",
-       "ref": "N38"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙新增直飞埃塞俄比亚航线，提升了本地的国际通达性",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住长沙，本地交通枢纽功能的增强让你了解即可",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-a4hes",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "9月生猪价格下滑肉价保持平稳",
-   "url": "https://finance.sina.com.cn/jjxw/2026-10-13/doc-iniuzeau0382895.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "据生猪行业上市公司10月披露的9月份产销数据，当月国内生猪市场价格整体延续下行走势，拉动养殖企业销售收入走弱。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-13/doc-iniuzeau0382895.shtml",
-       "publisher": "证券时报",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "养殖端集中出栏 9月国内生猪价格有所下滑",
-       "ref": "N291"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "生猪出栏价格走低有助于短期内终端市场猪肉零售价格维持平稳。",
-     "kind": "推测",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "生猪价格延续下行，短期内终端市场猪肉价格保持平稳",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "生猪价格回落有助于稳定你的家庭日常买菜和消费支出",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-pw7vj",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "多地金融监管排查快返型人身险",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "多地金融监管局要求辖内人身险公司对“快返型”产品开展排查整改，以防范无序竞争并推动行业回归价值和效益中心。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【“快返型”人身险产品迎排查整改】记者从业内获悉，近日多地金融监管局要求人身险公司对“快返型”产品进行排查整改，防范无序",
-       "ref": "N224"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "多地排查快返型人身险，推动行业回归价值保障",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "该排查属于金融监管层面的行业规范，对家庭资产配置有参考价值",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-x8oa1",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "千问将推出AI助理千问Go",
-   "url": "https://wallstreetcn.com/livenews/3177594",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "千问即将升级发布基于Agent架构的个人AI助理“千问Go！”，能在真实App中代用户执行汽车保养预约、价保退款及航班索赔等复杂任务。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【千问将推出Personal Agent“千问Go！”】10月13日，记者获悉，千问即将升级发布Personal Age",
-       "ref": "N65"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3177594",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "硬AI获悉，千问即将发布个人AI助理“千问Go”。 基于Agent架构与云端环境，该产品突破了短链路指令限制，能处理无固",
-       "ref": "N84"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "该工具通过自动执行多步骤流程，能辅助提升个人生活事务与日常办公的管理效率。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "千问将推出AI助理千问Go，可在真实App中执行复杂任务",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你从事业务单元管理与流程改进工作，此类AI办公与流程助理能帮助提升你的日常工作效率",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 2,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "千问将发布能在真实App中代执行复杂任务的AI助理千问Go",
-      "direct": "AI工具能够自动化处理多步骤的个人与办公事务",
-      "intermediate": "减少你在日常重复性流程和事务管理上的时间耗费",
-      "user_effect": "你管理项目和处理流程改进时，可以利用该工具分担事务性工作，提升人均或个人产出效率"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-03pmh",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "MiniMax入驻天猫销售Token套餐",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "大模型厂商MiniMax于双11前夕独家入驻天猫开设品牌官方旗舰店，上架涵盖Go、Explore、Build等多档M Plan订阅套餐。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【MiniMax独家入驻天猫，双11开卖token套餐】10月13日，双11前夕，国产头部大模型厂商MiniMax正式入",
-       "ref": "N63"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "MiniMax入驻天猫销售Token套餐，大模型服务获取更加便捷",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "大模型套餐上架电商平台方便你获取AI工具，知道即可",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-bbewh",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "应用材料靠AI实现增收不增员",
-   "url": "https://wallstreetcn.com/livenews/3177484",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "半导体设备厂商应用材料公司CEO表示，受益于AI工具在产品研发和质量控制中的应用，预计未来几年公司营收将翻倍，但员工人数不会同比例增加。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3177484",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "应用材料公司预计，未来几年营收将翻倍，但员工人数不会出现同等幅度增长，原因是公司在产品研发和质量控制等领域更加依赖人工智",
-       "ref": "N246"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "这一案例表明AI正在深入企业运营流程，有效提升企业的人均产出与流程效率。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": []
-    }
-   ],
-   "status": "ok",
-   "one_liner": "应用材料公司借助AI实现增收不增员，展现出良好的流程效率",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你从事流程改进与运营管理，该案例为你提供了AI赋能业务运营的参考范本",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "中性",
-     "strength": 2,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "应用材料公司利用AI工具在产品研发和质控中实现增收不增员",
-      "direct": "AI能够有效提升企业运营流程中的人均产出效率",
-      "intermediate": "企业管理层对通过技术手段优化流程和控制人员规模的意愿增强",
-      "user_effect": "你在公司负责流程改进时，可以借鉴此类通过AI提升业务单元人效的思路和方法"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-znu55",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "IMF预警AI将冲击四成工作岗位",
-   "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-10-13/doc-iniuzqsq0461561.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-13",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国际货币基金组织（IMF）总裁格奥尔基耶娃表示，人工智能在推动经济的同时将冲击全球40%的工作岗位，青年群体首当其冲。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-10-13/doc-iniuzqsq0461561.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "IMF 预警：AI 重塑 40% 岗位，青年就业遇冷",
-       "ref": "N158"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "IMF预警AI将冲击四成工作岗位，青年群体首当其冲",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "宏观就业环境的AI冲击提醒你保持对职业技能的迭代意识",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-13T03:37:41.363Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261013-ipekr",
-   "created_at": "2026-10-13T03:37:41.363Z",
-   "source": "auto",
-   "title": "国安部揭露假冒干警诈骗套路",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家安全部发布提醒，有不法分子利用公众对国安机关履职保密性的了解盲区，通过精心塑造虚假人设、冒充国安干警大肆实施诈骗。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-13",
-       "stance": "支持",
-       "note": "【立人设、画大饼……拆解套路三步识破“假国安”骗局】由于国家安全机关履职具有特殊保密要求，部分群众对国家安全机关缺乏了解",
-       "ref": "N192"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国安部揭露假冒干警诈骗套路，提醒公众防范身份仿冒骗局",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "反诈防骗提示有助于保护你和家庭的安全，知道即可",
-   "profile_refs": [
-    "family"
    ],
    "impacts": [],
    "action": null,
