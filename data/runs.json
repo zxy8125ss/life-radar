@@ -2,6 +2,19 @@
  "last_daily": "2026-12-10",
  "log": [
   {
+   "date": "2026-12-11",
+   "ok": false,
+   "added": 0,
+   "note": "Gemini 不可用：gemini-3.6-flash 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. ",
+   "news": {
+    "中新网": 120,
+    "新浪财经7×24": 800,
+    "新浪滚动": 400,
+    "华尔街见闻": 600
+   },
+   "detail": "Gemini 不可用：gemini-3.6-flash 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }  | gemini-3.5-flash-lite 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }  | gemini-3.5-flash-lite 503 { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } } "
+  },
+  {
    "date": "2026-12-10",
    "ok": true,
    "added": 9,
@@ -1232,27 +1245,6 @@
     "after_dedupe": 16,
     "results": 16,
     "rel": "2,0,1,0,0,0,1,0,0,2,0,2,2,0,0,0"
-   },
-   "mode": "news"
-  },
-  {
-   "date": "2026-10-19",
-   "ok": true,
-   "added": 6,
-   "note": "只找到 6 条合格信息",
-   "news": {
-    "新浪财经7×24": 800,
-    "中新网": 120,
-    "华尔街见闻": 600,
-    "新浪滚动": 400
-   },
-   "debug": {
-    "raw": 21,
-    "sample": "{\"title\":\"中东部将迎大风降温与雨雪\",\"claims\":[{\"text\":\"10月19日至21日，新一股较强冷空气将影响我国中东部大部地区，带来大风、降温及雨雪天气。\",\"kind\":\"事实\",\"refs\":[\"N2\",\"N20\",\"N37\"],\"level\":null,\"note\":\"\"}]}",
-    "graded": 21,
-    "after_dedupe": 21,
-    "results": 21,
-    "rel": "2,1,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0"
    },
    "mode": "news"
   }
