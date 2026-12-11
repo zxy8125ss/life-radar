@@ -1,6 +1,537 @@
 {
- "updated_at": "2026-12-11T12:06:04.906Z",
+ "updated_at": "2026-12-11T19:29:25.760Z",
  "items": [
+  {
+   "id": "d20261212-9jfjq",
+   "created_at": "2026-12-11T19:29:25.467Z",
+   "source": "auto",
+   "title": "2027贺岁纪念币规则调整",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747260.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "央行调整2027年贺岁普通纪念币和纪念钞兑换规则，每人预约兑换限额由20枚降至10枚，1人最多代2人办理。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747260.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "中国央行：普通纪念币预约兑换限额调整至每人10枚",
+       "ref": "N66"
+      },
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunfi4938575.shtml",
+       "publisher": "新华网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "遏制炒作！普通纪念币发行机制优化：每人限约调至10枚",
+       "ref": "N177"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747152.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "新变化！普通纪念币这样预约兑换",
+       "ref": "N183"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "2027年贺岁普通纪念币和纪念钞将于2026年12月22日开启预约，2027年1月5日起正式发行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747152.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "新变化！普通纪念币这样预约兑换",
+       "ref": "N183"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "贺岁纪念币兑换限额减半，若你有收藏预约计划需注意额度变化",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "2027年贺岁纪念币预约兑换规则有所调整，若你及家人有预约习惯可留意额度变化。",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T19:29:25.467Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261212-ofqtn",
+   "created_at": "2026-12-11T19:29:25.467Z",
+   "source": "auto",
+   "title": "OpenAI发布大模型GPT-6.3",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcaz4705597.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "OpenAI推出旗舰大模型最新版本GPT-6.3 Astra，定位为端到端协作工具。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcaz4705597.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "OpenAI发布GPT 6.3 Astra",
+       "ref": "N1"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "OpenAI总裁布罗克曼：GPT-6.3 Astra发布，定位为创作前沿的端到端协作工具。",
+       "ref": "N4"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该模型旨在更好地处理代码编写、视觉设计项目及专业工作流程。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214280",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "在推出上一版更新并获得褒贬不一的评价数周后，OpenAI正在发布其最先进的Astra人工智能模型的新版本。 OpenAI",
+       "ref": "N14"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "OpenAI发布GPT-6.3，可为你优化业务流程与项目管理提供新工具参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事运营管理与流程改进工作，新发布的协作大模型在专业工作流程处理上提供了新的效率工具选择。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "OpenAI推出旗舰大模型GPT-6.3 Astra，定位为处理代码与专业工作流程的端到端协作工具",
+      "direct": "AI工具在复杂业务流程梳理和项目协作上的处理能力有所提升",
+      "intermediate": "运营管理与流程改进岗位可选用的自动化与辅助分析工具性能增强",
+      "user_effect": "为你在日常业务流程优化和项目管理工作中提供了潜在的效率提升工具参考"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T19:29:25.467Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261212-dmaol",
+   "created_at": "2026-12-11T19:29:25.467Z",
+   "source": "auto",
+   "title": "毕马威指AI转型核心在业务流程",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "毕马威报告指出，企业AI转型的落脚点在于重新梳理核心业务流程、明确数据权责界限与重塑人机协作机制。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "【毕马威报告：AI转型的落脚点在于重新梳理核心业务流程等】毕马威于12月11日发布的《2026领先不动产科技50报告》提",
+       "ref": "N238"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "仅部署大模型与智能体工具无法实现真正的企业AI转型。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "【毕马威报告：AI转型的落脚点在于重新梳理核心业务流程等】毕马威于12月11日发布的《2026领先不动产科技50报告》提",
+       "ref": "N238"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "毕马威指企业AI转型重在流程重构，为你从事流程改进提供了实践参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你负责公司的流程改进与运营管理，行业报告对于企业业务流程梳理与人机协作的研判可供工作参考。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "毕马威报告指出企业AI转型的落脚点在于重新梳理核心业务流程与重塑人机协作机制",
+      "direct": "企业在推进智能化改造时更加依赖业务流程的深度梳理与规范",
+      "intermediate": "运营管理与流程改进岗位的专业梳理价值在企业实践中进一步凸显",
+      "user_effect": "为你在公司内推进业务流程优化与智能化协作落地方案提供了方法论依据"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T19:29:25.467Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261212-4dtgg",
+   "created_at": "2026-12-11T19:29:25.467Z",
+   "source": "auto",
+   "title": "火山引擎Agent覆盖六成500强",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "火山引擎宣布其企业级Agent已覆盖超过60%的中国500强企业和70%的中国100强企业。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "【火山引擎服务超六成中国500强企业】火山引擎宣布， 目前，超6成中国500强企业、超7成中国100强企业正在选择火山引",
+       "ref": "N255"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该应用已落地汽车、制造、消费、金融、能源等80多个行业。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "【火山引擎服务超六成中国500强企业】火山引擎宣布， 目前，超6成中国500强企业、超7成中国100强企业正在选择火山引",
+       "ref": "N255"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "火山引擎Agent覆盖多数500强企业，反映行业数字化落地趋势",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "企业级智能体在多行业加速落地，反映的流程智能化趋势与你的流程改进工作有所关联。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T19:29:25.467Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261212-h7g72",
+   "created_at": "2026-12-11T19:29:25.467Z",
+   "source": "auto",
+   "title": "国际原油期货价格再次重挫",
+   "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcuspf4879258.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国际原油价格出现大幅重挫，WTI原油日内跌幅达7.5%报75.71美元/桶，布伦特原油跌幅达7.0%报83.78美元/桶。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcuspf4879258.shtml",
+       "publisher": "21世纪经济报道",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "比特币跳水击穿4.6万美元，国际油价跌超7%，黄金跌破3690美元，美股芯片股普涨",
+       "ref": "N70"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3214201",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "WTI原油日内跌幅达7.5%，报75.71美元/桶；布伦特原油日内跌幅达7.0%，报83.78美元/桶。此前美国众议院投",
+       "ref": "N97"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "中东地区地缘政治风险溢价削退与市场避险情绪升温共同引发了算法抛售。",
+     "kind": "推测",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvcat3160795.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "油价重挫 避险情绪蔓延引发算法交易抛售",
+       "ref": "N6"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3214201",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "WTI原油日内跌幅达7.5%，报75.71美元/桶；布伦特原油日内跌幅达7.0%，报83.78美元/桶。此前美国众议院投",
+       "ref": "N97"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfm6290178.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "油价重挫 避险情绪升温叠加供应充足预期影响",
+       "ref": "N229"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油价格大跌超7%，你周末远途自驾的混动车加油成本有望随之降低",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你驾驶混动车且周末常往返常德长途自驾，国际油价大幅下跌预示国内油价近期大概率下调。",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "国际原油期货价格单日重挫超7%",
+      "direct": "国内成品油调价周期的原油变化率拉低，挂牌零售价下调概率显著上升",
+      "intermediate": "混动车型后续燃油补充的单价成本将随之下滑",
+      "user_effect": "你周末长途自驾前往常德钓鱼的日常加油开支有所降低"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T19:29:25.467Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261212-e7odx",
+   "created_at": "2026-12-11T19:29:25.467Z",
+   "source": "auto",
+   "title": "中东部将迎两轮大范围雨雪",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "气象部门预计12月中旬冷空气频繁，中东部地区将在12日至15日、17日至20日先后经历两轮大范围雨雪过程。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "两轮大范围雨雪“接踵而至” 中国中东部将现持续低温冰冻天气",
+       "ref": "N127"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747134.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+       "ref": "N250"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "两轮过程将带来持续低温冰冻天气，局地降雪量或突破历史同期极值，应急部门已开展专题防范调度。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747118.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "明起将有两轮大范围雨雪冰冻过程 多部门及14省份会商防范应对",
+       "ref": "N240"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747134.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+       "ref": "N250"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12日至15日中东部迎雨雪冰冻天气，你本周末前往常德钓鱼的长途自驾受阻",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你身在长沙且周末常前往常德澧县、石门钓鱼，12日至15日的大范围雨雪冰冻天气将直接影响你本周末的长途自驾出行。",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月12日至15日中东部地区将迎来大范围雨雪及持续低温冰冻天气",
+      "direct": "湖南中北部及常德周边道路易出现积雪结冰和湿滑现象",
+      "intermediate": "长沙往返常德、澧县和石门的高速公路与省道路况恶化，行驶安全隐患及滞留风险激增",
+      "user_effect": "你本周末前往常德钓鱼的长途自驾行程受受阻，面临道路结冰与交通安全隐患"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "暂缓或取消本周末（12月12日-13日）前往常德澧县、石门的自驾钓鱼行程",
+    "trigger": "12月12日至13日拟安排周末外出钓鱼时",
+    "basis": "12-15日大范围雨雪冰冻覆盖湖南及常德地区，高速路面极易结冰引发事故或导致严重拥堵滞留，调整行程可直接规避出行安全风险与时间损失",
+    "confidence": "高",
+    "review_on": "2026-12-15",
+    "status": "待办"
+   },
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T19:29:25.467Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261211-kjk3r",
    "created_at": "2026-12-11T12:06:04.780Z",
@@ -40259,360 +40790,6 @@
      "confidence": "高"
     }
    ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-z590q",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "江南华南等多地将有较强降雨",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714781.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月15日起至19日，新一股冷空气自西向东影响我国，湖南、湖北、江西、安徽部分地区有大暴雨或暴雨，需加强交通、旅游和城市运行等安全管理。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714781.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "湖南江西等地有大雨或暴雨 明日起我国降水将增多增强",
-       "ref": "N17"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714776.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "新一股冷空气携降雨降温来袭 北方将迎同期少见强降雨",
-       "ref": "N27"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714766.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "贵州湖南江西等地有较强降水 新一轮冷空气将自西向东影响我国大部地区",
-       "ref": "N46"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南等多地未来几天有强降雨，你周末出行需关注天气变化",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你经常驾车前往常德钓鱼，大范围持续降雨会影响路况。",
-   "profile_refs": [
-    "long_trip",
-    "vehicle_type"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "15日至19日湖南部分地区有大暴雨或暴雨",
-      "direct": "交通出行条件变差，涉水或湿滑路面增多",
-      "intermediate": "周末长途驾车环境复杂，可能影响出行计划",
-      "user_effect": "你在进行周末跨市出行时需要更加注意车辆安全与路线规划"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-cejpr",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "多地落实住房公积金新政",
-   "url": "https://wallstreetcn.com/livenews/3178937",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "新修订的《住房公积金管理条例》施行以来，多地因地制宜优化住房公积金政策，明确开展自住住房装修提取公积金等业务。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "【加大住房消费支持力度，多地落实住房公积金新政】9月20日，新修订的《住房公积金管理条例》正式施行。《条例》落地以来，多",
-       "ref": "N141"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3178937",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "9月20日，新修订的《住房公积金管理条例》正式施行。《条例》落地以来，多地因地制宜优化住房公积金政策，明确开展自住住房装",
-       "ref": "N143"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "多地优化公积金政策支持自住装修提取",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "如果你近期有房屋装修计划，可以关注长沙本地是否跟进此项政策。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-kgnz1",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "我国已开通104项跨地区社保服务",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714801.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家社保公共服务平台已开通104项全国性、跨地区服务，全国社保业务线上办理量已提升到80%以上。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714801.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "我国已开通104项全国性跨地区社保服务",
-       "ref": "N12"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3178883",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "记者从人力资源社会保障部了解到，截至目前，国家社保公共服务平台已开通104项全国性、跨地区服务，累计提供服务113.53",
-       "ref": "N204"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "社保跨省服务增至104项，线上办理更便捷",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身处职场，未来如有跨地区社保转移需求可直接线上办理。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-clnu8",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "中欧混动汽车贸易达成谅解",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中欧双方以符合世贸组织规则的方式就混动汽车贸易达成谅解，并继续推进电动车反补贴案价格承诺程序。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "【中信建投：当前乘用车内需悲观预期已充分定价，建议积极把握中长期周期底部配置买点】中信建投研报指出，本周中欧双方以符合世",
-       "ref": "N62"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中欧就混动汽车贸易达成谅解，对国内混动车市相对利好",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动车型，该动态关乎你所用车型的行业大环境。",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-cutqu",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "监管排查银保渠道快返型人身险",
-   "url": "https://wallstreetcn.com/livenews/3178938",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "有关监管部门已下发通知，针对部分公司在银保渠道开发的“快返型”产品要求人身险法人机构排查整改，落实报行合一。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3178938",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "近日从业内获悉，有关监管部门已下发《关于开展“快返型”产品排查整改的通知》，针对部分公司在银保渠道开发的“快返型”产品，",
-       "ref": "N140"
-      },
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-15/doc-inivfmze4525432.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "监管部门出手整治“长险短做”“快返型”产品被叫停 推动险企负债端回归保障本源",
-       "ref": "N249"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "监管排查银保渠道快返型人身险，部分理财型保险面临调整",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为家庭经济支柱，若配置有相关保险可作一般了解。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-1l869",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "9月CPI与PPI同比涨幅均扩大",
-   "url": "https://finance.sina.com.cn/roll/2026-10-15/doc-inivfmze4525390.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家统计局数据显示，9月份全国CPI同比上涨0.9%，涨幅比上月扩大；PPI同比上涨5.0%，呈温和回升态势。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-15/doc-inivfmze4525390.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "9月CPI、PPI同比涨幅均扩大 四季度回升态势有望延续",
-       "ref": "N250"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-15/doc-inivhawr7414046.shtml",
-       "publisher": "中国证券报-中证网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "9月CPI同比上涨0.9%",
-       "ref": "N271"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "9月CPI与PPI同比涨幅均扩大，物价呈温和回升态势",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为家庭成员需要关注日常消费支出的物价变动。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
    "action": null,
    "validation_notes": [],
    "trace": {
