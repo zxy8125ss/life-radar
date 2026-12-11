@@ -1,6 +1,846 @@
 {
- "updated_at": "2026-12-09T16:32:28.708Z",
+ "updated_at": "2026-12-11T12:06:04.906Z",
  "items": [
+  {
+   "id": "d20261211-kjk3r",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "12日起大范围雨雪冰冻袭中东部",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747030.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月12日起，中东部将迎来持续性大范围雨雪冰冻天气，雪线将达到今冬以来最南方位。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747030.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "雪线跨过长江，河南湖北等地局地将迎大暴雪",
+       "ref": "N44"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746978.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "波及20余省份！两轮大范围雨雪冰冻无缝衔接 雪线将抵今冬来最南",
+       "ref": "N65"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "17日起还将有一轮雨雪冰冻天气接踵而至，部分地区降水具有极端性。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746978.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "波及20余省份！两轮大范围雨雪冰冻无缝衔接 雪线将抵今冬来最南",
+       "ref": "N65"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12日起大范围雨雪冰冻袭中东部，你周末往返常德跨市驾车钓鱼需防范积雪结冰",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你周末常驾车前往常德澧县、石门一带钓鱼，12日起的大范围雨雪冰冻天气将严重影响跨市高速出行安全与户外环境",
+   "profile_refs": [
+    "long_trip",
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月12日起中东部将迎来持续性大范围雨雪冰冻天气(idx 0, claim 0)",
+      "direct": "长沙至常德及澧县、石门段高速公路与山区路面易积雪结冰，驾车出行风险陡增",
+      "intermediate": "周末长途跨市驾驶受阻，野外钓点环境恶劣且存在安全隐患",
+      "user_effect": "你本周末前往常德钓鱼的行程面临交通滞留风险与道路安全隐患"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "调整或暂缓本周末前往常德澧县、石门等地的跨市驾车钓鱼行程；如必须出行，请提前检查混动车辆胎压与防滑链等安全装备",
+    "trigger": "12月12日湖南中北部出现明显雨雪降温或长张高速发布管制/结冰预警",
+    "basis": "大范围雨雪冰冻极易引发高速管制或冰雪路面打滑事故，取消或推迟长途出行可规避人员安全风险及滞留损失",
+    "confidence": "高",
+    "review_on": "2026-12-13",
+    "status": "已降级"
+   },
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-jwoib",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "后续：12月10日成品油调价落实搁浅",
+   "url": "https://wallstreetcn.com/livenews/3213250",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-10",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "按现行国内成品油价格机制测算，12月10日前10个工作日平均价格相比上次调价金额每吨不足50元。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213250",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "11月26日国内成品油价格调整以来，国际市场原油价格震荡运行，按现行国内成品油价格机制测算，本次调价的前10个工作日平均",
+       "ref": "N219"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "本次国内汽、柴油价格不作调整，调价正式搁浅。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213250",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "11月26日国内成品油价格调整以来，国际市场原油价格震荡运行，按现行国内成品油价格机制测算，本次调价的前10个工作日平均",
+       "ref": "N219"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12月10日国内成品油调价搁浅，你目前加油用油成本保持不变",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车型且有长途出行需求，成品油价格搁浅意味着你近期加油成本维持原样",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月10日前10个工作日平均价格相比上次调价金额不足50元，汽柴油价格不作调整(idx 1, claim 0, claim 1)",
+      "direct": "国内汽柴油零售限价在本次调价窗口保持原价",
+      "intermediate": "加油站汽油零售价格未发生变动",
+      "user_effect": "你驾驶混动车辆加油的直接燃油支出短期内无变化"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-2iv4f",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "固态锂电池安全国家标准研讨会召开",
+   "url": "https://wallstreetcn.com/livenews/3213430",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-10",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "固态锂电池和电池组安全技术规范国家标准启动会在北京召开。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213430",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "12月10日，固态锂电池和电池组安全技术规范国家标准启动会在北京召开。宁德时代、比亚迪、国轩高科、中创新航、欣旺达动力、",
+       "ref": "N189"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "宁德时代、比亚迪等多家电池企业代表参会并对征求意见稿框架进行了讨论。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213430",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "12月10日，固态锂电池和电池组安全技术规范国家标准启动会在北京召开。宁德时代、比亚迪、国轩高科、中创新航、欣旺达动力、",
+       "ref": "N189"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "固态锂电池安全国标启动研讨，对你目前混动车使用无直接影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你拥有混动车辆，固态电池标准制定属于远期行业规范，短期内不影响你的车辆使用或换车决策",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-lq1kq",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "湖南张家界天子山出现雾凇云海",
+   "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747098.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月11日，湖南张家界武陵源天子山景区出现雾凇与云海同框的景观。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747098.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "雾凇云海齐现张家界天子山",
+       "ref": "N11"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "张家界天子山出现雾凇云海景观，湖南省内呈现冬日景观",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你生活在湖南长沙，张家界自然景观资讯属于省内旅游参考，若无近期旅游计划仅需了解",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-gg6az",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "中央经济工作会议部署监测AI就业影响",
+   "url": "https://wallstreetcn.com/livenews/3213697",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年中央经济工作会议指出，要强化就业优先政策。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213697",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "AI担忧叠加美联储加息前景，美股重挫3%，英伟达跌超5%，美元大涨创21个月新高，金银、比特币大跳水。 中央经济工作会议",
+       "ref": "N102"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "会议明确提出要加强对人工智能就业影响的监测评估和有效应对。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213697",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "AI担忧叠加美联储加息前景，美股重挫3%，英伟达跌超5%，美元大涨创21个月新高，金银、比特币大跳水。 中央经济工作会议",
+       "ref": "N102"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "中央经济工作会议部署监测AI就业影响，属于宏观政策关注方向",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理工作，AI对就业的宏观监测政策目前尚未对你的岗位带来直接操作性改变",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-2hg45",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "中央经济工作会议提涉企政策过渡期",
+   "url": "https://wallstreetcn.com/livenews/3213394",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-10",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中央经济工作会议要求强化宏观政策取向一致性评估的约束力。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213394",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "中央经济工作会议12月9日至10日在北京举行。会议指出，要加强各类政策统筹协调。强化宏观政策取向一致性评估的约束力。涉企",
+       "ref": "N193"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "会议强调涉企重大政策调整需充分听取地方和企业意见，并留出合理过渡期。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213394",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "中央经济工作会议12月9日至10日在北京举行。会议指出，要加强各类政策统筹协调。强化宏观政策取向一致性评估的约束力。涉企",
+       "ref": "N193"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "涉企重大政策调整需留过渡期，有利于企业稳定运营预期",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事项目管理与流程改进，涉企政策过度期要求有利于宏观营商环境稳定，但目前无直接具体落地项目",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-ywchy",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "官方部署实施适度宽松货币政策",
+   "url": "https://wallstreetcn.com/livenews/3213462",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-10",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "政策明确将继续实施适度宽松的货币政策，保持流动性充裕。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213462",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "货币政策方面，本次会议继续要求“实施适度宽松的货币政策”，并明确提出“综合运用降准降息等多种货币政策工具，保持流动性充裕",
+       "ref": "N180"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "官方提出将综合运用降准降息等多种货币政策工具。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3213462",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-10",
+       "stance": "支持",
+       "note": "货币政策方面，本次会议继续要求“实施适度宽松的货币政策”，并明确提出“综合运用降准降息等多种货币政策工具，保持流动性充裕",
+       "ref": "N180"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "官方部署实施适度宽松货币政策，保持流动性充裕",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "宽松货币政策与降准降息属于总体金融环境调控，暂时对你的个人财务没有直接变动依据",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-ns1ky",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "专家建议细化未成年人直播退款规则",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "网络直播法律治理调研座谈会在北京举行，研讨未成年人打赏与监护人退款问题。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "查明实际打赏人 细化未成年人退款规则",
+       "ref": "N46"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "专家建议应查明实际打赏人，并进一步细化未成年人退款规则与平台保护义务。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "查明实际打赏人 细化未成年人退款规则",
+       "ref": "N46"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "专家建议细化未成年人直播退款规则，涉及网络治理法律研讨",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚，未成年人打赏退款规则研讨属于法律治理建议，对你目前家庭生活尚无直接影响",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-tgo7p",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "我国首个饮用水水源地水质国标发布",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746980.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746980.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "我国首个饮用水水源地水质国标发布",
+       "ref": "N61"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "这是我国第一个针对饮用水水源功能单独制定的水环境质量标准。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746980.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "我国首个饮用水水源地水质国标发布",
+       "ref": "N61"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "首个饮用水水源地水质国标发布，有助于远期保障饮水安全",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "饮用水水源地国家标准发布属于生态环境标准，长期来看有助于保障你及家庭的日常饮水安全",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-74e0t",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "后续：布伦特原油跌破85美元桶",
+   "url": "https://wallstreetcn.com/livenews/3214060",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "布伦特原油价格自2026年8月以来首次跌破每桶85美元，日内跌幅近6%。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214060",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "布伦特原油价格自8月以来首次跌破85美元，日内跌近6%。WTI原油日内跌幅达6.0%，报77美元/桶。",
+       "ref": "N23"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "WTI原油日内跌幅达到6.0%，报77美元/桶。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214060",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "布伦特原油价格自8月以来首次跌破85美元，日内跌近6%。WTI原油日内跌幅达6.0%，报77美元/桶。",
+       "ref": "N23"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油大跌超5%，你后续混动车加油成本有望迎来下调",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你开混动车且常走长途，国际原油价格大跌将拉低国内调价参考变化率，或能降低后续加油成本",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "布伦特原油和WTI原油日内跌幅均近6%(idx 16, claim 0, claim 1)",
+      "direct": "国际油价显著下跌拉低国内成品油本轮周期的原油变化率",
+      "intermediate": "下一轮国内成品油调价窗口开启时汽柴油价格下调概率加大",
+      "user_effect": "你驾驶混动车进行日常通勤与跨市长途时的加油支出有望进一步降低"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-9bxld",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "中央经济工作会议部署解决民企欠款",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中央经济工作会议从优化金融供给到解决拖欠账款问题进行了一系列政策部署。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+       "ref": "N17"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "相关部署旨在为民营企业发展提供坚实的政策保障。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+       "ref": "N17"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "中央经济工作会议部署解决民企拖欠账款问题",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营管理与项目管理，清理拖欠账款有利于改善民企营商环境，但具体传导至你所在业务单元的依据不足",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261211-fadz5",
+   "created_at": "2026-12-11T12:06:04.780Z",
+   "source": "auto",
+   "title": "央行支持汇金公司发挥类平准基金功能",
+   "url": "https://wallstreetcn.com/livenews/3214096",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-11",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中国人民银行党委会议强调防范处置重点领域金融风险，守住不发生系统性金融风险底线。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214096",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能】12月11日，中国人民银行党",
+       "ref": "N7"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3213993",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "全国金融系统工作会议12月11日在京召开。中共中央政治局委员、中央金融委员会办公室主任何立峰出席会议并讲话。他强调，要继",
+       "ref": "N50"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "央行明确要发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214096",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-11",
+       "stance": "支持",
+       "note": "【中国央行：发挥支持资本市场的两项货币政策工具作用，支持中央汇金公司发挥“类平准基金”功能】12月11日，中国人民银行党",
+       "ref": "N7"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "央行支持汇金发挥类平准基金功能，维护资本市场稳定",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "央行政策表态旨在稳定资本市场整体预期，但对你个人的理财与投资无具体直接的操作指引",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-11T12:06:04.780Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261210-ium38",
    "created_at": "2026-12-09T16:32:28.589Z",
@@ -39781,782 +40621,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-2uhb9",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "AI辅助办公面临法律与合规风险",
-   "url": "https://www.chinanews.com.cn/fz/2026/10-15/10714760.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "近期有员工因使用外部AI工具辅助办公遭企业辞退，法官提示职场应用AI存在合规与边界风险。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/fz/2026/10-15/10714760.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "员工使用外部AI工具辅助办公遭辞退，法官提示",
-       "ref": "N66"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "员工因使用外部AI辅助办公遭辞退，职场AI应用需防范合规风险",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司从事运营管理与流程改进工作，日常或会接触办公效率工具。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-z3txk",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "职场软监控与员工隐私安全引担忧",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714755.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "市面上出现通过软件实时截屏、查看聊天记录等职场“软监控”手段，引发公众对员工隐私安全的担忧。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-15/10714755.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "职场“软监控”引担忧：“隐形监控”之下，隐私安全何在？",
-       "ref": "N86"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "职场软监控现象引发隐私担忧，提醒注意办公终端合规",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司担任运营管理岗，职场环境的相关动态值得知悉。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-j2i4r",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "网购共享充电宝陷乱扣费争议",
-   "url": "https://finance.sina.com.cn/consume/xiaofei/2026-10-15/doc-inivevcf7719672.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "近期消费者关于共享充电宝在归还后系统仍持续计费的吐槽明显增多，存在相关消费陷阱。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/consume/xiaofei/2026-10-15/doc-inivevcf7719672.shtml",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "归还了充电宝还一直扣钱？这几个坑越来越多人在吐槽",
-       "ref": "N244"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "共享充电宝乱扣费争议增多，消费时需留意归还结算状态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在日常外出生活中可能会使用共享充电宝。",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-0kbps",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "中欧就混动汽车贸易达成共识",
-   "url": "https://wallstreetcn.com/livenews/3178388",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中欧双方在贸易投资磋商机制下就混动汽车、电动汽车贸易问题开展了密集磋商并达成共识。",
-     "kind": "事实",
-     "level": "A",
-     "note": "有利于混动车主后续的行业与贸易预期",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3178388",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "中国汽车工业协会发布关于中欧混动汽车、电动汽车磋商共识的声明，近日，中欧双方秉持相互尊重、平等协商的原则，在贸易投资磋商",
-       "ref": "N34"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714301.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "中国汽车工业协会：欢迎并支持中欧混动汽车、电动汽车磋商共识",
-       "ref": "N37"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【中国汽车工业协会：愿继续发挥桥梁纽带作用，支持中欧在贸易投资磋商机制下相向而行】10月14日，中国汽车工业协会发布关于",
-       "ref": "N40"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【中欧就混动汽车、电动汽车磋商达成共识 专家解读】近日，中欧在贸易投资磋商机制下持续对话，双方本着相互尊重、平等协商的原",
-       "ref": "N254"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中欧就混动汽车贸易达成共识，对你日常驾驶的混动车型后续行业预期带来利好",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动汽车出行，中欧混动汽车贸易共识与你的车辆所属品类相关。",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-cohpr",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "湖南北部等多地将迎暴雨",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-14/10714304.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月14日至15日，湖南北部等地局地有大暴雨，并伴有短时强降水等强对流天气，中央气象台已发布暴雨蓝色预警。",
-     "kind": "事实",
-     "level": "B",
-     "note": "提醒注意周末出行及常德方向路况",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-14/10714304.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "中国气象局启动重大气象灾害暴雨四级应急响应",
-       "ref": "N14"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-14/10714136.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "贵州湖北湖南江西等地降雨较强 新一轮冷空气即将影响我国",
-       "ref": "N215"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-14/10714118.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "贵州湖南江西等地有较强降水 新一轮冷空气将自西向东影响我国大部地区",
-       "ref": "N230"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南北部有大暴雨并伴强对流，你周末常去常德钓鱼需提前注意行车安全",
-   "undetermined": null,
-   "relevance": 3,
-   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，湖南北部暴雨天气将直接影响你的长途出行路况。",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "10月14日至15日湖南北部等地局地有大暴雨并伴短时强降水",
-      "direct": "常德及周边高速公路和路段可能出现积水或视线不良",
-      "intermediate": "周末前往常德钓鱼的长途驾驶风险上升",
-      "user_effect": "你周末驾车前往常德时可能遭遇恶劣天气和道路拥堵，增加行车安全隐患"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": {
-    "do": "检查车辆雨刮器与轮胎状况，并关注天气预报调整周末出行时段或路线",
-    "trigger": "本周准备驾车前往常德钓鱼前",
-    "basis": "暴雨天气下高速路况存在积水滑溜风险，提前防范可有效避免因视线不佳或路况突变造成的行程延误与安全隐患",
-    "confidence": "高",
-    "review_on": "2026-10-17",
-    "status": "待办"
-   },
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-l6wtx",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "9月CPI同比涨幅扩大至0.9%",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714169.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年9月份，全国居民消费价格指数（CPI）同比上涨0.9%，涨幅比上月扩大0.1个百分点。",
-     "kind": "事实",
-     "level": "A",
-     "note": "宏观物价水平变化",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714169.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "国家统计局：2026年9月份CPI、PPI同比涨幅均扩大",
-       "ref": "N173"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【国家统计局城市司首席统计师董莉娟解读2026年9月份CPI和PPI数据】9月份，居民消费价格指数（CPI）环比上涨0.",
-       "ref": "N195"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3178290",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "中国9月CPI同比0.9%，同比涨幅为三个月高点，前值为0.8%。 中国9月PPI同比5.0%，同比涨幅为2022年6月",
-       "ref": "N203"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "9月份猪肉价格环比上涨1.2%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "家庭日常肉菜消费参考",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【国家统计局：9月猪肉价格上涨1.2%】9月份，食品烟酒及在外餐饮类价格环比上涨0.2%，影响CPI上涨约0.06个百分",
-       "ref": "N202"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "9月CPI涨幅扩大且猪肉价格上涨，对你的家庭日常食品消费支出有微幅拉动",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你已建立家庭，宏观物价及肉类价格变动会直接影响你的家庭日常生活消费预算。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "9月份全国CPI同比上涨0.9%且猪肉价格环比上涨1.2%",
-      "direct": "肉类等部分日常食品采购价格出现小幅上扬",
-      "intermediate": "家庭餐桌采购成本小幅增加",
-      "user_effect": "你的家庭日常生活开支中食品单项支出将出现微幅上升"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-xr98t",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "9月PPI同比上涨5.0%",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714169.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年9月份，全国工业生产者出厂价格指数（PPI）同比上涨5.0%，涨幅为2022年6月以来最高。",
-     "kind": "事实",
-     "level": "A",
-     "note": "工业及大宗商品价格数据",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714169.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "国家统计局：2026年9月份CPI、PPI同比涨幅均扩大",
-       "ref": "N173"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3178290",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "中国9月CPI同比0.9%，同比涨幅为三个月高点，前值为0.8%。 中国9月PPI同比5.0%，同比涨幅为2022年6月",
-       "ref": "N203"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "9月PPI同比上涨5.0%创阶段新高，对宏观经济运行产生影响但对你近期生活无直接触发",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司运营管理工作，了解宏观工业品价格走势对洞察宏观经济有参考价值。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-cdjmw",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "国际油价高位震荡与地缘风险",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-14/doc-inivcxxp7263340.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受中东局势及地缘冲突影响，国际油价近期在94-105美元/桶区间波动，摩根士丹利等机构将第四季度布伦特原油预期上调至105美元/桶。",
-     "kind": "事实",
-     "level": "A",
-     "note": "直接影响混动车主的出行加油成本预测",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-14/doc-inivcxxp7263340.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "光大期货能源化工类日报10.14",
-       "ref": "N214"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-14/doc-inivcxxn0400251.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "摩根大通上调第四季度、明年第一季度布伦特现货原油价格预期",
-       "ref": "N253"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "摩根士丹利将第四季度布伦特原油价格预期上调每桶5美元至105美元。",
-       "ref": "N275"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/2026-10-14/doc-inivctrq0497121.shtml",
-       "publisher": "21世纪经济报道",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "国际油价拉升，金银下跌，美以商讨重启对伊军事行动，沙特首都再传爆炸声",
-       "ref": "N280"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价高位震荡且机构上调预期，将推高你的混动车长途出行加油成本",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你拥有混动车并经常长途自驾，国际油价上涨会直接推高你的日常及周末远行加油花销。",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "国际油价近期在94-105美元/桶区间波动且机构上调原油预期",
-      "direct": "国内成品油零售价格面临维持高位或进一步上调的压力",
-      "intermediate": "汽车日常燃油补能单价上升",
-      "user_effect": "你周末常去常德长途钓鱼以及日常通勤的燃油支出将会增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-ze0tj",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "国家医保局探索医疗价格预立项",
-   "url": "https://wallstreetcn.com/livenews/3178377",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家医保局提出探索建立医疗服务价格预立项制度，支持更多医药新技术新产品加快进入临床规模化应用。",
-     "kind": "事实",
-     "level": "A",
-     "note": "医保与医疗服务新政",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3178377",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "据国家医保局消息，10月13日，国家医疗保障局党组召开会议，会议要求，要积极支持医药科技创新。探索建立医疗服务价格预立项",
-       "ref": "N60"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【国家医保局：探索建立医疗服务价格预立项制度 支持更多医药新技术新产品加快进入临床规模化应用】据国家医保局消息，10月1",
-       "ref": "N65"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "【国家医保局：加强医保目录和支付管理 强化医药价格管理】据国家医保局消息，10月13日，国家医疗保障局党组召开会议，传达",
-       "ref": "N67"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国家医保局探索医疗价格预立项，有助于未来新医药技术普及但当前对你无直接影响",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你已成家立业，医保和医疗服务价格机制的改革与你的家庭健康保障长期相关。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-mzzzw",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "Visa获准境内筹备清算机构",
-   "url": "https://finance.sina.com.cn/jjxw/2026-10-14/doc-inivcpix8655616.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行批准威士信息技术（北京）有限公司（Visa全资企业）筹备银行卡清算机构。",
-     "kind": "事实",
-     "level": "A",
-     "note": "金融支付领域开放动态",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-14/doc-inivcpix8655616.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "Visa独资企业获批筹备国内银行卡清算机构",
-       "ref": "N237"
-      },
-      {
-       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-10-14/doc-inivctrq0496136.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "银行卡清算市场将再添新主体，央行批准Visa在境内筹备银行卡清算机构",
-       "ref": "N282"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "Visa获准境内筹备清算机构，属于金融支付开放动态对你个人支付体验暂无实质影响",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "支付清算机构筹备属于宏观金融开放进展，知道即可。",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-r3afq",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "商务部等推进汽车流通消费改革",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714215.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "相关部门提出深入推进汽车流通消费改革试点，加快破除汽车流通消费领域不合理限制性措施，创新汽车使用管理模式。",
-     "kind": "事实",
-     "level": "B",
-     "note": "汽车消费政策导向",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714215.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "七部门再出组合拳 汽车消费期待迎来新转机",
-       "ref": "N127"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "商务部等推进汽车流通消费改革，长期有利于改善汽车使用环境",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你拥有混动汽车，汽车流通与使用管理模式创新与你的车生活相关。",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261014-46r5v",
-   "created_at": "2026-10-14T05:19:27.764Z",
-   "source": "auto",
-   "title": "央行开展560亿元逆回购操作",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714162.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-14",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行于10月14日开展560亿元7天期逆回购操作，中标利率维持1.40%不变。",
-     "kind": "事实",
-     "level": "A",
-     "note": "公开市场流动性保持平稳",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-14/10714162.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "10月14日央行开展560亿元7天期逆回购操作",
-       "ref": "N189"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3178279",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "中国央行今日开展560亿元人民币7天期逆回购操作，利率1.40% （上次为1.40%）。今日无逆回购到期。",
-       "ref": "N205"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-14",
-       "stance": "支持",
-       "note": "央行公告称，开展560亿元人民币7天期逆回购操作，利率1.40%，持平于此前1.40%的水平。",
-       "ref": "N207"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行开展逆回购操作保持流动性平稳，对你的资金环境无直接影响",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "公开市场操作属于宏观流动性管理，知道即可。",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-14T05:19:27.764Z"
    },
    "search_sources": []
   }
