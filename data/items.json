@@ -1,6 +1,684 @@
 {
- "updated_at": "2026-12-11T19:29:25.760Z",
+ "updated_at": "2026-12-12T18:03:35.912Z",
  "items": [
+  {
+   "id": "d20261213-7usp3",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "湖南启动低温雨雪冰冻灾害Ⅳ级应急响应",
+   "url": "https://wallstreetcn.com/livenews/3214411",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖南省应急委员会决定自12月12日18时起，启动低温雨雪冰冻灾害Ⅳ级应急响应。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214411",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "湖南省应急委员会发布通知，根据气象预报和当前天气形势，依据《湖南省低温雨雪冰冻灾害应急预案（试行）》有关规定，省应急委决",
+       "ref": "N36"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【湖南启动低温雨雪冰冻灾害四级应急响应】湖南省应急委员会发布通知，根据气象预报和当前天气形势，依据《湖南省低温雨雪冰冻灾",
+       "ref": "N40"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "国家防灾减灾救灾委员会、应急管理部针对湖南、湖北等五省启动了国家低温雨雪冰冻灾害Ⅳ级应急响应。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747506.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
+       "ref": "N63"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰冻灾害四级应急响应。（新华社）",
+       "ref": "N64"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南启动冰冻灾害应急响应，建议你暂缓本周末去常德钓鱼的长途行程",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你常住长沙且周末常驾车前往常德钓鱼，湖南启动冰冻灾害应急响应将影响你的道路通行与安全",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "湖南省启动低温雨雪冰冻灾害Ⅳ级应急响应（idx 0）",
+      "direct": "长沙往返常德的高速公路出现结冰、限行或拥堵风险",
+      "intermediate": "周末驾车前往常德澧县、石门钓鱼的长途路程通行难度与安全风险上升",
+      "user_effect": "本周末去常德钓鱼的计划受到直接影响，驾车出行面临卡在高速或发生滑倒碰撞的隐患"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "推迟或取消本周末驾车前往常德澧县、石门钓鱼的行程",
+    "trigger": "本周末原计划驾车前往常德钓鱼",
+    "basis": "冰冻灾害会导致长张高速及周边道路结冰封路或事故高发，放弃出行可避免数小时拥堵滞留及交通事故风险",
+    "confidence": "高",
+    "review_on": "2026-12-14",
+    "status": "待办"
+   },
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-bvy9d",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "2027年医保目录新增107种药品",
+   "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvyhi2930687.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家医保局完成2026年国家医保药品目录调整，2027年起将新增107个药品品种纳入医保报销。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【2026年全国医疗保障工作会议在北京召开】2026年12月12日，全国医疗保障工作会议在北京召开。会议要求，扎实做好2",
+       "ref": "N89"
+      },
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvyhi2930687.shtml",
+       "publisher": "滚动播报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "2027年医保工作“划重点”",
+       "ref": "N189"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5473374.shtml",
+       "publisher": "央视新闻客户端",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "国家医保局：药品集采锚定“每年百元控慢病”",
+       "ref": "N214"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtym2971070.shtml",
+       "publisher": "界面",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "2027年新增107种药品可由医保报销",
+       "ref": "N224"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "2027年医保新增107种药品，你及家庭未来的保障范围将有所扩大",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚且有家庭，新增医保药品入库关乎医疗保障，但2027年才实施目前无直接影响",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-cw7kz",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "职工医保个账有望购买商业健康保险",
+   "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5473374.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家医保局表示将持续探索拓展职工医保个人账户资金使用范围，支持职工用个人账户资金购买符合条件的商业健康保险。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5473374.shtml",
+       "publisher": "央视新闻客户端",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "国家医保局：药品集采锚定“每年百元控慢病”",
+       "ref": "N214"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【职工医保个账有望买商保产品】记者12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将持续探索拓展职工医保个",
+       "ref": "N221"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "职工医保个账未来可买商业险，你及家庭未来多了一项保障选择",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你作为在职员工，医保个人账户未来若能购买商业健康险可为家庭增加保障选择，但目前仍处于政策探索期",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-khr0b",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "未来5年集采药拟实现定额报销",
+   "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyv5954137.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家医保局将用5年左右时间推进集采药品医保支付标准落地，实现目录内集采药按照集采中选价“定额报销”，超出部分由个人自付。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyv5954137.shtml",
+       "publisher": "一财网",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "“定额报销”推向全国，集采药医保支付标准5年实施到位",
+       "ref": "N201"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3214357",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将大力推进集采药品医保支付标准落地，用5年左右时间实现目录",
+       "ref": "N212"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5473374.shtml",
+       "publisher": "央视新闻客户端",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "国家医保局：药品集采锚定“每年百元控慢病”",
+       "ref": "N214"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtym2974744.shtml",
+       "publisher": "证券时报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "未来5年逐步实现集采药“定额报销”",
+       "ref": "N218"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【未来5年逐步实现集采药定额报销】记者12月12日从2026年全国医疗保障工作会议上获悉，国家医保局将大力推进集采药品医",
+       "ref": "N225"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "未来集采药拟定额报销，对你及家庭远期医疗支出有潜在影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "集采药定额报销关系到家庭未来医疗支出，但为5年长期规划且当前无具体实施细则",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-ytj26",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "明年将发超长期特别国债支持以旧换新",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747581.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "财政部表示明年将实施更加积极有效的财政政策，发行超长期特别国债支持“两重”建设和“两新”（以旧换新）工作。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【财政部明年将发行超长期特别国债 支持“两重”建设“两新”工作】记者12日从财政部了解到，明年将实施更加积极有效的财政政",
+       "ref": "N16"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "中央经济工作会议提出优化消费品以旧换新政策，外界预期2027年以旧换新补贴仍将延续，但补贴资源将向优质产能倾斜。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747581.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "以旧换新政策着眼长期撬动消费",
+       "ref": "N44"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【媒体：2027国补还在，但有新变化】2027年的以旧换新，有新变化。中央经济工作会议提出“优化消费品以旧换新政策”。外",
+       "ref": "N127"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "明年将继续发国债支持以旧换新，对你未来大件消费产生间接影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "以旧换新补贴政策延续可能影响消费决策，但你已开混动车且短期无置换需求",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-ome88",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "湖北启动低温雨雪冰冻四级应急响应",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747465.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖北省防办于12月12日16时启动低温雨雪冰冻灾害Ⅳ级应急响应，预计强降雪冰冻过程将持续一周以上，最大积雪深度可达25厘米以上。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【湖北启动四级应急响应 积极应对低温雨雪冰冻天气】针对大范围雨雪天气来袭，湖北省防办和省防减救灾办12日16时正式启动低",
+       "ref": "N22"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747465.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
+       "ref": "N83"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖北启动冰冻灾害响应，你常去的常德周边天候可能受波及",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "湖北启动冰冻灾害响应，虽然你常去的常德紧邻湖北，但湖南本土已有响应且主要行程在省内",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-tba9g",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "远光软件发布企业级AI数字孪生平台",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版），主打让AI直接成为企业生产系统的一部分而非外挂形式。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "【远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）】近日，2026年远光软件生态伙伴交流会在珠海举行。会上，远光",
+       "ref": "N92"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "企业级AI数字孪生平台发布，可供你在流程改进工作中作技术参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你负责公司流程改进与运营管理，企业级AI流程平台可作为了解行业技术应用的参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-4t7c8",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "国际油价再大跌且英国敦促油企降价",
+   "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcvpsv4591989.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月11日国际原油期货价格大幅下挫，单日最大跌幅超7%，跌至今年8月以来的最低水平。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/wm/2026-12-12/doc-inkcvpsv4591989.shtml",
+       "publisher": "滚动播报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "金价银价，跌了！油价，暴跌→",
+       "ref": "N247"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikr3126009.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "大宗商品综述：油价下挫 铝价走低 金价反弹",
+       "ref": "N275"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "英国财政大臣在监管报告指出加油站未及时传导国际油价跌幅后，强硬要求石油零售商下调终端售价。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214309",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "英国财政大臣约翰·希利（John Healey）在竞争与市场管理局（CMA）发布报告指出加油站未能及时将国际油价下跌传导",
+       "ref": "N314"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际油价单日大跌超7%，你驾驶混动车长途出行的油耗成本有望降低",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你开混动车且周末常跑长途，国际油价大幅下跌预示国内油价未来有下调空间",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "国际原油期货价格单日大幅下挫超7%（idx 0）",
+      "direct": "国内成品油调价参考的周期原油变化率走低",
+      "intermediate": "下一轮国内汽柴油零售限价下调概率增加",
+      "user_effect": "你周末往返常德长途驾车时的加油开支小幅减少"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-vnxfh",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "长沙望城推出乡村稻田咖啡馆旅游新体验",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747460.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "长沙望城区团山湖村利用闲置农房改造出稻田咖啡馆，为游客打造在室内品咖啡、观赏户外农机穿梭作业的乡村游体验。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747460.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "（走进中国乡村）乡村游成新风尚 长沙望城为民众带来新体验",
+       "ref": "N87"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙望城推出乡村稻田咖啡馆，为你本地周末休闲提供新去处",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙，望城新增乡村旅游景点为你本地周末休假提供了更多休闲选择",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261213-aoynf",
+   "created_at": "2026-12-12T18:03:35.896Z",
+   "source": "auto",
+   "title": "央行明确保持社会综合融资成本低位运行",
+   "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpss5559863.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "央行行长潘功胜主持召开党委会议强调，要认真实施好适度宽松的货币政策，保持社会综合融资成本在低位运行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvpss5559863.shtml",
+       "publisher": "证券时报",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "央行：保持社会综合融资成本低位运行",
+       "ref": "N249"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "央行保持融资成本低位运行，对你及家庭的借贷或理财有远期影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "适度宽松货币政策影响宏观利率环境，对你及家庭的存款或贷款成本有潜在间接作用",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-12T18:03:35.896Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261212-9jfjq",
    "created_at": "2026-12-11T19:29:25.467Z",
@@ -520,9 +1198,11 @@
     "basis": "12-15日大范围雨雪冰冻覆盖湖南及常德地区，高速路面极易结冰引发事故或导致严重拥堵滞留，调整行程可直接规避出行安全风险与时间损失",
     "confidence": "高",
     "review_on": "2026-12-15",
-    "status": "待办"
+    "status": "已降级"
    },
-   "validation_notes": [],
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
    "trace": {
     "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
     "analyze_model": "gemini-3.6-flash",
@@ -40156,648 +40836,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-nofy2",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "中小银行上调存款利率",
-   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-10-16/doc-inivkncr7840127.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "近日多家中小银行密集上调存款利率，大额存单、特色存单等存款产品利率突破2%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-10-16/doc-inivkncr7840127.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "部分中小银行“加息”揽储",
-       "ref": "N28"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "多家中小银行上调存款利率，部分特色存款产品突破2%",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "作为已婚家庭的成员，银行存款利率的调整可能会进入你对家庭闲置资金配置的观察视野",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-gt3ya",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "美以就打击伊朗预案磋商",
-   "url": "https://wallstreetcn.com/livenews/3179698",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "以色列总理内塔尼亚胡与美国国务卿鲁比奥通电话，就对伊朗实施军事打击计划进行磋商。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3179698",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "当地时间15日，据以色列方面援引以色列安全官员消息称，以色列与西方情报显示伊朗正采取军事方面的“极端举措”，因此以色列总",
-       "ref": "N152"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【以色列官员称美以就打击伊朗预案进行磋商】当地时间15日，据以色列方面援引以色列安全官员消息称，以色列与西方情报显示伊朗",
-       "ref": "N157"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "美以就打击伊朗预案进行磋商，地缘政治风险引发市场对能源供应的关注",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "中东地缘局势可能引发国际油价波动，从而间接影响你驾驶混动车的燃油使用成本",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-wh2si",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "两岸媒体来湘联合采访启动",
-   "url": "https://www.chinanews.com.cn/gn/2026/10-15/10715360.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-15",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "第21届海峡两岸媒体记者来湘联合采访活动于10月15日晚在湖南长沙市启动。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-15/10715360.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "探寻乡村发展变迁 海峡两岸媒体来湘联合采访启动",
-       "ref": "N289"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "第21届海峡两岸媒体记者来湘联合采访活动在长沙启动",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "活动在你的常住城市长沙举行，可能带来部分地段的交通管制或新闻知悉需求",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-p49q8",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "Meta开源全新AI模型权重",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-16/doc-inivkfvz8190626.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "Meta发布了专为编程和AI智能体设计的Muse Spark Open大模型权重文件，供开发者下载和二次修改。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-16/doc-inivkfvz8190626.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "Meta推出“最强”开源权重大模型 可在苹果电脑本地运行",
-       "ref": "N140"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3179636",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "Meta Platforms宣布正在发布Muse Spark Open的“权重”——即允许开发者自行运行和适配模型的参数",
-       "ref": "N221"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【Meta发布开源AI模型 核心尖端技术仍保持闭源‌】Meta平台公司正开放其Muse Spark开源模型的权重文件，供",
-       "ref": "N223"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "Meta开源全新AI编程和智能体大模型权重，供开发者下载使用",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司从事流程改进与项目管理，开源AI大模型的更新可能会为你未来优化业务流程提供技术参考工具",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-4qarf",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "德国拟与英伟达开展AI合作",
-   "url": "https://finance.sina.com.cn/world/2026-10-16/doc-inivivha4690548.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "德国联邦政府计划与英伟达开展大规模合作，投入数亿欧元推动人工智能在工业领域的应用。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【德国拟同英伟达签署AI合作协议，或涉及数亿欧元投资】据报道，德国计划同英伟达达成一项广泛的合作协议，旨在推动AI在德国",
-       "ref": "N69"
-      },
-      {
-       "url": "https://finance.sina.com.cn/world/2026-10-16/doc-inivivha4690548.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "报道：德国政府拟与英伟达合作推进AI项目",
-       "ref": "N233"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3179574",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "据知情人士透露，德国政府计划与英伟达展开合作，以推动人工智能（AI）在工业领域的应用。德国政府据悉将为该项目投入数亿欧元",
-       "ref": "N299"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "德国拟与英伟达合作投入数亿欧元推动AI在工业领域应用",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "工业AI应用推广的行业趋势，可能会对你所在的运营管理和流程改进岗位带来长期的管理方法启示",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-0v71b",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "财政部将在香港发行国债",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-16/10715411.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国财政部将于10月23日在香港特别行政区发行155亿元人民币国债。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-16/10715411.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "财政部将于10月在香港发行155亿元人民币国债",
-       "ref": "N25"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "财政部将于10月23日在香港发行155亿元人民币国债",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "离岸人民币国债发行丰富了固定收益投资品种，可以作为你家庭理财资产配置的参考信息",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-sqaco",
-   "created_at": "2026-10-16T01:26:40.301Z",
-   "source": "auto",
-   "title": "国际油价收盘涨跌不一",
-   "url": "https://wallstreetcn.com/livenews/3179661",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "截至10月15日收盘，纽约商品交易所11月交货的轻质原油期货价格收于每桶97.97美元，涨幅为3.03%；12月交货的伦敦布伦特原油期货价格收于每桶105.92美元，跌幅为0.13%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【国际油价15日涨跌不一】截至当天收盘，纽约商品交易所11月交货的轻质原油期货价格上涨2.88美元，收于每桶97.97美",
-       "ref": "N138"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3179661",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "WTI 11月原油期货收涨2.88美元，涨幅将近3.03%，报97.97美元/桶，逼近9月15日收盘位100.75美元，",
-       "ref": "N163"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价维持高位震荡，你开混动车且周末跑长途，出行燃油成本面临上涨压力",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末常去常德澧县、石门钓鱼需要驾车出行，国际油价高位震荡会直接传导至国内油价。",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "国际油价收于高位且受地缘局势支撑",
-      "direct": "国内成品油零售价存在上调或高位维持预期",
-      "intermediate": "你周末驾车前往常德钓鱼的燃油消耗成本增加",
-      "user_effect": "你每周末长途往返常德的用车出行支出小幅上升"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:26:40.301Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-mu4zk",
-   "created_at": "2026-10-16T01:26:40.301Z",
-   "source": "auto",
-   "title": "美国EIA原油库存超预期大幅下降",
-   "url": "https://wallstreetcn.com/livenews/3179606",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "美国至10月9日当周EIA原油库存减少855.7万桶，创2月以来最大单周降幅。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "美国至10月9日当周EIA原油库存 -855.7万桶，预期-28.8万桶，前值-318.6万桶。 美国至10月9日当周E",
-       "ref": "N247"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3179606",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "据美国能源信息署（EIA），美国上周EIA原油库存下降856万桶，彭博用户预计减少240万桶、分析师预期增加9.55万桶",
-       "ref": "N248"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "美国EIA原油库存大幅下降，支撑国际油价高位，推升你的出行成本",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你经常驾车跑长途去钓鱼，美国原油库存超预期下降将进一步推高油价，增加你的用车开支。",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "美国EIA原油库存减少855.7万桶创单周大降",
-      "direct": "国际原油供给偏紧支撑油价走高",
-      "intermediate": "国内成品油价格面临上调或居高不下",
-      "user_effect": "你周末往返常德钓鱼的混动车辆加油成本增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:26:40.301Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-p4p4l",
-   "created_at": "2026-10-16T01:26:40.301Z",
-   "source": "auto",
-   "title": "美伊就打击伊朗预案进行磋商",
-   "url": "https://wallstreetcn.com/livenews/3179698",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "以色列与西方情报显示伊朗正采取军事方面的“极端举措”，以色列总理内塔尼亚胡与美国国务卿鲁比奥通电话，就对伊朗实施军事打击计划进行磋商。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3179698",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "当地时间15日，据以色列方面援引以色列安全官员消息称，以色列与西方情报显示伊朗正采取军事方面的“极端举措”，因此以色列总",
-       "ref": "N135"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【以色列官员称美以就打击伊朗预案进行磋商】当地时间15日，据以色列方面援引以色列安全官员消息称，以色列与西方情报显示伊朗",
-       "ref": "N140"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "美伊就打击预案磋商加剧地缘局势紧张，间接推高国际油价增加你的出行成本",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末经常驾车去常德钓鱼，地缘政治引发的油价波动会直接传导至你的加油开支中。",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "美伊就对伊朗军事打击计划进行磋商",
-      "direct": "中东地缘政治风险升级推升国际油价预期",
-      "intermediate": "国内成品油零售限价面临上行压力",
-      "user_effect": "你周末长途驾车去常德钓鱼的燃油成本上升"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:26:40.301Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261015-jia2d",
-   "created_at": "2026-10-15T01:37:49.132Z",
-   "source": "auto",
-   "title": "湖南发布暴雨与大雾黄色预警",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南省气象台于10月15日继续发布暴雨黄色预警，湘北大部、湘中部分地区将出现暴雨，常德西南部、益阳东部等地局地有大暴雨并伴有短时强降水。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "【湖南发布暴雨黄色预警】湖南省气象台10月15日8时继续发布暴雨黄色预警：预计15日8时至16日8时，湘北大部、湘中部分",
-       "ref": "N51"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "【中央气象台发布暴雨蓝色预警 局地将有雷暴大风等强对流天气】中央气象台10月15日06时继续发布暴雨蓝色预警：预计，10",
-       "ref": "N114"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "湖南省气象台于10月15日7时发布大雾黄色预警，预计早晨湘北、湘中大部分地区将出现雨雾，局部能见度低于200米，对交通产生较大影响。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-15",
-       "stance": "支持",
-       "note": "【湖南发布大雾黄色预警，局部能见度低于200米】湖南省气象台10月15日7时发布大雾黄色预警：预计15日早晨，湘北、湘中",
-       "ref": "N110"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南发布暴雨和大雾预警，你周末常去常德钓鱼需防范路况",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，长张高速及湘北是必经之路。",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "湖南常德西南部局地有大暴雨并伴有大雾，能见度低于200米",
-      "direct": "高速公路及国省道局部路段通行受阻或能见度极低",
-      "intermediate": "周末前往湘北钓鱼的出行时间拉长，行车安全风险上升",
-      "user_effect": "你周末驾车前往常德钓鱼时，需应对恶劣天气导致的行车缓慢和安全隐患"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-15T01:37:49.132Z"
    },
    "search_sources": []
   }
