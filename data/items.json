@@ -1,6 +1,297 @@
 {
- "updated_at": "2026-12-12T18:03:35.912Z",
+ "updated_at": "2026-12-13T17:35:14.468Z",
  "items": [
+  {
+   "id": "d20261214-g54ha",
+   "created_at": "2026-12-13T17:35:14.451Z",
+   "source": "auto",
+   "title": "湖南启动低温雨雪冰冻Ⅳ级响应",
+   "url": "https://wallstreetcn.com/livenews/3214411",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖南省应急委员会决定自12月12日18时起启动低温雨雪冰冻灾害四级应急响应。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214411",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "湖南省应急委员会发布通知，根据气象预报和当前天气形势，依据《湖南省低温雨雪冰冻灾害应急预案（试行）》有关规定，省应急委决",
+       "ref": "N34"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3214394",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰冻灾害四级应急响应。（新华社）",
+       "ref": "N40"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "14日晚至16日白天湖南省内大部分地区将有冻雨，湘西北局地暴雪，北风加大局地阵风7～9级。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214477",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-13",
+       "stance": "支持",
+       "note": "湖南省气象台预计，未来三天，湖南将出现雨雪天气过程，其中14日晚至16日白天省内大部分地区有冻雨，湘西北局地暴雪；北风加",
+       "ref": "N1"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "今晚起湖南将现大范围冻雨与暴雪，直接影响你在长沙及省内的驾车出行",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你常住长沙且常跑湘西北，今晚至16日全省大范围冻雨和局地暴雪将直接影响你的行车安全与出行",
+   "profile_refs": [
+    "city",
+    "long_trip",
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "14日晚至16日白天湖南大部分地区将有冻雨，湘西北局地暴雪，北风加大局地阵风7～9级（依据 claim 1）",
+      "direct": "长沙市区及省内主要高速公路易出现路面结冰、湿滑和视线受阻",
+      "intermediate": "驾驶混动车辆出行时轮胎附着力下降、防滑控车难度增加，且低温会导致电池续航衰减",
+      "user_effect": "你在长沙日常驾车通勤及省内出行面临行车安全隐患与用车能耗增加"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-13T17:35:14.451Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261214-lovbg",
+   "created_at": "2026-12-13T17:35:14.451Z",
+   "source": "auto",
+   "title": "国家向湖南等调运救灾物资",
+   "url": "https://wallstreetcn.com/livenews/3214471",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-13",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家粮食和物资储备局按应急管理部调令向湖南等地调运棉被、棉大衣、温暖包等1.5万件中央救灾物资。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214471",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-13",
+       "stance": "支持",
+       "note": "12月13日，针对本轮低温雨雪天气影响，根据地方救灾救助工作需要，按照应急管理部调令，国家粮食和物资储备局向河南、湖北、",
+       "ref": "N2"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国家向湖南调运棉被等救灾物资，保障省内防寒救灾需求",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住湖南，该举措属于省内应对寒潮的防灾物资保障，知晓即可",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-13T17:35:14.451Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261214-dupa9",
+   "created_at": "2026-12-13T17:35:14.451Z",
+   "source": "auto",
+   "title": "中东部将迎大范围雨雪冰冻",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747922.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-13",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12日至15日中东部多地气温将持续偏低，部分地区有大到暴雪或冻雨。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747922.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-13",
+       "stance": "支持",
+       "note": "两轮低温雨雪冰冻天气接连来袭，下周开启“冰冻周”！",
+       "ref": "N8"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3214366",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "根据气象部门最新预报，预计12月中旬，我国中东部地区气温将持续偏低，并伴有低温雨雪冰冻天气。12日至15日，陕西南部、山",
+       "ref": "N50"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "中东部迎大范围雨雪冰冻天气，可关注整体降温趋势",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住的长沙属于中东部雨雪降温覆盖区域，知晓宏观天气情况即可",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-13T17:35:14.451Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261214-oyeu3",
+   "created_at": "2026-12-13T17:35:14.451Z",
+   "source": "auto",
+   "title": "新能源车外放电多元应用",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747820.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-13",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "在长沙国际车展上展示了新能源汽车外接电露营、座椅放倒变卧室等多元生活场景应用。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747820.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-13",
+       "stance": "支持",
+       "note": "不止代步 中国新能源汽车拓展多元生活场景",
+       "ref": "N21"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙车展展示新能源车外放电应用，可供你日常用车参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车且常住长沙，车展展示的车载外放电等拓展场景可作为了解",
+   "profile_refs": [
+    "city",
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-13T17:35:14.451Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261214-mvpjq",
+   "created_at": "2026-12-13T17:35:14.451Z",
+   "source": "auto",
+   "title": "财政部部署明年积极财政政策",
+   "url": "https://wallstreetcn.com/livenews/3214413",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-12",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "财政部强调明年要实施更加积极有效的财政政策，并发行超长期特别国债。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3214413",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-12",
+       "stance": "支持",
+       "note": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。会议强",
+       "ref": "N33"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "财政部部署明年实施积极财政政策，属于宏观政策动向",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "国家宏观财政政策部署属于宏观经济环境信息，可作为你了解经济走势的背景参考",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-13T17:35:14.451Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261213-7usp3",
    "created_at": "2026-12-12T18:03:35.896Z",
@@ -40479,363 +40770,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-17T01:22:22.309Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261017-pc9qj",
-   "created_at": "2026-10-17T01:22:22.309Z",
-   "source": "auto",
-   "title": "联想发售搭载AI智能体的新款AIPC",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "联想YOGA Pro 15 RTX Spark超级AIPC于10月16日开售，搭载NVIDIA RTX Spark芯片并内置天禧AI个人超级智能体。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【联想YOGA Pro 15 RTX Spark正式开售】10月16日，联想YOGA Pro 15 RTX Spark超",
-       "ref": "N263"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "联想发售搭载AI智能体的新款AIPC，对你的个人电脑选购或更换有参考意义",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司从事项目管理和流程改进，个人办公设备的智能化升级可能会提升你的办公体验",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "中性",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "联想发售搭载AI智能体的新款AIPC",
-      "direct": "市场上可供选择的高端办公电脑增加",
-      "intermediate": "如果你近期有更换个人办公电脑的需求，可关注此类AI终端",
-      "user_effect": "影响你在购置电子产品时的选择范围与预算支出"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "低"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-17T01:22:22.309Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261017-exlan",
-   "created_at": "2026-10-17T01:22:22.309Z",
-   "source": "auto",
-   "title": "超60家轮胎企业因原料上涨集中提价",
-   "url": "https://finance.sina.com.cn/jjxw/2026-10-17/doc-inivnkuz8231102.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-17",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "因原材料橡胶价格大涨，已有超60家轮胎企业集中提高产品出厂价，终端零售单条涨价20至30元。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-17/doc-inivnkuz8231102.shtml",
-       "publisher": "滚动播报",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "60余家轮胎企业集中提价：涨价难追原料涨势",
-       "ref": "N94"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "轮胎企业因原料上涨集中提价，将推高你更换车辆轮胎的维护成本",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你拥有混动车辆且周末频繁跑长途，轮胎磨损较快，轮胎涨价会增加你的用车维护成本",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "超60家轮胎企业因橡胶原料上涨集中提价，终端单条涨价20至30元",
-      "direct": "汽车轮胎零售价格上升",
-      "intermediate": "你因周末常跑长途导致轮胎磨损消耗，后续更换轮胎的支出增加",
-      "user_effect": "更换一套轮胎多花约80至120元"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-17T01:22:22.309Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-2ylxq",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "全国大降温与大范围雨雪",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-16/10715396.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月16日至19日，冷空气将自西向东影响长江中下游及其以北大部地区，西北地区东部、华北、黄淮等地最高气温将刷新今年下半年来新低。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【大范围雨雪明起进入最强时段 北方大部气温将创新低】今天（10月16日）至19日，冷空气将自西向东影响长江中下游及其以北",
-       "ref": "N42"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-16/10715396.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "冷空气发威北方大部气温将创新低 大范围雨雪明起进入最强时段",
-       "ref": "N45"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "降温的同时大范围降水登场，北方多地将出现同期少见的强降雨。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【大范围雨雪明起进入最强时段 北方大部气温将创新低】今天（10月16日）至19日，冷空气将自西向东影响长江中下游及其以北",
-       "ref": "N42"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-16/10715396.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "冷空气发威北方大部气温将创新低 大范围雨雪明起进入最强时段",
-       "ref": "N45"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "全国大范围降温雨雪来袭，你周末出行需关注天气变化防范道路湿滑",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常去常德澧县石门一带，大范围降温雨雪天气会影响你的出行视线和路况",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-pc96n",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "国际油价与柴油供应动态",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-16/doc-inivivha4704590.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国际能源署（IEA）成员国同意尽快释放超过2000万桶柴油储备以应对燃油价格飙升。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【10月16日隔夜要闻一览】 1、全球燃油价格飙升，国际能源署成员国周四在理事会关于能源市场与安全的官方声明中表示，各方",
-       "ref": "N101"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-16/doc-inivivha4704590.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "国际能源署将尽快释放超2000万桶柴油储备",
-       "ref": "N218"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "10月15日收盘，纽约商品交易所11月交货的轻质原油期货价格上涨3.03%，收于每桶97.97美元；12月交货的伦敦布伦特原油期货价格下跌0.13%，收于每桶105.92美元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "【国际油价15日涨跌不一】截至当天收盘，纽约商品交易所11月交货的轻质原油期货价格上涨2.88美元，收于每桶97.97美",
-       "ref": "N155"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3179661",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "WTI 11月原油期货收涨2.88美元，涨幅将近3.03%，报97.97美元/桶，逼近9月15日收盘位100.75美元，",
-       "ref": "N180"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价高位震荡且国际释放柴油储备，你的混动车受燃油波动影响有限",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动车型，国际油价的变动会通过国内成品油零售价传导到你的日常出行成本中",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261016-60xhs",
-   "created_at": "2026-10-16T01:44:46.254Z",
-   "source": "auto",
-   "title": "美国EIA原油库存超预期大降",
-   "url": "https://finance.sina.com.cn/world/2026-10-16/doc-inivivfx7919854.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-16",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "美国截至10月9日当周EIA除却战略储备的商业原油库存减少855.7万桶，创2月以来最大单周降幅。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/world/2026-10-16/doc-inivivfx7919854.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "EIA：美国上周原油库存减少855.7万桶 预估中值为增加15万桶",
-       "ref": "N213"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "美国至10月9日当周EIA原油库存 -855.7万桶，预期-28.8万桶，前值-318.6万桶。 美国至10月9日当周E",
-       "ref": "N262"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3179606",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "据美国能源信息署（EIA），美国上周EIA原油库存下降856万桶，彭博用户预计减少240万桶、分析师预期增加9.55万桶",
-       "ref": "N263"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "美国EIA原油库存超预期大降，对国际油价短期走势形成一定支撑",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动车型，美国原油库存下降推动的油价波动会间接影响你平时的加油支出",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-16T01:44:46.254Z"
    },
    "search_sources": []
   }
