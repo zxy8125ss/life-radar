@@ -1,6 +1,173 @@
 {
- "updated_at": "2026-12-13T17:35:14.468Z",
+ "updated_at": "2026-12-14T19:07:17.110Z",
  "items": [
+  {
+   "id": "d20261215-1xpb2",
+   "created_at": "2026-12-14T19:07:17.094Z",
+   "source": "auto",
+   "title": "湖南北部等部分地区地质灾害风险高",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "自然资源部对湖北、湖南、重庆等地启动地质灾害防御Ⅳ级响应，湖南北部等部分地区发生地质灾害的风险较高。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-14",
+       "stance": "支持",
+       "note": "【自然资源部对湖北湖南重庆启动地质灾害防御Ⅳ级响应】据气象部门预报，未来几天，湖北、湖南、重庆等地雨雪冰冻天气过程还将持",
+       "ref": "N182"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南北部地质灾害风险较高，你本周末前往常德钓鱼需注意防范",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你周末常去常德澧县和石门一带钓鱼，湖南北部地质灾害风险高直接影响你近期自驾路线与出行安全",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "自然资源部对湖南等地启动地质灾害防御Ⅳ级响应，湖南北部发生地质灾害风险较高（idx 0-0）",
+      "direct": "常德澧县、石门等山区及沿线道路发生滑坡、塌方的风险上升",
+      "intermediate": "周末自驾前往当地钓鱼路线的道路通行受阻或安全隐患增加",
+      "user_effect": "可能导致你本周末的钓鱼出行受阻，增加山路自驾驾驶安全风险"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-14T19:07:17.094Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261215-x1eb8",
+   "created_at": "2026-12-14T19:07:17.094Z",
+   "source": "auto",
+   "title": "湖南施行项目用地预审与选址新规",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748589.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-14",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖南省自然资源厅印发的《湖南省建设项目用地预审与选址管理办法》自2026年12月14日起施行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748589.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-14",
+       "stance": "支持",
+       "note": "湖南出台办法规范建设项目用地预审与选址",
+       "ref": "N179"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "湖南施行建设项目用地新规，是否影响你的项目管理工作取决于公司业务",
+   "undetermined": {
+    "reason": "缺少你所在公司的具体行业与业务范围信息，无法确认项目管理职责是否包含建设项目用地预审与选址",
+    "missing": "公司所属行业及具体业务类型"
+   },
+   "relevance": 1,
+   "relevance_reason": "你在湖南长沙从事项目管理与流程改进，但尚不明确公司业务是否涉及建设项目用地预审",
+   "profile_refs": [
+    "city",
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-14T19:07:17.094Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261215-ks3mt",
+   "created_at": "2026-12-14T19:07:17.094Z",
+   "source": "auto",
+   "title": "国家发布首个低温心脑血管风险提示",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家疾控局、国家卫生健康委、中国气象局联合发布首个国家级低温心脑血管健康风险提示。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-14",
+       "stance": "支持",
+       "note": "【首个国家级低温心脑血管健康风险提示发布】12月14日，国家疾控局、国家卫生健康委、中国气象局联合发布首个国家级低温心脑",
+       "ref": "N299"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "三部门发布低温心脑血管风险提示，你冬季户外钓鱼需注意保暖",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你冬季经常前往户外钓鱼且已婚照顾家庭，需关注低温降温天气下的健康防护",
+   "profile_refs": [
+    "family",
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-14T19:07:17.094Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261214-g54ha",
    "created_at": "2026-12-13T17:35:14.451Z",
@@ -40516,250 +40683,6 @@
       0
      ],
      "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-17T01:22:22.309Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261017-g55i3",
-   "created_at": "2026-10-17T01:22:22.309Z",
-   "source": "auto",
-   "title": "国常会部署深化拓展“人工智能+”行动",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-10-17/doc-inivnepc8307296.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-17",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国务院常务会议听取“人工智能+”行动进展情况汇报，要求以落地应用牵引技术创新，加强算法创新并促进算电协同。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/china/gncj/2026-10-17/doc-inivnepc8307296.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "国常会听取“人工智能+”行动进展情况汇报",
-       "ref": "N108"
-      },
-      {
-       "url": "https://finance.sina.com.cn/china/2026-10-17/doc-inivnrax8208093.shtml",
-       "publisher": "中国证券报-中证网",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "国常会：不断深化拓展“人工智能+”行动",
-       "ref": "N148"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-16/10715918.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "李强主持召开国务院常务会议",
-       "ref": "N268"
-      },
-      {
-       "url": "https://finance.sina.com.cn/china/2026-10-16/doc-inivmprk1640385.shtml",
-       "publisher": "新华社",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "李强主持召开国务院常务会议 听取“人工智能+”行动进展情况汇报",
-       "ref": "N293"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3180239",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "会议指出，人工智能是影响未来发展的关键变量，要从我国产业体系完备、应用场景丰富、工程化能力强等实际出发，注重以落地应用牵",
-       "ref": "N316"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-16",
-       "stance": "支持",
-       "note": "李强主持召开国务院常务会议。会议指出，人工智能是影响未来发展的关键变量，要从我国产业体系完备、应用场景丰富、工程化能力强",
-       "ref": "N317"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国家推进人工智能+行动，可能为你的流程改进和项目管理带来新工具",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司从事项目管理和流程改进，人工智能应用推广可能为你未来的工作方法带来参考",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "国务院部署深化人工智能+行动要求加强落地应用",
-      "direct": "各行业加速引入AI工具提升运营效率",
-      "intermediate": "你所在的业务单元可能逐步推广智能化流程管理工具",
-      "user_effect": "未来你的项目管理和流程改进工作可借助新技术提升效率"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "低"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-17T01:22:22.309Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261017-0o873",
-   "created_at": "2026-10-17T01:22:22.309Z",
-   "source": "auto",
-   "title": "中央气象台发布湖南等10省市暴雨预警",
-   "url": "https://finance.sina.com.cn/china/gncj/2026-10-17/doc-inivnrap6625064.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-17",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中央气象台10月17日发布预警，预计10月17日至18日，湖南、湖北、重庆、北京等10个省市局部地区有大到暴雨。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/china/gncj/2026-10-17/doc-inivnrap6625064.shtml",
-       "publisher": "红星新闻",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "暴雨、大风、强对流三预警齐发,中央气象台：今早至明天 北京、天津、山西、山东、河南、安徽等地有大到暴雨",
-       "ref": "N30"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南等地将有暴雨，可能对你周末的长途自驾出行造成安全隐患",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你常住长沙且周末经常驾车去常德石门钓鱼，湖南暴雨预警直接影响你的行车安全",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "中央气象台发布湖南等多地暴雨预警",
-      "direct": "长德澧县、石门及途经高速路段可能出现强降雨和道路积水",
-      "intermediate": "你周末驾车出行时能见度低、路面湿滑",
-      "user_effect": "增加你的长途驾车安全风险和通行时间"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-17T01:22:22.309Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261017-medfo",
-   "created_at": "2026-10-17T01:22:22.309Z",
-   "source": "auto",
-   "title": "OpenAI升级GPT-6多智能体协作功能",
-   "url": "https://wallstreetcn.com/livenews/3180472",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-17",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "OpenAI对ChatGPT中的GPT-6 Astra Pro/GPT-6 Pro进行升级，支持多个智能体并行处理同一任务的不同部分。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "OpenAI Codex产品负责人：我们为所有专业用户大幅改进了 GPT-6 Pro。",
-       "ref": "N21"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3180472",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "OpenAI：ChatGPT中的GPT-6 Astra Pro获得升级，响应速度更快，插件和工具的使用也得到改进。 现在",
-       "ref": "N85"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "OpenAI升级多智能体协作，未来可能间接提升你所处岗位的办公工具效率",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司负责流程改进与项目管理，AI多智能体技术的演进未来可能作为提效工具影响你的工作",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "OpenAI升级多智能体协作功能支持并行处理任务",
-      "direct": "AI处理复杂业务流程与多任务协同的能力增强",
-      "intermediate": "企业运营管理软件未来可能接入此类高级AI功能",
-      "user_effect": "你在进行项目管理和流程改进时可获得更强的智能辅助"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "低"
     }
    ],
    "action": null,
