@@ -1,6 +1,197 @@
 {
- "updated_at": "2026-12-15T16:54:52.815Z",
+ "updated_at": "2026-12-17T03:21:45.811Z",
  "items": [
+  {
+   "id": "d20261217-69f0o",
+   "created_at": "2026-12-17T03:21:45.677Z",
+   "source": "auto",
+   "title": "中东部将迎大范围雨雪冰冻天气",
+   "url": "https://www.chinanews.com.cn/life/2026/12-17/10750151.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-17",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "17日夜间至19日，黄河以南大部地区将再次出现大范围雨雪冰冻天气，湖南中西部等地部分地区有冻雨或冰粒。",
+     "kind": "事实",
+     "level": "B",
+     "note": "对周末常跑湖南北部（常德澧县、石门）的长途出行有直接影响",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/life/2026/12-17/10750151.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "南方多地冻雨来袭：如何形成、危害多大？",
+       "ref": "N26"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750100.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+       "ref": "N92"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750094.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
+       "ref": "N120"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "受连续雨雪和冷空气共同影响，中东部大部地区气温将持续偏低。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750130.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+       "ref": "N59"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "【新一轮雨雪冰冻过程来袭 中东部多地气温持续偏低】未来三天（12月17日至19日），新一轮雨雪冰冻天气将影响黄河以南大部",
+       "ref": "N99"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南即将迎来雨雪冻雨天气，建议你推迟本周末前往常德石门的长途钓鱼行程",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你周末常驾车从长沙前往常德澧县、石门钓鱼，本周末湖南中西部冻雨将严重影响长途高速出行安全。",
+   "profile_refs": [
+    "city",
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "17日夜间至19日湖南中西部等部分地区有冻雨或冰粒且气温持续偏低 [0, 1]",
+      "direct": "长沙往返常德、石门的省内高速及路面极易结冰防滑性能骤降",
+      "intermediate": "本周末跨市驾驶混动车长途出行受阻且野外钓鱼安全性大打折扣",
+      "user_effect": "本周末驱车前往常德澧县和石门钓鱼面临严重交通安全隐患和道路滞留风险"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "推迟或取消本周末（12月19日-20日）前往常德澧县、石门的长途驱车钓鱼计划",
+    "trigger": "气象预报显示17日夜间至19日湖南存在冻雨预警且本周末有长途出行计划时",
+    "basis": "规避冰冻结冰路面驾驶混动车引发的交通事故风险及高速封路滞留损失",
+    "confidence": "高",
+    "review_on": "2026-12-19",
+    "status": "已降级"
+   },
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-17T03:21:45.677Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261217-7x1cy",
+   "created_at": "2026-12-17T03:21:45.677Z",
+   "source": "auto",
+   "title": "国际油价强势反弹回升",
+   "url": "https://wallstreetcn.com/livenews/3216427",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-17",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "纽约商品交易所1月交货的轻质原油期货价格收于每桶78.34美元，涨幅为2.97%；2月交货的伦敦布伦特原油期货价格收于每桶86.18美元，涨幅为3.62%。",
+     "kind": "事实",
+     "level": "A",
+     "note": "影响国内混动车主的用车成本预期",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "【国际油价16日上涨】截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格上涨2.26美元，收于每桶78.34美元，涨",
+       "ref": "N233"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3216427",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-17",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收涨2.26美元，涨幅2.97%，报78.34美元/桶。 布伦特2月原油期货收报涨3.01美元，涨幅",
+       "ref": "N253"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际油价明显反弹，你驾驶混动汽车未来加油成本可能略有增加",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你平时驾驶混动汽车出行，国际油价上涨可能小幅拉高后续加油成本。",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "纽约和布伦特原油期货价格单日反弹收涨2.97%至3.62% [0]",
+      "direct": "国内成品油下一轮调价面临上调压力",
+      "intermediate": "燃油单价预计小幅上涨",
+      "user_effect": "混动车加油开支略有增加，但因油耗较低整体金额影响较小"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-17T03:21:45.677Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261216-8tsj6",
    "created_at": "2026-12-15T16:54:52.800Z",
@@ -40423,119 +40614,6 @@
    "relevance_reason": "你使用的是混动车型，行业高管关于燃油车混动化的判断反映了你所用车型的行业趋势",
    "profile_refs": [
     "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-18T01:36:12.862Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261018-eki6w",
-   "created_at": "2026-10-18T01:36:12.862Z",
-   "source": "auto",
-   "title": "第140届广交会集中展出超23万件AI产品",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "第140届广交会集中展出23.5万件人工智能产品，超过2万家参展企业应用了工业互联网与人工智能技术。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "【广交会：人工智能新品为外贸增长注入新动能】第140届广交会线下展进入第三天，一大批人工智能创新产品集中登场，新技术、新",
-       "ref": "N100"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "广交会集中展出超23万件AI产品，展示了工业互联网与AI应用趋势",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司运营管理与流程改进，广交会的AI应用成果可作为行业技术趋势参考",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-18T01:36:12.862Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261018-pif4a",
-   "created_at": "2026-10-18T01:36:12.862Z",
-   "source": "auto",
-   "title": "湖南华纳大药厂两款原料药获批上市",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南华纳大药厂全资子公司手性药物有限公司收到国家药监局签发的硫酸特布他林、吲哚菁绿《化学原料药上市申请批准通知书》。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "【华纳药厂原料药硫酸特布他林、吲哚菁绿获批上市】近日，华纳药厂全资子公司湖南华纳大药厂手性药物有限公司相继收到国家药品监",
-       "ref": "N139"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "上述两款化学原料药与制剂共同审评审批结果均为“A”，符合国家相关药品审评标准。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-17",
-       "stance": "支持",
-       "note": "【华纳药厂原料药硫酸特布他林、吲哚菁绿获批上市】近日，华纳药厂全资子公司湖南华纳大药厂手性药物有限公司相继收到国家药品监",
-       "ref": "N139"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙本地企业华纳大药厂两款原料药获批上市，展现本地产业动态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住湖南长沙，本地药企研发原料药获批上市属于长沙产业动态信息",
-   "profile_refs": [
-    "city"
    ],
    "impacts": [],
    "action": null,
