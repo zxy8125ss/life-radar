@@ -1,6 +1,473 @@
 {
- "updated_at": "2026-12-19T02:19:15.077Z",
+ "updated_at": "2026-12-20T02:03:43.361Z",
  "items": [
+  {
+   "id": "d20261220-k5q3x",
+   "created_at": "2026-12-20T02:03:43.342Z",
+   "source": "auto",
+   "title": "湖南雨雪冰冻致764公里高速结冰",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至12月19日5时，持续雨雪冰冻天气已致湖南省内764.3公里高速公路结冰，12个汽车客运站停运。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "【雨雪天气致湖南764.3公里高速结冰 12个车站停运】记者从湖南省交通运输厅了解到，截至12月19日5时，全省交通运输",
+       "ref": "N172"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南超760公里高速结冰，直接影响你周末驾车去常德钓鱼",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你常住长沙且周末经常驾车前往常德钓鱼，湖南省内大面积高速公路结冰将直接影响你的长途出行安全",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "截至12月19日5时，湖南省内764.3公里高速公路受雨雪冰冻天气影响出现结冰（基于声明 0）",
+      "direct": "长张高速等往返长沙与常德的主要通道通行条件恶化或实施交通管制",
+      "intermediate": "周末驾车前往常德等地钓鱼面临滞留、打滑及交通拥堵的风险",
+      "user_effect": "你近期驾车长途出行受阻，驾驶安全风险及行程延误可能性显著增加"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "推迟或取消本周末驾车前往常德的钓鱼行程，改在长沙市内休整",
+    "trigger": "本周末规划驾车前往常德、澧县或石门前",
+    "basis": "省内超764公里高速结冰，长途驾驶易引发交通事故或长时间滞留；取消行程可避免车损及救援等数百至数千元不必要的潜在支出",
+    "confidence": "高",
+    "review_on": "2026-12-22",
+    "status": "已降级"
+   },
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-20T02:03:43.342Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261220-jao0y",
+   "created_at": "2026-12-20T02:03:43.342Z",
+   "source": "auto",
+   "title": "广铁及南铁受雨雪影响停运部分列车",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751756.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-19",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "受湖南、湖北等地雨雪冰冻天气影响，广铁集团12月19日停运20对高铁列车，主要涉及京广高铁及张吉怀等线路。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "【受雨雪冰冻天气影响 铁路部门今天停运部分列车】受湖南、湖北、安徽等地冻雨及降雪天气影响，铁路部门今天（19日）继续调整",
+       "ref": "N227"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "国铁南昌局12月19日和20日停运部分旅客列车，并于19日18时启动二级应急处置。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751756.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "雨雪冰冻天气持续 南铁启动二级应急处置积极应对",
+       "ref": "N71"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "【积极应对雨雪天气 国铁南昌局停运周末部分旅客列车】受强冷空气影响，中东部多地出现雨雪冰冻天气和大幅降温。为了保障铁路运",
+       "ref": "N185"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "广铁受雨雪影响停运京广等线列车，若需远行请确认车次",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙，广铁集团停运包括京广在内的部分高铁线路，需留意对跨区域出行的潜在干扰",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "广铁集团受雨雪冰冻天气影响于12月19日停运包括京广高铁在内的20对列车（基于声明 0）",
+      "direct": "长沙始发或途经的部分高铁车次遭遇停运或延误",
+      "intermediate": "若有跨区域高铁出行安排可能面临行程受阻",
+      "user_effect": "若近期有乘坐高铁出行的需求，需承担退改签或调整行程的时间成本"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-20T02:03:43.342Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261220-kxl4u",
+   "created_at": "2026-12-20T02:03:43.342Z",
+   "source": "auto",
+   "title": "中央气象台持续发布低温与大风预警",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751846.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中央气象台12月20日6时继续发布低温黄色预警和大风蓝色预警，南方大部地区气温持续偏低。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751846.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "雨雪结束天晴≠回暖！明早全国多地气温将创新低",
+       "ref": "N7"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751834.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "全国大部地区气温持续偏低 东部南部海域有大风",
+       "ref": "N13"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751833.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "大风、低温双预警齐发！这些地方请注意",
+       "ref": "N18"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "中央气象台12月20日06时继续发布低温黄色预警。",
+       "ref": "N31"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "12月19日至20日，湖南南部、贵州东南部等地部分地区有冻雨或冰粒，局地冻雨量可达8毫米以上。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "【中央气象台12月19日06时继续发布冰冻黄色预警】预计，12月19日08时至20日08时，贵州东南部、湖南南部、江西中",
+       "ref": "N271"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "中央气象台持续发布低温预警，长沙气温偏低需注意防寒",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙，中央气象台持续发布低温预警，需关注家庭防寒保暖与日常用能",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "中央气象台持续发布低温预警且南方大部地区气温偏低（基于声明 0）",
+      "direct": "长沙地区气温维持在较低水平",
+      "intermediate": "家庭居家采暖设备使用频次与取暖耗电/耗气量增加",
+      "user_effect": "你的家庭冬季采暖开支有所上升，日常出门需注意防寒保暖"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-20T02:03:43.342Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261220-xyv6a",
+   "created_at": "2026-12-20T02:03:43.342Z",
+   "source": "auto",
+   "title": "腾讯WorkBuddy接入Qwen4-Max模型",
+   "url": "https://wallstreetcn.com/livenews/3217918",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-19",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "腾讯WorkBuddy内置模型已接入2.4万亿参数的千问Qwen4-Max大模型，目前优先向订阅用户开放调用。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3217918",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "12月19日，腾讯WorkBuddy内置模型宣布已接入Qwen4-Max。该模型是最新一代千问大模型，拥有2.4万亿参数",
+       "ref": "N183"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "腾讯WorkBuddy接入千问大模型，可为你运营工作提供工具参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理与流程改进工作，办公工具接入大模型可作为日常效率提升的技术参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "腾讯WorkBuddy内置模型已接入千问Qwen4-Max大模型（基于声明 0）",
+      "direct": "办公软件在文本生成与流程梳理上的智能化能力有所提升",
+      "intermediate": "运营管理中的文档撰写、项目梳理效率提升具备了新工具支持",
+      "user_effect": "若你在工作中使用该软件，可辅助提升流程改进与管理工作的效率"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-20T02:03:43.342Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261220-n650f",
+   "created_at": "2026-12-20T02:03:43.342Z",
+   "source": "auto",
+   "title": "TCL上线超万个AI Agent推进全流程AI",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "TCL已上线超1万个AI Agent，全流程AI渗透率提升至30%以上，三年AI应用创造综合效益超25亿元。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "【TCL：三年AI应用创造综合效益超25亿元，已上线超1万个AI Agent】12月18日，TCL披露，其已上线超1万个",
+       "ref": "N119"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "TCL上线万个AI Agent推进流程自动化，可为你的流程改进提供参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你负责项目管理和流程改进，大型企业全流程 AI Agent 落地经验可为你的流程优化项目提供借鉴",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "TCL上线超1万个AI Agent推动全流程AI渗透率提升并创造效益（基于声明 0）",
+      "direct": "大型企业在运营流程管理中应用 AI 工具的范例增加",
+      "intermediate": "行业内通过智能化工具进行流程改进行为的可行性得到验证",
+      "user_effect": "为你在公司开展业务流程改进与项目管理提供可参考的行业应用案例"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-20T02:03:43.342Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261220-equx0",
+   "created_at": "2026-12-20T02:03:43.342Z",
+   "source": "auto",
+   "title": "消防部门提示冬季紧闭门窗取暖防护防中毒",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751742.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-19",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "消防部门提醒，冬季紧闭门窗使用燃气或炭火取暖极易引发急性一氧化碳中毒，需保持适当通风。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751742.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-19",
+       "stance": "支持",
+       "note": "围炉煮茶、关窗烧炭 消防提示：当心急性一氧化碳中毒",
+       "ref": "N72"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "消防提醒冬季紧闭门窗取暖防中毒，建议你和家人注意通风",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚居住在长沙，冬季取暖防范一氧化碳中毒涉及家庭居住安全",
+   "profile_refs": [
+    "city",
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "消防部门提醒冬季紧闭门窗使用燃气或炭火取暖极易引发一氧化碳中毒（基于声明 0）",
+      "direct": "冬季封闭取暖环境存在一定居家用气安全隐患",
+      "intermediate": "家庭日常采暖需要提升防范意识并保持合理通风",
+      "user_effect": "提醒你和家人在冬日居家取暖时保持适当通风，确保居家安全"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-20T02:03:43.342Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261219-0c6sr",
    "created_at": "2026-12-19T02:19:15.061Z",
@@ -40566,388 +41033,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-f9fw0",
-   "created_at": "2026-10-23T01:35:47.041Z",
-   "source": "auto",
-   "title": "国际油价大涨与中东局势升级",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-23/doc-iniweiyw4882856.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受中东局势升级及沙特遇袭事件影响，国际油价大幅上涨，WTI原油收于每桶99.47美元，布伦特原油收于每桶113.17美元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-23/doc-iniweiyw4882856.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "华泰期货：地缘局势继续推高油价，但与基本面持续背离",
-       "ref": "N10"
-      },
-      {
-       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-10-23/doc-iniwecst4991282.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "突发！沙特国防部和原油设施遇袭！刚刚，黄金、白银、纳指暴跌，油价大涨！恐慌情绪蔓延！普京重磅发声",
-       "ref": "N99"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【国际油价22日上涨】截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格上涨2.32美元，收于每桶99.47美元，",
-       "ref": "N177"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价大幅上涨，你周末去常德钓鱼的长途加油开支将有所增加",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你经常开混动车前往常德长途钓鱼，国际油价大涨预示国内油价即将上调，会增加你的长途加油开支",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "国际原油价格大幅上涨，WTI与布伦特原油高位收盘",
-      "direct": "国内成品油调价窗口开启后汽油零售价格大概率跟随上调",
-      "intermediate": "混动车型在长途高速行驶时主要依赖燃油驱动，每公里油耗成本增加",
-      "user_effect": "你周末前往常德、石门钓鱼的长途往返燃油开支将有所增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T01:35:47.041Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-8m9sm",
-   "created_at": "2026-10-23T01:35:47.041Z",
-   "source": "auto",
-   "title": "全国蛋价跌回“4元时代”",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719473.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国庆节前价格较高的鸡蛋，目前在全国范围内已回落至“4元时代”，市民购买刚需食品成本下降。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719473.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "全国蛋价跌回“4元时代” 未来还会降吗？走势预测→",
-       "ref": "N74"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "全国鸡蛋价格跌回4元时代，你家庭日常采购食材开支将略微降低",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你已婚组建了家庭，全国鸡蛋价格回落有助于略微降低你家庭日常买菜等生鲜支出",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "全国鸡蛋价格回落至每斤4元左右",
-      "direct": "终端零售市场的鸡蛋价格同步下行",
-      "intermediate": "家庭日常购买刚需食品的消费支出减少",
-      "user_effect": "你家庭日常采购食材的开支将略微降低"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T01:35:47.041Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261022-1201c",
-   "created_at": "2026-10-22T01:35:22.204Z",
-   "source": "auto",
-   "title": "电动汽车动力蓄电池国标发布",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-21/10718753.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-21",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "市场监管总局近日发布国家标准《电动汽车动力蓄电池在役检测试验方法》，自2027年3月1日起正式实施。",
-     "kind": "事实",
-     "level": "B",
-     "note": "对混动车主未来的电池检测有指导意义",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-21/10718753.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-21",
-       "stance": "支持",
-       "note": "《电动汽车动力蓄电池在役检测试验方法》国标发布",
-       "ref": "N305"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国家发布电池检测国标，你开混动车可以关注未来电池健康检验",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开混动车，动力蓄电池国标发布对你有潜在指导意义",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-22T01:35:22.204Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261022-5vez3",
-   "created_at": "2026-10-22T01:35:22.204Z",
-   "source": "auto",
-   "title": "轮胎行业受原料上涨密集提价",
-   "url": "https://wallstreetcn.com/livenews/3183016",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-22",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "9月以来已有80余家轮胎企业累计发布超100份涨价函，主流涨幅2%至5%，部分规格达6%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "影响车辆日常维护换胎成本",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3183016",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "今年以来，轮胎行业接连出现多轮提价。不完全统计发现，9月以来，已有80余家企业累计发布超100份涨价函，调价覆盖全钢胎、",
-       "ref": "N106"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-22/doc-inivzumv5288370.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "产品提价难抵原料涨势 轮胎行业盈利承压",
-       "ref": "N119"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "轮胎行业近期密集提价，你日常用车换胎成本可能上升",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你有车常跑长途，轮胎价格上涨会增加你的用车维护成本",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-22T01:35:22.204Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261022-txe5g",
-   "created_at": "2026-10-22T01:35:22.204Z",
-   "source": "auto",
-   "title": "国际油价与地缘供应担忧波动",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-22/doc-inivzytt5270318.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-22",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受沙特油田遇袭及中东冲突升级影响，国际原油价格维持高位震荡，布伦特原油盘后一度突破110美元/桶。",
-     "kind": "事实",
-     "level": "A",
-     "note": "间接影响混动车主的燃油及出行成本预期",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-22/doc-inivzytt5270318.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "原油期货价格上涨 沙特遭遇致命袭击加剧中东供应担忧",
-       "ref": "N41"
-      },
-      {
-       "url": "https://finance.sina.com.cn/world/2026-10-22/doc-inivzumv5289799.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "大宗商品综述：油价在结算后交易中上涨 镍价四连涨 金价走高",
-       "ref": "N118"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "结算后油价上涨，布伦特原油价格突破110美元/桶。",
-       "ref": "N198"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价维持高位震荡，你周末长途出行的燃油开销可能增加",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末常去常德澧县和石门钓鱼，国际油价上涨会直接推高你的出行成本",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "受中东冲突影响国际原油价格盘后突破110美元/桶",
-      "direct": "国内成品油零售价预期面临上调压力",
-      "intermediate": "你周末驾车往返常德的燃油单价上升",
-      "user_effect": "你每周末长途钓鱼的出行油费支出小幅增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-22T01:35:22.204Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261022-5723l",
-   "created_at": "2026-10-22T01:35:22.204Z",
-   "source": "auto",
-   "title": "长沙路边音乐会举办专场",
-   "url": "https://www.chinanews.com.cn/cul/2026/10-22/10718874.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-22",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "“乐见长沙”路边音乐会第五场纪念中国工农红军长征胜利90周年专场21日晚在长沙恰同学少年广场唱响。",
-     "kind": "事实",
-     "level": "B",
-     "note": "长沙本地文娱活动动态",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cul/2026/10-22/10718874.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "湘江畔唱响红色乐章 长沙路边音乐会致敬长征胜利九十周年",
-       "ref": "N14"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙举办路边音乐会专场，为你本地周末生活提供休闲选择",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住长沙，本地举办的文娱活动丰富了你的同城生活选项",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-22T01:35:22.204Z"
    },
    "search_sources": []
   }
