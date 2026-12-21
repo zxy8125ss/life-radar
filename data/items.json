@@ -1,6 +1,718 @@
 {
- "updated_at": "2026-12-20T02:03:43.361Z",
+ "updated_at": "2026-12-21T02:20:41.925Z",
  "items": [
+  {
+   "id": "d20261221-me4i7",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "2026年12月LPR维持不变",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweav7665344.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-21",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月21日发布的1年期LPR为3.00%，5年期以上LPR为3.50%。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweav7665344.shtml",
+       "publisher": "界面",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "今年最后一次LPR报价出炉：1年期、5年期连续19个月保持不变",
+       "ref": "N4"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jryx/bank/2026-12-21/doc-inkeweav7647433.shtml",
+       "publisher": "金融一线",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "12月LPR报价出炉，1年期3%和5年期以上3.5%均维持不变",
+       "ref": "N13"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+       "ref": "N25"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3218165",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不变，为连续19个月保持不变。",
+       "ref": "N28"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "1年期与5年期以上LPR均较上月保持不变，且已连续19个月保持不变。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkeweav7665344.shtml",
+       "publisher": "界面",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "今年最后一次LPR报价出炉：1年期、5年期连续19个月保持不变",
+       "ref": "N4"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jryx/bank/2026-12-21/doc-inkeweav7647433.shtml",
+       "publisher": "金融一线",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "12月LPR报价出炉，1年期3%和5年期以上3.5%均维持不变",
+       "ref": "N13"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+       "ref": "N25"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3218165",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不变，为连续19个月保持不变。",
+       "ref": "N28"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12月LPR维持不变，你的贷款利率基准保持平稳",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "12月LPR保持不变，涉及你关注个人贷款或房贷利率成本的参考",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-iucso",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "中央气象台发布低温预警及回暖预测",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-21",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中央气象台于12月21日6时发布低温蓝色预警，预计南方大部及全国多地最低气温偏低。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "今晨全国多地气温创下半年新低 气温何时回升？",
+       "ref": "N36"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752152.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "低温蓝色预警：浙江广东等12省区部分地区最低气温偏低7℃以上",
+       "ref": "N54"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "未来三天我国大部地区将以升温为主，中东部地区降水较少。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "我国大部未来三天以升温为主 中东部降水较少",
+       "ref": "N37"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "未来三天南方气温逐步回暖且降水较少，利于你驾车出行与周末户外活动",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "未来三天南方大部回暖且降水较少，有利于你在长沙及往返常德的出行",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "未来三天我国大部地区将以升温为主且中东部降水较少",
+      "direct": "长沙及往返常德沿线气温回升且无降水干扰",
+      "intermediate": "道路驾驶安全性提升且户外舒适度较好",
+      "user_effect": "利于你近期驾车出行及周末远途钓鱼"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-crjgk",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "后续：胡塞武装袭击沙特致油价延续涨势",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1248858.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-21",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "也门胡塞武装对沙特吉达港、吉赞港等目标实施打击，布伦特原油期货价格升向每桶91美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1248858.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "油价延续涨势 伊朗在中东地区加大对油轮袭击力度",
+       "ref": "N46"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3218128",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "当地时间20日晚间，也门胡塞武装发表声明称，胡塞武装实施了三次军事行动，分别打击了沙特阿拉伯的多个目标。声明称，第一次行",
+       "ref": "N79"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油价格升至91美元，你混动车长途往返常德的加油成本面临上行压力",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "布伦特原油升至91美元将加大国内油价上调压力，增加你混动车远途往返常德的加油开支",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "布伦特原油期货价格升向每桶91美元",
+      "direct": "国内成品油调价面临上调压力",
+      "intermediate": "燃油单价上涨导致车辆用油成本增加",
+      "user_effect": "增加你周末往返常德长途钓鱼及日常驾驶的加油支出"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-0rixl",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "2027年起将适当提高基本养老金标准",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketzcv8299947.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inketzcv8299947.shtml",
+       "publisher": "证券时报网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+       "ref": "N129"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "2027年国家将提高基本养老金标准，涉及你与家庭的长期养老保障规划",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "2027年提高基本养老金标准，涉及你与家庭的长期养老保障动态",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-55ze5",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "黑龙江提级调查宰销病猪案并立案查处",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevarn8923218.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-21",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "黑龙江省委、省政府对哈尔滨有关企业宰销濒死病猪问题已进行提级调查。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevarn8923218.shtml",
+       "publisher": "滚动播报",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "黑龙江提级调查濒死病猪问题 60人被采取刑事强制措施",
+       "ref": "N86"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3218066",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "据黑龙江广播电视台官微消息，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑",
+       "ref": "N118"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "目前公安机关已对涉案人员采取刑事强制措施60人，检察机关批准逮捕15人，纪委监委留置5人。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218066",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "据黑龙江广播电视台官微消息，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查，目前公安机关已对涉案人员采取刑",
+       "ref": "N118"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "黑龙江提级查处病猪案，提示你关注日常肉类消费安全",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "异地查处病猪案提示食品安全风险，你常住长沙了解市场监管动态即可",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-44qcg",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "湖南语言资源保护“響應”丛书在湘潭首发",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "语言资源保护项目“響應”计划丛书于12月20日在湘潭大学首发，该丛书由汪涵出资、湘潭大学专家主持。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
+       "ref": "N94"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南语言资源保护丛书在湘潭首发，属于你所在省份的文化动态",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "湖南省内语言资源丛书首发，属于你常住省份的文化动态",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-tvvl8",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "湖南新材料产品深度融入全球高端产业链",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "长沙生产的钛箔、株洲生产的微钻用棒材等湖南新材料被广泛应用于折叠屏手机、AI服务器等高端制造产品。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
+       "ref": "N96"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
+       "ref": "N113"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙新材料产品融入高端产业链，反映你常住城市的制造业实力",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "长沙生产的钛箔等新材料融入高端产业链，属于你常住城市的产业动态",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-2afn2",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "国家数据基础设施建设行动计划征求意见",
+   "url": "https://wallstreetcn.com/livenews/3218060",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家数据局就《国家数据基础设施建设行动计划（公开征求意见稿）》向社会公开征求意见。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218060",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "国家数据局综合司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。意见稿提出，强化部门协同、央地联动",
+       "ref": "N122"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "意见稿提出合理把控数据基础设施建设投资规模，并加强中央财政资金牵引。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218060",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "国家数据局综合司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。意见稿提出，强化部门协同、央地联动",
+       "ref": "N122"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国家数据基础设施建设征求意见，可作为你运营管理工作的宏观政策参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "国家数据基础设施行动计划征求意见，属于你运营管理岗位的宏观行业政策参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-krwti",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "头部寿险公司拟下调银保分红险保证利率",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtph3179642.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-21",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "在监管部门指导下，8家头部寿险公司拟通过行业自律的方式下调银保渠道分红险保证利率。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtph3179642.shtml",
+       "publisher": "证券日报",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "头部寿险公司拟下调银保渠道分红险保证利率",
+       "ref": "N67"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "头部寿险拟下调银保分红险保证利率，影响你与家庭的保险理财选择",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "头部寿险公司拟下调分红险保证利率，若你与家庭有保险配置计划可作为参考",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-kmpp2",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "蔚来李斌称汽车芯片价格上涨数倍",
+   "url": "https://wallstreetcn.com/livenews/3218062",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "蔚来创始人李斌透露，近期汽车供应链内部呈现明显分化，电池和芯片价格上涨了数倍。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218062",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "“芯片（价格）涨了好几倍，我们还得感谢人家愿意供货。”在2026 NIO DAY后的媒体沟通会上，蔚来创始人、董事长、C",
+       "ref": "N121"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "汽车芯片与电池价格上涨，反映你混动车辆供应链的成本变动",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "汽车芯片和电池价格上涨，涉及你混动车辆的上游供应链动态",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261221-3xxlw",
+   "created_at": "2026-12-21T02:20:41.913Z",
+   "source": "auto",
+   "title": "商务部部署2027年扩大内需与就业优先战略",
+   "url": "https://wallstreetcn.com/livenews/3218120",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-20",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "商务部党组扩大会议强调，做好2027年商务工作要把实施扩大内需战略和就业优先战略摆在突出位置。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218120",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-20",
+       "stance": "支持",
+       "note": "据商务部网站，12月20日，商务部党组扩大会议在京召开。会议强调，做好2027年商务工作责任重大。要坚定不移加强党对商务",
+       "ref": "N91"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "商务部部署扩内需与就业优先战略，属于你工作关注的宏观政策背景",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "商务部部署扩内需与就业战略，属于你运营管理岗位的宏观经济参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-21T02:20:41.913Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261220-k5q3x",
    "created_at": "2026-12-20T02:03:43.342Z",
@@ -40432,607 +41144,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-24T01:39:57.312Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-tga2x",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "国际油价大涨与中东供应担忧",
-   "url": "https://wallstreetcn.com/livenews/3184104",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受中东局势升级及沙特能源设施遇袭等因素影响，国际油价延续涨势，布伦特原油期货收于每桶113.17美元，WTI原油期货收于每桶99.47美元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184104",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "现货黄金跌破4000美元/盎司关口，日内跌幅0.7%。 国际油价延续涨势，布油、WTI原油期货均涨逾1%。",
-       "ref": "N1"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【国际油价22日上涨】截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格上涨2.32美元，收于每桶99.47美元，",
-       "ref": "N195"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3183921",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收涨2.32美元，涨幅将近2.39%，报99.47美元/桶。 布伦特12月原油期货收涨4.35美元",
-       "ref": "N208"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价继续大涨，将推高你的日常及周末远途出行成本",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你开的是混动车且周末常跑长途，油价上涨会直接增加你的用车开支",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "国际油价延续涨势，布伦特原油收于113.17美元",
-      "direct": "国内成品油零售价面临上调预期，加油成本增加",
-      "intermediate": "你周末去常德钓鱼的长途自驾油耗支出上升",
-      "user_effect": "你的每月出行燃油预算将小幅增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-j166w",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "央行开展隔夜逆回购操作",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719522.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国央行公开市场今日7天期逆回购操作量为零，开展2580亿元隔夜逆回购操作，当日实现净投放250亿元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719522.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "央行开展2580亿元隔夜逆回购操作",
-       "ref": "N4"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "央行公开市场今日净投放250.0亿元人民币。",
-       "ref": "N28"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3184076",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "中国央行公开市场今日七天期逆回购操作量为零，进行2580亿元人民币隔夜逆回购操作。今日2330亿元逆回购到期。中国央行公",
-       "ref": "N30"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行开展隔夜逆回购投放资金，短期流动性保持合理充裕",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你平时关注理财与资金情况，央行公开市场操作反映了市场流动性变化",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-ycz8n",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "比亚迪发布车载AI智能体",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719529.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "比亚迪正式发布汽车行业首个AI超级智能体“迪迪虾”，基于璇玑架构2.0陆续向旗下多款车型推送。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719529.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "玩得转、搞得定、聊得来，汽车行业首个AI超级智能体「迪迪虾」上车",
-       "ref": "N20"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "比亚迪发布车载AI智能体，未来或提升你开混动车的智能体验",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开的是混动车，这类车载新技术升级值得了解",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-hisc1",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "前三季度经济运行平稳向新",
-   "url": "https://wallstreetcn.com/livenews/3184071",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家税务总局发票数据显示，前三季度我国经济保持平稳运行、持续向新向优，工业销售收入较快增长，人工智能等新动能行业发展加快。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184071",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "国家税务总局发票数据显示，前三季度我国经济运行平稳、向新向优，其中三季度工业、新动能行业、省际贸易、设备投资较二季度发展",
-       "ref": "N39"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【国家税务总局最新发票数据显示：前三季度我国经济保持平稳运行、持续向新向优】国家税务总局发票数据显示，前三季度我国经济运",
-       "ref": "N54"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "前三季度经济运行平稳向新，反映整体宏观经济环境保持稳健",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "身为企业运营管理人员，了解宏观经济走势有助于掌握行业大盘",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-4dpsg",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "全国蛋价维持在4元时代",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719473.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国庆节前价格较高的鸡蛋，目前价格明显回落，全国蛋价已跌回“4元时代”。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-23/10719473.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "全国蛋价跌回“4元时代” 未来还会降吗？走势预测→",
-       "ref": "N92"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "全国蛋价跌回4元时代，将小幅降低你家庭日常的买菜开销",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你是已婚家庭成员，鸡蛋价格回落会直接带来家庭伙食费的小幅节约",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-qyveq",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "湖南中医药大学戴爱国被查",
-   "url": "https://www.chinanews.com.cn/gn/2026/10-23/10719506.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南中医药大学原党委书记戴爱国涉嫌严重违纪违法，主动向组织交代问题，正接受湖南省纪委监委纪律审查和监察调查。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-23/10719506.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "湖南中医药大学原党委书记戴爱国接受审查调查",
-       "ref": "N10"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南中医药大学原党委书记被查，属于本地高校反腐通报",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在湖南长沙生活，本地重要通报属于日常知悉信息",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-ucp6q",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "OpenAI推出决策API定价",
-   "url": "https://wallstreetcn.com/livenews/3183947",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "OpenAI宣布决策API正式全面开放，将每输入100万Tokens定价在0.10美元，其输入成本为0.01美元。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3183947",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "OpenAI：决策API正式全面开放。 决策API将每输入100万Tokens定价在0.10美元，其输入成本为0.01美",
-       "ref": "N187"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "OpenAI推出决策API定价，为你可能接触的AI工具应用提供成本参考",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事运营和项目管理，了解前沿AI接口成本有助于评估流程改进工具",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-g0bpn",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "苹果开放批量采购应用订阅",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "苹果宣布企业和教育机构可通过多席位购买功能批量采购应用自动续订订阅，相关功能自10月28日起在沙盒环境中测试。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【苹果开放订阅多席位购买，支持企业和学校批量采购应用订阅】当地时间10月22日，苹果宣布，企业和教育机构可通过多席位购买",
-       "ref": "N105"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "苹果开放批量采购应用订阅，主要面向企业及教育机构你",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事项目管理和运营，企业级软件采购方式的变化可以了解一下",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-spm0j",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "娃哈哈集团董事长许思敏离职",
-   "url": "https://wallstreetcn.com/livenews/3184053",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "知情人士透露，杭州娃哈哈集团有限公司法定代表人、董事长兼总经理许思敏已于近日离职。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184053",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "从知情人士处获悉，杭州娃哈哈集团有限公司法定代表人、董事长兼总经理许思敏辞职。上述人士表示，许思敏还未完全离开公司，接任",
-       "ref": "N65"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-22",
-       "stance": "支持",
-       "note": "【娃哈哈集团董事长许思敏离职】10月22日，从多个独立信源处获悉，杭州娃哈哈集团有限公司法定代表人、董事长兼总经理许思敏",
-       "ref": "N269"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "娃哈哈董事长许思敏离职，属于知名企业高层人事变动",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "身为企业运营管理人员，关注大型消费品企业的高管变动有助于商业认知",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-v2ef2",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "中国船舶行业前三季度增长",
-   "url": "https://wallstreetcn.com/livenews/3184009",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "工信部最新数据显示，今年前三季度，全国造船完工量同比增长50.7%，船舶行业维持高景气。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【行业维持高景气 船企生产交付忙】工信部最新数据显示，今年前三季度，全国造船完工量同比增长50.7%。船舶行业维持高景气",
-       "ref": "N118"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3184009",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "工信部最新数据显示，今年前三季度，全国造船完工量同比增长50.7%。国产第二艘大型邮轮“爱达·花城号”即将建成交付、全球",
-       "ref": "N137"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中国船舶行业前三季度高景气增长，反映制造业细分领域向好",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事业务单元管理和项目管理，了解工业制造业数据可作为行业参考",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261023-989v5",
-   "created_at": "2026-10-23T02:02:30.170Z",
-   "source": "auto",
-   "title": "前三季度中国消费市场平稳",
-   "url": "https://wallstreetcn.com/livenews/3184089",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "商务部消费促进司负责人表示，前三季度通过深入实施提振消费专项行动及促消费政策，推动消费市场规模稳步扩大、居民消费结构持续优化。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184089",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "商务部消费促进司负责人谈2026年前三季度我国消费市场情况，前三季度，商务部认真贯彻落实党中央、国务院决策部署，深入实施",
-       "ref": "N17"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "前三季度中国消费市场平稳，反映国内整体消费需求保持稳步扩大",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身处企业运营管理岗位且已婚，宏观消费大盘走势与你的工作和生活相关",
-   "profile_refs": [
-    "occupation",
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-23T02:02:30.170Z"
    },
    "search_sources": []
   }
