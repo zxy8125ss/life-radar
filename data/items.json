@@ -1,6 +1,594 @@
 {
- "updated_at": "2026-12-21T02:20:41.925Z",
+ "updated_at": "2026-12-22T03:59:42.791Z",
  "items": [
+  {
+   "id": "d20261222-2n4vk",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "2027年个税专项附加扣除确认即将截止",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752763.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-22",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2027年度个人所得税专项附加扣除信息确认工作即将截止。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752763.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "抓紧办！2027个税专项附加扣除信息确认即将截止",
+       "ref": "N50"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "2027年个税扣除确认即将截止，建议核对信息以保障明年税前扣除额度",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司任职，年度个税专项附加扣除确认关系到你明年的每月税前扣除额度",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "2027年度个人所得税专项附加扣除信息确认工作即将截止（idx 0）",
+      "direct": "需在截止前核对并确认个人专项附加扣除申报信息",
+      "intermediate": "决定2027年起每月工资预扣预缴个税时的税前扣除项目与金额",
+      "user_effect": "及时确认可确保明年继续按时享受扣除优惠，避免预扣税款增加"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261222-cb4qo",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "新一股寒潮23日起影响我国",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752823.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-22",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月23日至26日新一股寒潮将影响我国，各地气温将陆续转为偏低，南方降雨也有所增多。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752823.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "今年一九冷空气活跃 明起寒潮来袭29日前后还有冷空气影响",
+       "ref": "N14"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752705.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "下一股寒潮蓄势待发 23日率先影响新疆",
+       "ref": "N73"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "【新一股寒潮明起影响我国 多地气温先升后降】今明两天（22日—23日），我国大部气温将短暂回升，寒意有所缓和。23日至2",
+       "ref": "N103"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752684.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "中央气象台：12月23日起将有寒潮影响我国",
+       "ref": "N134"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752685.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "今明天我国大部短暂升温 新一股寒潮明起影响我国",
+       "ref": "N141"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "22日早晨最低气温0℃线已北抬至湖南北部、江西南部及浙江南部一带。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752705.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "下一股寒潮蓄势待发 23日率先影响新疆",
+       "ref": "N73"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "强寒潮即将影响湖南，本周末往返常德钓鱼需关注降温降雨与防滑安全",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你常住长沙且周末经常去常德澧县和石门钓鱼，本次寒潮降温及降雨将直接影响你的出行与户外钓鱼",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月23日至26日寒潮影响我国且最低气温0℃线位于湖南北部（idx 0, 1）",
+      "direct": "23日起长沙及常德等湖南北部地区将出现强降温并伴随降雨",
+      "intermediate": "前往常德石门、澧县的高速路面可能湿滑结冰，且户外钓鱼环境极端偏冷",
+      "user_effect": "本周末跨市往返及户外钓鱼的安全隐患显著增加，体验受严重影响"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "评估并调整本周末去常德澧县、石门钓鱼的行程安排，若出行需提前检查轮胎防滑并做好极端保暖防雨准备",
+    "trigger": "计划在12月23日至26日寒潮影响期间前往常德户外钓鱼时",
+    "basis": "强降温与降雨将极大降低户外钓鱼体感舒适度，且跨市高速及乡村路段结冰湿滑会增加长途驾驶安全风险",
+    "confidence": "高",
+    "review_on": "2026-12-25",
+    "status": "已降级"
+   },
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261222-56ku7",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "全国电动汽车充电枪总量达2606.6万个",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752799.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-22",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至2026年11月底，我国电动汽车充电基础设施（枪）总数达到2606.6万个，同比增长34.9%。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752799.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "截至11月底我国电动汽车充电基础设施（枪）总数达2606.6万个",
+       "ref": "N11"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3218794",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "国家能源局：截至2026年11月底，我国电动汽车充电基础设施（枪）总数达到2606.6万个，同比增长34.9%。",
+       "ref": "N31"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "【国家能源局：截至11月底，我国电动汽车充电基础设施（枪）总数达到2606.6万个】国家能源局发布2026年11月全国电",
+       "ref": "N32"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "全国充电枪总量突破2600万个，混动车型长途补能便利性持续提升",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车型，全国充电枪数量的稳步增长有助于改善你的日常及长途补能便利度",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "截至2026年11月底全国电动汽车充电枪总量增至2606.6万个（idx 0）",
+      "direct": "公共与公共区域充电基础设施覆盖密度持续增加",
+      "intermediate": "混动车在市区及跨市出行时找桩充电更加顺畅",
+      "user_effect": "长期来看能小幅提升你驾驶混动车的纯电使用比例与长途补能体验"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261222-yoxnw",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "华为云AI创新峰会聚焦工业垂直大模型",
+   "url": "https://wallstreetcn.com/livenews/3218729",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-22",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "在12月21日举行的华为云AI创新峰会上，多家企业公布了行业垂直大模型与智能体的最新落地进展。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218729",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "随着人工智能持续向实体经济渗透，工业领域正由单点感知应用向行业垂直大模型驱动的深度应用稳步迈进。在12月21日举行的华为",
+       "ref": "N176"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "【垂域大模型推动AI走向产线核心环节】随着人工智能持续向实体经济渗透，工业领域正由单点感知应用向行业垂直大模型驱动的深度",
+       "ref": "N180"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "华为云展示工业垂直大模型落地，可关注其对流程改进的长远参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营管理和流程改进，工业垂直大模型落地的行业趋势可作为未来管理优化的技术参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "多家企业在华为云AI峰会上展示垂直大模型与智能体落地进展（idx 0）",
+      "direct": "垂直行业与企业业务管理领域的AI智能化工具落地加快",
+      "intermediate": "智能体技术逐步向企业项目管理和流程自动化改进中渗透",
+      "user_effect": "为你在公司进行流程改进和项目管理提供前沿技术落地的实践视角"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261222-z2e7p",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "节日备货阶段性拉升鸡蛋价格",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyhzv7268526.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-22",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "受元旦及春节备货需求支撑，鸡蛋期货2702合约及部分地区现货价格出现阶段性反弹上升。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "【商品期货早盘收盘】集运指数欧线期货连续跌2.85%，胶版印刷纸连续涨2.12%，鸡蛋连续涨2.08%，白银连续跌2.0",
+       "ref": "N19"
+      },
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyhzv7268526.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "华泰期货：节日备货或带来鸡蛋价格阶段性支撑，但整体供应格局未变",
+       "ref": "N96"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "节日备货拉升鸡蛋价格，近期家庭生鲜采买开支可能微幅增加",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已建立家庭，双节备货带来的鸡蛋价格阶段性上升会微幅影响家庭日常菜篮子支出",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "节日备货需求拉动鸡蛋期货及部分现货价格阶段性反弹上升（idx 0）",
+      "direct": "零售市场蛋类商品采购成本稍有抬升",
+      "intermediate": "家庭日常食材采购开支短期内微幅增加",
+      "user_effect": "对近期家庭日常生鲜消费产生微小的成本增加影响"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261222-yd9cc",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "后续：WTI原油1月期货涨至81.94美元",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiae1040121.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-22",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "由于中东地缘局势及袭击风险引发关注，WTI 1月原油期货收盘上涨0.69美元至81.94美元/桶。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeyiae1040121.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "光大期货能源化工类日报12.22",
+       "ref": "N56"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeyatx7262057.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "大宗商品综述：油价涨 关注中东袭击 伦铜升 美元弱而股市涨 金价跌",
+       "ref": "N210"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexwnk1004171.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "原油：油价在清淡交投中守住涨幅 市场关注中东袭击事件",
+       "ref": "N230"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收报81.94美元/桶。NYMEX 1月天然气期货收报美元/百万英热单位。NYMEX 1月汽油期货收",
+       "ref": "N236"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3218660",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-22",
+       "stance": "支持",
+       "note": "WTI 1月原油期货收涨0.69美元，涨幅0.85%，报81.94美元/桶。 布伦特2月原油期货收涨0.59美元，涨幅0",
+       "ref": "N237"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油价格上涨，后续国内成品油可能面临调价上调压力",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车型且周末常有跨市长途出行，国际原油价格上涨预示着未来油价可能面临上调压力",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "WTI 1月原油期货收盘上涨至81.94美元/桶（idx 0）",
+      "direct": "国际原油价格上行增加国内成品油后续调价的上调概率",
+      "intermediate": "加油站燃油零售价格面临适度跟涨",
+      "user_effect": "适度增加你混动车长途用油的出行开支预期"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261222-pt92u",
+   "created_at": "2026-12-22T03:59:42.643Z",
+   "source": "auto",
+   "title": "市场监管总局部署岁末年初民生商品稳价",
+   "url": "https://wallstreetcn.com/livenews/3218585",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-21",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "市场监管总局召开党组会议，要求加强对元旦春节期间食品、药品等重点工业产品的抽检和监测，做好民生商品稳价保质。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3218585",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "近日，市场监管总局召开党组会议。会议要求，要做好岁末年初市场监管工作，结合元旦春节假期人员流动量大、消费需求集中、网络商",
+       "ref": "N303"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-21",
+       "stance": "支持",
+       "note": "【市场监管总局：加强食品、药品、重点工业产品和特种设备安全监管 着力防范化解各类风险隐患】市场监管总局近日召开党组会议，",
+       "ref": "N305"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "监管部门部署节前民生商品稳价保质，保障双节期间家庭消费",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已组建家庭，节前监管部门针对民生商品的保质稳价行动有助于保障你双节期间的家庭消费安全",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "市场监管总局部署元旦春节期间食品药品稳价保质及抽检（idx 0）",
+      "direct": "双节前民生消费品的市场监管与质量抽检力度加大",
+      "intermediate": "抑制假冒伪劣及乱涨价现象",
+      "user_effect": "保障你家庭节假日期间购买食品及药品的品质与价格稳定"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-22T03:59:42.643Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261221-me4i7",
    "created_at": "2026-12-21T02:20:41.913Z",
@@ -40671,479 +41259,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-9d326",
-   "created_at": "2026-10-24T02:02:52.404Z",
-   "source": "auto",
-   "title": "国际油价显著上涨",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受中东局势紧张和市场担忧原油供应中断等因素影响，国际油价显著上涨，其中布伦特原油期货价格创近6个月来新高。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【油价大涨金价银价大跌】受中东局势紧张和市场担忧原油供应中断等因素影响，国际油价23日显著上涨，其中，布伦特原油期货价格",
-       "ref": "N14"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【布伦特原油期价创5个月来新高】受中东局势紧张、市场担忧原油供应中断等因素影响，国际油价23日上涨，伦敦布伦特原油期货价",
-       "ref": "N303"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "纽约商品交易所12月交货的轻质原油期货价格收于每桶103.27美元，涨幅为3.82%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【油价大涨金价银价大跌】受中东局势紧张和市场担忧原油供应中断等因素影响，国际油价23日显著上涨，其中，布伦特原油期货价格",
-       "ref": "N14"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【国际油价23日显著上涨】国际油价23日显著上涨。截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格上涨3.80美",
-       "ref": "N68"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价显著上涨，你未来往返常德钓鱼的长途用油成本可能小幅增加",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常开混动车前往常德长途钓鱼，国际油价上涨未来可能增加你的出行油耗开支",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "国际原油价格显著上涨超3.8%，创近6个月新高（依据[0][1]）",
-      "direct": "国际油价走高加大了国内成品油价格上调的预期",
-      "intermediate": "油价上调将增加燃油车及混动车加油成本",
-      "user_effect": "你驾驶混动车往返常德钓鱼的长途出行用油成本将略有增加"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T02:02:52.404Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-b5o5a",
-   "created_at": "2026-10-24T02:02:52.404Z",
-   "source": "auto",
-   "title": "月之暗面发布Kimi K3.1 Pro",
-   "url": "https://wallstreetcn.com/livenews/3184968",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "月之暗面正式推出3万亿级参数模型Kimi K3.1 Pro，支持100万上下文，在代码、金融研究等长程Agent能力上提升显著。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184968",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "月之暗面正式推出Kimi K3.1 Pro，这是K3.1系列的第一个模型，也是公司迄今能力最强的3万亿级参数模型，支持1",
-       "ref": "N99"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【月之暗面发布 Kimi K3.1 Pro 以及 K3.1 Pro Highspeed 模型】10月24日1点16分，月",
-       "ref": "N100"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "Kimi发布新模型提升长程能力，可关注其能否辅助你的运营流程优化",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司运营管理与流程改进，新推出的长文本AI模型可作为你提升工作效率的工具参考",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T02:02:52.404Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-lgzb0",
-   "created_at": "2026-10-24T02:02:52.404Z",
-   "source": "auto",
-   "title": "AI全流程院线长片上映",
-   "url": "https://wallstreetcn.com/livenews/3184814",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国内首部获得国家电影局公映许可证的AI全流程院线长片《三星堆：未来往事》正式上映。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184814",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "10月23日，国内首部获得国家电影局公映许可证（俗称“龙标”）的AI全流程院线长片《三星堆：未来往事》今日正式上映。据了",
-       "ref": "N264"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国内首部AI全流程电影上映，可作为你和家人休闲观影的新选择",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "国内首部AI院线长片上映属于电影娱乐资讯，可作为你和家庭成员周末休闲的观影选择",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T02:02:52.404Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-z31bg",
-   "created_at": "2026-10-24T01:39:57.312Z",
-   "source": "auto",
-   "title": "王志军任湖南省委书记",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中共中央决定王志军任湖南省委委员、常委、书记，沈晓明不再担任该职务。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【王志军任湖南省委书记】日前，中共中央决定：王志军同志任湖南省委委员、常委、书记，沈晓明同志不再担任湖南省委书记、常委、",
-       "ref": "N1"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南省委主要领导调整，涉及你常驻省份的宏观政经动态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常驻湖南长沙，省委主要领导变动属于省内重大动态",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T01:39:57.312Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-2jh5b",
-   "created_at": "2026-10-24T01:39:57.312Z",
-   "source": "auto",
-   "title": "国办发文适应AI发展构建就业友好模式",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国务院办公厅印发意见，要求适应人工智能技术发展，助力构建就业友好型发展方式。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、国办印发意见 适应人工智能技术发展助力构建就业友好型发展方",
-       "ref": "N24"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "国务院常务会议研究了统筹人口与经济社会发展有关工作，并听取推进全国服务业大会部署落实情况汇报。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "【李强主持召开国务院常务会议 研究统筹人口与经济社会发展有关工作 听取推进全国服务业大会部署落实情况汇报】国务院总理李强",
-       "ref": "N310"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国办发文引导AI就业友好发展，属于管理与产业宏观政策",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司运营管理工作，国家关于AI与就业的引导政策属于行业宏观背景",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T01:39:57.312Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-ls8zg",
-   "created_at": "2026-10-24T01:39:57.312Z",
-   "source": "auto",
-   "title": "月之暗面发布大模型Kimi K3.1 Pro",
-   "url": "https://wallstreetcn.com/livenews/3184968",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "月之暗面于2026年10月24日正式推出3万亿级参数模型Kimi K3.1 Pro，支持100万上下文。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184968",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "月之暗面正式推出Kimi K3.1 Pro，这是K3.1系列的第一个模型，也是公司迄今能力最强的3万亿级参数模型，支持1",
-       "ref": "N97"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【月之暗面发布 Kimi K3.1 Pro 以及 K3.1 Pro Highspeed 模型】10月24日1点16分，月",
-       "ref": "N98"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "该模型提升了代码、3D创作及长程Agent能力，并同步推出了Highspeed版本。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184968",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "月之暗面正式推出Kimi K3.1 Pro，这是K3.1系列的第一个模型，也是公司迄今能力最强的3万亿级参数模型，支持1",
-       "ref": "N97"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "Kimi推出新模型并强化Agent能力，属于生产力工具更新",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事流程改进与项目管理工作，大模型及Agent能力提升属于可关注的技术效能工具动态",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T01:39:57.312Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-1rx44",
-   "created_at": "2026-10-24T01:39:57.312Z",
-   "source": "auto",
-   "title": "大额存单返场但额度紧俏且利率走低",
-   "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-10-23/doc-iniwfmnk5022862.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年下半年大额存单重新上架，但面临额度紧俏且整体利率下行的状况。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-10-23/doc-iniwfmnk5022862.shtml",
-       "publisher": "证券导报",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "大额存单返场：国有行1.6%售罄，海南银行三年期1.85%仍可寻",
-       "ref": "N319"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "国有大行1.6%利率的产品迅速售罄，部分地方银行三年期利率维持在1.85%左右。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-10-23/doc-iniwfmnk5022862.shtml",
-       "publisher": "证券导报",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "大额存单返场：国有行1.6%售罄，海南银行三年期1.85%仍可寻",
-       "ref": "N319"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "大额存单利率走低且额度紧俏，低风险理财收益承压",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为已婚家庭决策者，大额存单利率下行属于家庭稳健理财环境变化",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [
-    {
-     "dimension": "理财与基金",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "2026年下半年大额存单利率下行且额度紧俏，国有大行1.6%利率产品售罄",
-      "direct": "银行无风险及低风险存款类产品预期收益率进一步走低",
-      "intermediate": "家庭稳健型资产配置的收益率缩水、锁定长期收益成本变高",
-      "user_effect": "若你规划家庭闲置资金保本理财，难以获取过往同等水平的收益率"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T01:39:57.312Z"
    },
    "search_sources": []
   }
