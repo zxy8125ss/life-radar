@@ -1,6 +1,618 @@
 {
- "updated_at": "2026-12-22T03:59:42.791Z",
+ "updated_at": "2026-12-23T03:35:48.157Z",
  "items": [
+  {
+   "id": "d20261223-78p7j",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "后续：WTI原油期货涨至84.34美元",
+   "url": "https://wallstreetcn.com/livenews/3219316",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至12月22日收盘，纽约商品交易所2月交货的WTI原油期货价格上涨3.27%，收于每桶84.34美元；布伦特原油期货收于每桶93.90美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "【国际油价22日显著上涨】国际油价22日显著上涨。截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格上涨2.67美元",
+       "ref": "N258"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3219316",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收涨2.67美元，涨幅3.27%，报84.34美元/桶。 布伦特2月原油期货收涨3.29美元，涨幅3",
+       "ref": "N282"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "国际油价单日大幅上涨主要受霍尔木兹海峡及波斯湾附近针对油轮的袭击事件升级推动。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafth1654387.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "大宗商品综述：油价涨逾3% 油轮遇袭升级 铜价跌破12000美元 金价下挫",
+       "ref": "N234"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfafth1593554.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "原油：油价大涨逾3% 波斯湾附近油轮遇袭事件升级",
+       "ref": "N256"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际油价因地缘冲突上涨，你周末驾车出行面临加油成本增加的可能",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你驾驶混动车辆且周末常跑长途，国际油价上涨会直接推高你的日常出行成本",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "纽约商品交易所WTI原油期货价格上涨至84.34美元每桶",
+      "direct": "国内成品油零售价格面临调价上行预期",
+      "intermediate": "你周末驾车出行的燃油单价上升",
+      "user_effect": "你每次周末往返长德澧县及石门时的加油开销将小幅增加"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-8ucdn",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "丰田计划2027年超半数产量为混动",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfasii1221348.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "丰田汽车计划2027年在全球生产1000万辆汽车，高于今年预期的970万辆。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfasii1221348.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "丰田计划2027年全球生产1000万辆汽车，逾半为混动车型",
+       "ref": "N8"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "在混合动力汽车需求强劲背景下，丰田预计2027年全球生产的车辆中超过半数为混合动力车型。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfasii1221348.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "丰田计划2027年全球生产1000万辆汽车，逾半为混动车型",
+       "ref": "N8"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "丰田计划扩大混动车型产量，有助于你未来置换车辆时获得更丰富的选择",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你目前开的是混动车，行业内混动车型的产能变化可以作为你未来的参考信息",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-8icnu",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "百万元抗癌针已被纳入新版国家医保",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "曾经单价达129万元的“天价抗癌针”已成功纳入新版国家医保药品目录。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "百万元“抗癌针”诊疗进医保 怎么做到的？",
+       "ref": "N163"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "经过医保报销后，相关患者的自付费用负担得到明显减轻。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "百万元“抗癌针”诊疗进医保 怎么做到的？",
+       "ref": "N163"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "百万抗癌针纳入国家医保，进一步提升了重大疾病医疗保障水平",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "医保政策的调整拓宽了家庭大病风险的保障边界，属于你了解即可的民生信息",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-u8d19",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "2026年度个人养老金缴存即将截止",
+   "url": "https://wallstreetcn.com/livenews/3219298",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年度个人养老金账户缴存工作将于12月31日截止。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "【年末扎堆“上新” 个人养老金基金增至355只】2026年度个人养老金账户缴存将于12月31日截止，相关新品赶在年末扎堆",
+       "ref": "N222"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "截至12月22日，个人养老金基金产品数量已达355只，其中“固收+”类型产品达30只。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "【年末扎堆“上新” 个人养老金基金增至355只】2026年度个人养老金账户缴存将于12月31日截止，相关新品赶在年末扎堆",
+       "ref": "N222"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3219298",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "数据显示，截至12月22日，个人养老金基金数量已达355只，包括218只FOF、108只指数型基金、18只二级债基和11",
+       "ref": "N305"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "【个人养老金基金增至355只 “固收+”产品达30只】数据显示，截至12月22日，个人养老金基金数量已达355只，包括2",
+       "ref": "N306"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "个人养老金年度缴存即将截止，提醒你留意是否需要在年底前完成操作",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "作为已婚有稳定职业的上班族，临近年底需要及时评估并决策是否完成本年度个人养老金缴存以享受税优",
+   "profile_refs": [
+    "family",
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "理财与基金",
+     "direction": "利好",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "2026年度个人养老金账户缴存工作将于12月31日截止",
+      "direct": "当年享受个人所得税税前扣除的额度即将失效",
+      "intermediate": "你若赶在12月31日前完成缴存可获取相应税收优惠",
+      "user_effect": "你在年底前能够直接获得一笔个人所得税抵扣收益"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "登录个人养老金资金账户，评估本年度是否进行补充缴存",
+    "trigger": "距离12月31日年度缴存截止日期仅剩不到一周",
+    "basis": "如果在年底前完成最高12000元的缴存，按你的收入税率可节省数百元不等的个税，逾期未缴则当年额度清零失效",
+    "confidence": "高",
+    "review_on": "2026-12-30",
+    "status": "已降级"
+   },
+   "validation_notes": [
+    "待办建议超过 3 条，降为知道即可"
+   ],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-5jni7",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "我国智能体应用迈入规模化增长阶段",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国务院印发的《关于深入实施“人工智能+”行动的意见》明确提出，到2030年人工智能将全面赋能高质量发展。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "智能体越能干，越需管得好",
+       "ref": "N39"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "中国信通院指出，我国人工智能终端正迈向规模化普及新阶段，智能体应用已进入规模化增长期。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "【从“会答题”走向“能办事” 人工智能推动信息通信业向智能经济演进】记者从中国信息通信研究院了解到，我国人工智能终端正迈",
+       "ref": "N142"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "智能体应用进入规模化增长期，有助于你在运营管理工作中探索AI提效方案",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你在公司从事运营管理、流程改进工作，智能体应用的普及可能为你的项目优化带来新工具",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "我国智能体应用已进入规模化增长期并全面赋能高质量发展",
+      "direct": "企业各业务单元开始加快引入AI智能体工具来优化业务流程",
+      "intermediate": "你所在的运营管理岗位在日常流程改进中将接触到更多AI效率工具",
+      "user_effect": "你可以在项目管理和流程优化工作中尝试应用AI智能体来提升日常办公效能"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-4fwtq",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "媒体揭露社保挂靠代缴黑灰产业链",
+   "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-23/doc-inkfasik7802374.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "记者调查发现，网上存在为无劳动关系人员提供“社保挂靠代缴”以虚构在职身份获取社保待遇的非法中介服务。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-23/doc-inkfasik7802374.shtml",
+       "publisher": "央视新闻客户端",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "代缴社保成生意，起底“社保挂靠代缴”黑灰链条",
+       "ref": "N175"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "通过挂靠代缴社保并领取相关待遇属于违规违法行为。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-23/doc-inkfasik7802374.shtml",
+       "publisher": "央视新闻客户端",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "代缴社保成生意，起底“社保挂靠代缴”黑灰链条",
+       "ref": "N175"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "媒体曝光社保挂靠代缴黑灰产属于违法违规，提醒你留意合规风险",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "作为普通上班族，合规缴纳社保是基本常识，了解此类违法风险有助于防范潜在侵害",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-8xjk7",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "2026湘菜年度盛典在湖南湘潭举办",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753282.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月21日至22日，湘菜美食文化嘉年华暨2026湘菜年度盛典在湖南湘潭举行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753282.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "2026湘菜年度盛典举行 为湘菜产业高质量发展聚势赋能",
+       "ref": "N105"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "活动围绕“味道湖南·吃在湘潭”城市IP搭建了产业对话、品牌展示及资本对接平台。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753282.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "2026湘菜年度盛典举行 为湘菜产业高质量发展聚势赋能",
+       "ref": "N105"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "2026湘菜年度盛典在湘潭举办，展示了湖南餐饮与文旅产业的最新成果",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "活动在你的常住省份举办，且临近周末出行区域，属于你了解即可的本地资讯",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261223-v5sj5",
+   "created_at": "2026-12-23T03:35:48.115Z",
+   "source": "auto",
+   "title": "特斯拉因智能驾驶致命车祸在美遭起诉",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfasik7772350.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-23",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "一名在2025年车祸中身亡的医生家属在美对特斯拉提起诉讼。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfasik7772350.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "特斯拉因涉驾驶辅助致命车祸遭起诉",
+       "ref": "N74"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "原告指控特斯拉的驾驶辅助软件在检测到半挂卡车横穿路线后未能有效应对，致使事故发生。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfasik7772350.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-23",
+       "stance": "支持",
+       "note": "特斯拉因涉驾驶辅助致命车祸遭起诉",
+       "ref": "N74"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "特斯拉因智能驾驶致命车祸在美国遭遇起诉，引发外界对辅助驾驶安全性的关注",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车辆出行，了解智驾安全相关的新闻有助于提高你自身的安全驾驶意识",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-23T03:35:48.115Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261222-2n4vk",
    "created_at": "2026-12-22T03:59:42.643Z",
@@ -40807,450 +41419,6 @@
      "confidence": "中"
     }
    ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-il99q",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "信通院指大模型Token价格翻倍",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国信通院报告指出，大模型词元（Token）服务价格回升明显，词元价格较去年下半年翻倍，日均消耗量增长3倍。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【信通院报告：大模型价格回升明显，词元价格较去年下半年翻倍，日均消耗量增长3倍】随着大模型技术迅速迭代，词元（Token",
-       "ref": "N15"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "大模型Token价格较去年翻倍，若你负责的项目涉及AI应用成本将上升",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你从事项目管理和流程改进，大模型服务成本上升会直接影响相关业务项目的预算执行",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "大模型Token服务价格较去年下半年翻倍",
-      "direct": "企业采购大模型API及算力成本显著增加",
-      "intermediate": "相关业务单元的项目运营预算与成本核算压力增大",
-      "user_effect": "你在管理流程改进或项目时，需要重新评估AI相关工具的使用成本与ROI"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-4fidq",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "国家AI中试基地发布首个汽车AI基座",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "在2026世界智能网联汽车大会上，中国移动牵头建设的国家人工智能应用中试基地发布了业内首个汽车行业AI基座，并面向全行业开放共享。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【首个汽车行业AI基座发布 面向全行业开放共享】据“首都建设报”微信公众号，10月23日，在2026世界智能网联汽车大会",
-       "ref": "N19"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国家AI中试基地发布首个汽车AI基座，对新能源汽车行业带来技术支撑",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动车型且常跑长途，汽车智能化发展属于行业动态，了解即可",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-ernvx",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "我国9月动力及其他电池产量同比增57%",
-   "url": "https://wallstreetcn.com/livenews/3185096",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "乘联分会数据显示，2026年9月我国动力和其它电池合计产量为237GWh，同比增长57%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185096",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "乘联分会会长崔东树发文分析新能源车锂电池市场：9月，我国动力和其它电池合计产量为237GWh，同比增长57%；1-9月，",
-       "ref": "N20"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【崔东树：9月，我国动力和其它电池合计产量为237GWh，同比增长57%】乘联分会会长崔东树发文分析新能源车锂电池市场：",
-       "ref": "N22"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "2026年1–9月，我国动力和其它电池累计产量为1833GWh，同比增长63%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185096",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "乘联分会会长崔东树发文分析新能源车锂电池市场：9月，我国动力和其它电池合计产量为237GWh，同比增长57%；1-9月，",
-       "ref": "N20"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【崔东树：9月，我国动力和其它电池合计产量为237GWh，同比增长57%】乘联分会会长崔东树发文分析新能源车锂电池市场：",
-       "ref": "N22"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "我国9月动力电池产量同比大增，反映新能源车产业链保持旺盛供给",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开的是混动汽车，上游电池产量增长反映了汽车及相关供应链的总体景气度",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-u8wj0",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "南方区域电力市场正式运行",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "南方区域电力市场正式运行，打通了广东、广西、云南、贵州、海南五个省区的电力交易市场。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【南方区域电力市场今起正式运行】今天上午，南方区域电力市场将正式运行，标志着全国统一电力市场建设迎来重大里程碑式节点。它",
-       "ref": "N50"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "南方区域电力市场正式运行，推进跨省电力资源优化配置",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住湖南长沙，南方区域电力市场建设属于宏观能源改革，了解即可",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-im2jw",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "美国10月制造业PMI创53个月新高",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-23/doc-iniwfrun2588250.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "美国10月标普全球制造业PMI初值录得56.0，超出市场预期，创下53个月来新高。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-23/doc-iniwfrun2588250.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "美国10月制造业PMI升至56.0，超出市场预期，制造业扩张速度加快",
-       "ref": "N185"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "美国10月标普全球制造业PMI初值录得56，为53个月来高点。",
-       "ref": "N211"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3184866",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "美国10月标普全球制造业PMI初值56，创53个月新高。 美国10月标普全球服务业PMI初值57.9，创2个月新低。 美",
-       "ref": "N214"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "美国10月制造业PMI创53个月新高，反映外部制造景气度超预期",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "宏观经济指标变动对整体商业环境有潜在传导，知道即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-zve97",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "专项行动深度治理短视频AI虚假营销",
-   "url": "https://wallstreetcn.com/livenews/3184893",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "网络治理专项行动重点整治假扮弱势群体、利用AI仿冒人物虚假营销等五类短视频虚假人设违规行为。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3184893",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "本次专项行动聚焦短视频虚假人设乱象，开展深度治理，重点整治以下五类违规行为：假扮弱势群体骗取关注、虚构职业资质发布专业内",
-       "ref": "N192"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "短视频AI虚假营销专项治理开展，有助于净化网络视听环境",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这属于常见的网络生态治理政策，日常浏览短视频时了解即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-3uudt",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "研讨会关注防范AI时代恩格斯停顿",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-23/10720012.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "三里河研讨会指出，迈入人工智能时代，需要防范AI时代“恩格斯停顿”，规避过度就业替代并促进技术红利共享。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-23/10720012.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "三里河研讨会：跨越“恩格斯停顿”，让技术革命促进共享发展",
-       "ref": "N235"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "研讨会关注防范AI时代恩格斯停顿，探讨就业替代与技术红利共享",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事运营管理和流程改进，关注AI对就业与效率的影响属于行业前沿思考，知道即可",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-ccpxe",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "四部门规范优质中小企业培育认定",
-   "url": "https://finance.sina.com.cn/china/2026-10-23/doc-iniwfmnh8349688.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-23",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "工业和信息化部等四部门联合印发通知，进一步防范不良中介机构影响专精特新等优质中小企业的培育与认定。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/china/2026-10-23/doc-iniwfmnh8349688.shtml",
-       "publisher": "新华社",
-       "published_at": "2026-10-23",
-       "stance": "支持",
-       "note": "四部门：防范不良中介机构影响优质中小企业培育认定",
-       "ref": "N250"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "四部门规范优质中小企业培育认定并防范不良中介影响",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "该政策规范专精特新等企业认定流程，对企业合规培育有指导意义，知道即可",
-   "profile_refs": [],
-   "impacts": [],
    "action": null,
    "validation_notes": [],
    "trace": {
