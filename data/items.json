@@ -1,6 +1,1125 @@
 {
- "updated_at": "2026-12-23T03:35:48.157Z",
+ "updated_at": "2026-12-24T03:24:28.251Z",
  "items": [
+  {
+   "id": "d20261224-hc0xn",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "后续：特朗普表态促WTI油价跌至81.29美元",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevft6391435.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月23日，WTI 2月原油期货价格收跌3.62%，报81.29美元/桶。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevft6391435.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "光大期货：12月24日能源化工日报",
+       "ref": "N53"
+      },
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7133754.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "华泰期货：特朗普表态无意打击伊朗，油价大幅回落",
+       "ref": "N58"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收报81.29美元/桶。NYMEX 1月天然气期货收报3.5430美元/百万英热单位。NYMEX 1",
+       "ref": "N232"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3219973",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收跌3.05美元，跌幅3.62%，报81.29美元/桶。 布伦特2月原油期货收跌3.25美元，跌幅3",
+       "ref": "N233"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "美国总统特朗普暗示近期无意恢复对伊朗的军事打击，缓解了市场对石油供应中断的担忧。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7133754.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "华泰期货：特朗普表态无意打击伊朗，油价大幅回落",
+       "ref": "N58"
+      },
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfevhr7043560.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "极致反转！两油大跌逾3%回吐前日涨幅、SC夜盘跌4.41%，暂不动武与EIA累库共振",
+       "ref": "N189"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeksv7203477.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "原油：油价下跌 特朗普称暂无立即打击伊朗的计划",
+       "ref": "N206"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油期货价格下跌，你驾驶混动车的燃油加注成本有微幅下降预期",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你日常驾驶混动汽车出行，国际油价回落对你的油费开支产生间接影响",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "2026年12月23日WTI原油期货单日收跌3.62%至81.29美元/桶",
+      "direct": "国际原油价格下行缓解国内成品油价格上调压力",
+      "intermediate": "国内下一轮成品油零售限价下调概率增加",
+      "user_effect": "你驾驶混动车的后续燃油使用成本微幅减少"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-wveq4",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "寒潮持续影响中东部 0℃线将压至华南北部",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753915.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中央气象台12月24日继续发布寒潮蓝色预警，24日至27日我国中东部大部气温将普遍下降6℃至8℃，局地降幅达14℃以上。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753915.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "寒潮将逐步影响中东部地区 气温下降注意防寒保暖",
+       "ref": "N73"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【中东部气温将陆续降至低点 南方有大范围阴雨】今天（24日）至27日，寒潮将继续影响我国，中东部大部气温将普遍下降6至8",
+       "ref": "N100"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨",
+       "ref": "N121"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃",
+       "ref": "N154"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "25日至27日期间，最低气温0℃线将再次南压至贵州南部和华南北部一带。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【中东部气温将陆续降至低点 南方有大范围阴雨】今天（24日）至27日，寒潮将继续影响我国，中东部大部气温将普遍下降6至8",
+       "ref": "N100"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨",
+       "ref": "N121"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "强寒潮将致降温及冰冻，严重影响你周末前往常德钓鱼的出行与驾车安全",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你常住长沙且周末常去常德澧县和石门钓鱼，强寒潮降温及0℃线南压直接冲击你的周末行程",
+   "profile_refs": [
+    "city",
+    "long_trip",
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "24日至27日强寒潮影响中东部，降温6℃至8℃且0℃线南压至华南北部",
+      "direct": "长沙及常德等湖南地区气温骤降并伴随道路结冰风险",
+      "intermediate": "周末户外野钓环境恶劣且长途驾驶混动车面临低温电池续航衰减与行车安全隐患",
+      "user_effect": "你周末前往常德澧县、石门钓鱼的计划受阻，驾车出行风险上升"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-a2s39",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "2026年度育儿补贴申请将于12月31日截止",
+   "url": "https://wallstreetcn.com/livenews/3220059",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至目前，全国31个省及新疆生产建设兵团发放2026年育儿补贴已覆盖超过2900万人。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3220059",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "今天从国家卫生健康委了解到，截至目前，全国31个省（自治区、直辖市）和新疆生产建设兵团发放2026年育儿补贴已超过290",
+       "ref": "N133"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753869.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
+       "ref": "N135"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "2026年育儿补贴申请将于12月31日24时截止，2027年1月4日将开启新一年度申请。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3220059",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "今天从国家卫生健康委了解到，截至目前，全国31个省（自治区、直辖市）和新疆生产建设兵团发放2026年育儿补贴已超过290",
+       "ref": "N133"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "",
+   "undetermined": {
+    "reason": "画像仅注明已婚，无法确认是否育有符合补贴条件的婴幼儿",
+    "missing": "是否育有符合补贴申领条件的子女及年龄情况"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-rywxp",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "湖南省部署2027年八大发展改革重点任务",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月23日全省发展和改革工作会议在长沙召开，部署2027年8个方面发展改革重点任务。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【湖南省部署2027年8个方面发展改革任务】据湖南日报，12月23日，湖南全省发展和改革工作会议在长沙召开，部署2027",
+       "ref": "N109"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "湖南省2027年将突出大抓经济、大抓产业和大抓项目，坚决打赢经济转型发展攻坚战。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【湖南省部署2027年8个方面发展改革任务】据湖南日报，12月23日，湖南全省发展和改革工作会议在长沙召开，部署2027",
+       "ref": "N109"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南省部署2027年发改任务，为你所在的本地运营管理岗位提供宏观背景",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在长沙从事公司运营管理工作，全省大抓项目与产业规划为你提供本地宏观环境参考",
+   "profile_refs": [
+    "city",
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "湖南全省发展和改革工作会议部署2027年大抓经济、产业和项目等重点任务",
+      "direct": "省内产业与重点项目投资建设保持推进",
+      "intermediate": "本地企业整体经营与业务拓展环境维持平稳",
+      "user_effect": "你所在公司运营管理工作的外部大环境保持稳定"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-yss2i",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "湖南重点建设项目提前完成2026全年投资",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年1至11月湖南省重点建设项目投资完成率达100.3%，提前完成全年投资任务。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【湖南省重点建设项目提前完成全年投资任务】据湖南日报，12月23日，全省发展和改革工作会议在长沙召开。记者从会上获悉，今",
+       "ref": "N114"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖南重点项目提前完成全年投资，反映省内项目建设与投资环境企稳",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙并从事运营管理，省内重点项目建设进度反映本地经济投资活跃度",
+   "profile_refs": [
+    "city",
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "2026年1-11月湖南重点建设项目投资完成率达100.3%，提前超额完成任务",
+      "direct": "省内重点工程与相关产业链资金落实到位",
+      "intermediate": "本地大项目推进顺畅支撑相关行业业务需求",
+      "user_effect": "你开展运营与流程管理时面临的本地经济大环境表现较佳"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-n200q",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "2026年消费品以旧换新带动消费超2.4万亿",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754002.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至2026年12月22日，2026年消费品以旧换新政策累计带动相关商品销售额超2.4万亿元，惠及超3亿人次。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754002.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "今年以来消费品以旧换新政策惠及超3亿人次",
+       "ref": "N6"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "以旧换新政策带动大额消费，可作为你家电或车辆替换时的政策参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚且拥有混动车，消费品以旧换新政策与家庭大件消费或车辆置换相关",
+   "profile_refs": [
+    "family",
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "截至2026年12月22日以旧换新政策带动消费超2.4万亿元",
+      "direct": "国家消费补贴政策持续释放刺激效应",
+      "intermediate": "市场大宗消费品优惠补贴覆盖面较广",
+      "user_effect": "若你有家庭大件或汽车更新计划可享受政策让利"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-lvs12",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "试用期满前被告知加时考察 员工有权拒绝",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "针对企业在试用期满前要求员工加时考察的情况，专家指出约定的试用期不得超过法定上限，延长试用期须经双方协商一致。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "转正前被通知“加时考察” 劳动者有权对延长试用期说不",
+       "ref": "N145"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "",
+   "undetermined": {
+    "reason": "画像未明确你目前是否处于试用期或承担试用期员工管理职责",
+    "missing": "当前是否处于试用期或涉及试用期人员考评管理"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-1vzq8",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "两部门部署开展数据赋能服务业扩能提质",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqyn7449887.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家发展改革委、国家数据局决定组织开展数据赋能服务业扩能提质行动。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqyn7449887.shtml",
+       "publisher": "中国证券报-中证网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "两部门部署开展数据赋能服务业扩能提质行动 支持无形资产投资 培育数字经济企业",
+       "ref": "N298"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "行动将重点支持无形资产投资，培育数字经济企业。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqyn7449887.shtml",
+       "publisher": "中国证券报-中证网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "两部门部署开展数据赋能服务业扩能提质行动 支持无形资产投资 培育数字经济企业",
+       "ref": "N298"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "两部门推进数据赋能服务业，为你从事流程改进与运营管理提供行业参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司负责流程改进和业务管理，服务业数字化与无形资产投资导向具有业务参考价值",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "发改委与数据局开展数据赋能服务业行动并支持无形资产投资",
+      "direct": "推动服务业企业加速数字化改造与流程数据化",
+      "intermediate": "企业对运营管理、流程改进与数据化项目的关注度提升",
+      "user_effect": "你从事的流程改进与项目管理工作在行业内更有政策契合度"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-nil5b",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "我国房地产市场二手房交易占比已超新房",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "经济日报文章指出，我国二手房交易占比持续超过新房，房地产市场正转向以存量交易为主阶段。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【经济日报金观平：稳住房地产市场的定盘星】中央经济工作会议提出，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场",
+       "ref": "N144"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "二手房交易占比持续超新房，反映整体房地产市场进入存量时代",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "二手房主导市场趋势为你提供大类资产与房产相关的宏观认知",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "理财与基金",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "全国二手房交易占比持续超过新房，市场转向存量交易",
+      "direct": "房地产市场流动性结构发生转变",
+      "intermediate": "房产资产流动性与溢价逻辑维持存量博弈状态",
+      "user_effect": "你了解家庭资产配置与房地产大环境变化背景"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-290sd",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "后续：央行12月24日开展585亿元逆回购",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年12月24日央行以固定利率、数量招标方式开展585亿元隔夜逆回购操作，利率为1.25%。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "12月24日央行开展585亿元隔夜逆回购操作",
+       "ref": "N72"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jryx/bank/2026-12-24/doc-inkfevhr7115586.shtml",
+       "publisher": "金融一线",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "央行12月24日公开市场开展585亿元隔夜逆回购操作",
+       "ref": "N74"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "央行进行 585 亿元人民币隔夜逆回购操作 操作利率 1.25%。",
+       "ref": "N86"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "当日央行公开市场实现资金净回笼585亿元人民币。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3220077",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "中国央行公开市场开展585亿元人民币隔夜逆回购操作，操作利率1.25%。中国央行公开市场今日净回笼585亿元人民币。",
+       "ref": "N84"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "央行公开市场今日净回笼585.0亿元人民币。",
+       "ref": "N85"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "央行开展逆回购实现净回笼，维持年末银行间流动性合理充裕",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "央行公开市场操作反映短期资金面情况，为你的理财观察提供宏观货币背景",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "理财与基金",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "央行12月24日开展585亿元逆回购并实现净回笼",
+      "direct": "短期货币市场流动性按调控节奏精准投放",
+      "intermediate": "市场利率与流动性保持合理充裕",
+      "user_effect": "你的货币基金或短债理财收益率维持相对平稳"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-vg1gt",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "沪深北交易所发布2027年元旦休市安排",
+   "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqxv6374959.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "沪深北交易所发布通知，2027年元旦休市安排为1月1日（星期五）至1月3日（星期日）。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfeqxv6374959.shtml",
+       "publisher": "中国证券报-中证网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "沪深北交易所发布 2027年部分节假日休市安排",
+       "ref": "N300"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "交易所发布2027年元旦休市安排，方便你提前规划休市期间资金安排",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "休市安排明确了元旦期间证券市场交易暂停时间，便于你理财资金调配",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "理财与基金",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "交易所明确2027年1月1日至1月3日元旦休市",
+      "direct": "证券交易与场内申赎在节日期间暂停",
+      "intermediate": "资金流动性与理财计息在假期有特定安排",
+      "user_effect": "你在元旦前可合理安排证券理财资金的赎回与到账计划"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-n8b7q",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "A股年度现金分红总额连续五年超2万亿元",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "截至2026年12月23日，A股上市公司全年现金分红总额已连续五年突破2万亿元。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【A股分红连续五年超2万亿元 长效回报机制日趋成熟】元旦临近，A股上市公司年末派息仍在有序落地。数据显示（下同），尚有2",
+       "ref": "N272"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "A股分红总额连续五年破2万亿，显示上市企业现金分红整体稳定",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "A股分红状况反映权益市场的现金回报率，为你观察股市投资价值提供数据支撑",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "理财与基金",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "截至2026年12月23日A股全年现金分红连续五年超2万亿元",
+      "direct": "上市公司整体注重股东现金回报",
+      "intermediate": "权益类资产的分红收益基底相对扎实",
+      "user_effect": "你若关注红利相关基金或股票可获得稳定的分红背景支持"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-om70q",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "国家发改委推介46个重大项目吸引民企参与",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754005.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-24",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家发改委等部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，并公开推介第五批46个重大投资项目。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754005.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "民营企业参与重大项目能投啥、怎么投、咋保障 一组问答来详解",
+       "ref": "N3"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【国家发展改革委民营局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目】为落实国家发展改革委等八",
+       "ref": "N43"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "推介项目涉及水利、铁路、仓储物流等基础设施及制造业、服务业领域。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3220094",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "12月23日，国家发展改革委民营局召开有关民营企业和行业协会座谈会，听取在投资过程中存在的问题障碍及意见建议，并围绕民营",
+       "ref": "N37"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【国家发展改革委民营局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目】为落实国家发展改革委等八",
+       "ref": "N43"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国家推介46个重大项目吸引民企，表明基础设施与制造业投资力度加大",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "国家推动重大项目引导民营资本参与，为你观察行业投资趋势提供政策参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "发改委印发长效机制方案并推介46个涉及基础设施与制造业的重大项目",
+      "direct": "国家层面引导社会资本投入重点项目建设",
+      "intermediate": "相关基础设施与制造业产业链业务需求增加",
+      "user_effect": "你在公司进行项目管理与业务规划时获得宏观投资趋势支撑"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261224-3s7sx",
+   "created_at": "2026-12-24T03:24:27.951Z",
+   "source": "auto",
+   "title": "苹果与谷歌等多家厂商加速AI工作流落地",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "苹果在大陆上线首批Apple智能功能，通义千问接入Siri与写作工具；谷歌Gemini Helium降低了多模态AI成本。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-24",
+       "stance": "支持",
+       "note": "【中信建投：看好AI进入终端系统与桌面工作流带来的推理需求】 中信建投指出，苹果在中国大陆上线首批Apple智能功能，Q",
+       "ref": "N140"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "多家厂商加速AI工作流落地，可辅助你优化日常运营管理与流程改进",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事业务单元管理与流程改进，AI工作流工具的落地可作为提高效率的辅助手段",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "苹果上线首批Apple智能并接入通义千问，谷歌降低Gemini多模态AI成本",
+      "direct": "主流AI工具在日常办公与工作流中的落地门槛进一步降低",
+      "intermediate": "办公软件与流程自动化工具的操作效率得到提升",
+      "user_effect": "你在日常业务运营管理与流程改进中可探索引入新型AI工具提效"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-24T03:24:27.951Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261223-78p7j",
    "created_at": "2026-12-23T03:35:48.115Z",
@@ -40630,803 +41749,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-e0r92",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "靳伟履新湖南省委副书记",
-   "url": "https://www.chinanews.com.cn/gn/2026/10-25/10720553.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-25",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中共中央批准靳伟同志任中共湖南省委委员、常委、副书记。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-25/10720553.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "靳伟同志任中共湖南省委副书记",
-       "ref": "N9"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【靳伟任中共湖南省委副书记】近日，中共中央批准：靳伟同志任中共湖南省委委员、常委、副书记。（湖南日报）",
-       "ref": "N21"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "湖南省委班子人事调整，你可了解省内政务新动态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你生活在湖南长沙，人事履新属于省内重大政务动态。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-xb76m",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "常德粮油企业产销对接达成超3.6亿元意向",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "在2026“湘粮中国行·重庆站”产销对接活动中，常德粮油企业达成意向成交额3.61亿元。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【常德粮油企业重庆产销对接达成意向成交额3.61亿元】据常德日报，10月23日，2026“湘粮中国行·重庆站”产销对接活",
-       "ref": "N2"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "常德粮油企业产销对接成交超3.6亿元，展示了常德农业产销动态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常去常德一带，当地粮油产业有新推销成果。",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-2t2z2",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "八家互联网企业签署营销宣传自律公约",
-   "url": "https://wallstreetcn.com/livenews/3185145",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "巨量引擎、百度、腾讯、美团等8家企业共同签署《互联网营销宣传自律公约》，承诺坚守真实合规底线。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185145",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "10月23日，第33届中国国际广告节在北京市海淀区开幕。开幕式上，巨量引擎、百度、腾讯、快手、京东集团、美团、360集团",
-       "ref": "N85"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【中国国际广告节开幕 8家企业签署互联网营销宣传自律公约】第33届中国国际广告节在北京市海淀区开幕。开幕式上，巨量引擎、",
-       "ref": "N87"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "第33届中国国际广告节期间发布《AIGC时代互联网广告治理蓝皮书》，倡导“以AI治AI”应对黑灰产伪造素材风险。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185149",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "第33届中国国际广告节期间，《AIGC时代互联网广告治理蓝皮书》正式发布。 当前，AIGC技术带来效率提升的另一面是风险",
-       "ref": "N78"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【《AIGC时代互联网广告治理蓝皮书》发布，倡导“以AI治AI”】10月24日，第33届中国国际广告节期间，《AIGC时",
-       "ref": "N79"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "互联网营销自律公约与AI治理蓝皮书发布，可作你运营合规的行业参考",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事运营管理与流程改进，互联网营销合规与AI治理倡议可作行业背景参考。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-379bn",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "字节跳动整合AI应用小云雀至即梦平台",
-   "url": "https://wallstreetcn.com/livenews/3185128",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "字节跳动剪映团队完成业务整合，将AI短剧创作平台小云雀并入智能创作平台即梦，产品保留独立入口。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185128",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "从知情人士处获悉，近期剪映内部完成了一次业务整合，AI短剧创作平台小云雀并入智能创作平台即梦，产品仍保留独立入口。此次调",
-       "ref": "N113"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【字节AI应用再整合：小云雀并入即梦】从知情人士处获悉，近期剪映内部完成了一次业务整合，AI短剧创作平台小云雀并入智能创",
-       "ref": "N116"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "字节跳动将AI短剧平台小云雀整合入即梦，保留独立入口",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事运营管理工作，互联网AI工具整合动态可作为日常效率工具的背景信息。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-aa2oe",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "百度健康AI服务月活跃用户突破5000万",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "百度健康升级文心健康管家，并发布具有健康动态视频识别功能的健康相机，其AI服务月活跃用户超5000万。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【百度健康AI服务月活破5000万】10月24日，百度健康宣布升级文心健康管家，并发布健康动态视频识别的健康相机和好医矩",
-       "ref": "N109"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "百度健康AI月活破5000万，上线健康相机与文心健康管家",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为公司运营管理人员且已婚，健康类AI应用动态可作为生活与科技参考。",
-   "profile_refs": [
-    "family",
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-oo4cd",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "张雪将在湖南麻阳挑战摩托车水上行驶纪录",
-   "url": "https://wallstreetcn.com/livenews/3185125",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "“张雪机车”创始人张雪计划于10月25日在湖南省怀化市麻阳苗族自治县挑战“改装摩托车在开阔水域行驶最远距离”吉尼斯世界纪录。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185125",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "10月25日，“张雪机车”创始人张雪将驾驶改装摩托车张雪机车MX450，在湖南省怀化市麻阳苗族自治县郭公坪镇小坡村挑战拟",
-       "ref": "N115"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【张雪将于明日在湖南麻阳挑战吉尼斯世界纪录】10月25日，“张雪机车”创始人张雪将驾驶改装摩托车张雪机车MX450，在湖",
-       "ref": "N117"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "摩托车挑战水上行驶纪录活动在湖南怀化举行，属于省内热点赛事",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你生活在湖南，怀化麻阳的户外极限挑战活动属于省内文旅体育热点。",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-g5dhb",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "新能源汽车出口退税率将于2027年下调至9%",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "根据财政部和税务总局公告，自2027年4月起新能源汽车出口退税率由13%下调至9%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【中信证券：出口退税退坡，全球化布局可望破局】中信证券发布研报称，根据财政部、税务总局10月12日的公告，2027年4月",
-       "ref": "N39"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "新能源汽车出口退税率将于2027年下调，属于远期车企出口政策调整",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动车型，新能源汽车出口退税率下调属于汽车产业远期政策变动。",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-zklwi",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "亿纬锂能大圆柱电池工厂处于满产状态",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "亿纬锂能大圆柱电池已量产工厂均处于满产状态，公司三季度单季毛利率环比有所提升。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【亿纬锂能：公司大圆柱电池已量产的工厂均处于满产状态】10月24日，亿纬锂能管理层在最新披露的投资者关系活动记录表中表示",
-       "ref": "N108"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【亿纬锂能：公司持续推进盈利修复，后续公司将继续推进相关优化工作】亿纬锂能在投资者关系活动中表示，公司三季度单季毛利率环",
-       "ref": "N110"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "亿纬锂能大圆柱电池工厂满产，反映新能源车上游电池产业链旺盛现状",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动汽车，上游电池厂商满产反映了新能源汽车产业链供需状况。",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-dqk9a",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "现货黄金跌破4000美元且国内金饰价格下调",
-   "url": "https://finance.sina.com.cn/stock/marketresearch/2026-10-24/doc-iniwhnxy1633004.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "美东时间10月24日现货黄金跌破每盎司4000美元关口，国内多家品牌足金饰品价格下调6元/克。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【深圳水贝被挤爆 网友：金价大跌买金比菜市场人多】美东时间周五，现货黄金价格跌破每盎司4000美元关口，截至收盘，现货黄",
-       "ref": "N18"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/marketresearch/2026-10-24/doc-iniwhnxy1633004.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "市场一夜不平静：金价跌破4000美元，油价大涨",
-       "ref": "N200"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际金价下跌且国内金饰每克下调6元，金价小幅波动对你影响有限",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你已婚，金饰价格小幅下调6元/克属于家庭消费与黄金市场的日常行情。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-xvdup",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "广交会二期推动品质家居成套化集成供给",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-24/10720494.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "第140届广交会第二期聚焦“品质家居”，参展企业推动从单品供给向成套集成式供给转型。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【从单品到成套供给 广交会家居外贸跑出增长新曲线】今天是第140届广交会第二期线下展的第三天。第140届广交会二期聚焦“",
-       "ref": "N23"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-24/10720494.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "中国风首饰被抢着下单，装配式房屋1小时成交5台……这届广交会中国“品质家居”圈粉全球",
-       "ref": "N81"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-24/10720459.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "广交会观察：从鲜花到“永生花” 中国创新园林用品热销海外",
-       "ref": "N89"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-24/10720432.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "非遗技艺融入中国时尚饰品 东方美学“圈粉”境外采购商",
-       "ref": "N101"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "广交会展示品质家居成套集成趋势，可作家居消费方面的资讯了解",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你已婚，广交会家居成套化集成供给趋势属于家庭消费方面的行业动态。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-404zl",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "全国场车安全监管鼓励推广数字化预警手段",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-24/10720399.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "全国场(厂)内专用机动车辆使用安全监管工作座谈会鼓励各地试点推广智慧叉车、视频监控等数字化手段降低事故率。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-24/10720399.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "全国场车安全监管会议鼓励推广数字化手段防事故",
-       "ref": "N107"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "厂内专用车辆监管鼓励试点智慧预警，可作公司安全运营流程参考",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你负责流程改进与业务单元管理，厂内机动车智慧化监管鼓励政策可作安全运营流程参考。",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261025-ksza3",
-   "created_at": "2026-10-25T01:15:35.390Z",
-   "source": "auto",
-   "title": "冷空气影响北方多地迎降温雨雪",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-25/10720559.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-25",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受新一股冷空气影响，西北、华北、东北等地将陆续出现降温雨雪，降雨后续将集中在西南地区东部及周边。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【冷空气上线！北方雨雪增多 多地迎立秋后最冷一天】今天（10月25日），华东沿海降雨将明显减弱，华北、西北多地迎明显降水",
-       "ref": "N5"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-25/10720559.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "新一股冷空气上线！北方多地迎立秋后最冷一天 华北西北有明显雨雪",
-       "ref": "N6"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "新一股冷空气影响北方并逐渐影响周边，你周末户外钓鱼需关注气温变化",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住长沙并常在周末去常德钓鱼，冷空气南下后续带来的降雨降温影响湖南周边天气。",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-25T01:15:35.390Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-lagmh",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "谢卫江任湖南省政府党组书记",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "湖南省委决定，谢卫江同志任湖南省政府党组书记。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【谢卫江任湖南省政府党组书记】湖南省委决定：谢卫江同志任湖南省政府党组书记。（湖南日报）",
-       "ref": "N2"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "谢卫江任湖南省政府党组书记，人事变动对你的日常工作暂无直接影响",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在湖南长沙工作，省级领导班子调整属于宏观人事动态，知道即可",
-   "profile_refs": [
-    "city",
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261024-b0q1o",
-   "created_at": "2026-10-24T04:59:45.908Z",
-   "source": "auto",
-   "title": "企业微信客服账号遭外挂攻破",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年10月24日，针对部分企业微信客服账号发送色情引流信息，企业微信官方回应称系某第三方外挂服务被攻破所致。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "【微信回应耐克等账号发色情链接：系第三方外挂服务被攻破】10月24日，针对多个公司企业微信客服账号向客户发送疑似色情引流",
-       "ref": "N1"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "企业微信客服外挂被攻破出现色情引流，若你所在公司使用企业微信需防范账号安全风险",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你在企业从事运营管理岗，企业微信的安全漏洞可能对业务沟通或客户维护产生潜在影响",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "企业微信客服第三方外挂服务被攻破导致发送色情引流信息",
-      "direct": "部分企业微信账号存在被黑灰产利用及封禁的风险",
-      "intermediate": "若企业端客服账号受波及可能影响客户服务流程",
-      "user_effect": "你需关注公司内部客服系统安全，防范业务沟通中断或合规风险"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-24T04:59:45.908Z"
    },
    "search_sources": []
   }
