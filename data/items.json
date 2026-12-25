@@ -1,6 +1,660 @@
 {
- "updated_at": "2026-12-24T03:24:28.251Z",
+ "updated_at": "2026-12-25T03:12:37.092Z",
  "items": [
+  {
+   "id": "d20261225-3n5gv",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "法院明确长租车位装充电桩无需业主表决",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "法院明确裁定，业主在长租车位上安装电动汽车充电桩，无需经过业主大会或业主共同讨论通过。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754557.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "长租车位能不能安装充电桩？法院：无需经业主共同讨论通过",
+       "ref": "N69"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长租车位装充电桩无需业主表决，为你开混动车后续安桩扫除部分程序障碍",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车辆，此裁定明确了在长租车位申请安装充电桩无需再经业主大会表决",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "法院明确裁定业主长租车位装充电桩无需业主大会表决(claim 0)",
+      "direct": "长租车位报装私人充电桩的沟通和审批阻力减小",
+      "intermediate": "混动车主在小区长租车位安装补能设施的效率提升",
+      "user_effect": "若你未来需在小区租赁车位安装充电桩，协调物业和业委会的手续成本降低"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-3mycm",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "住建部部署2027年楼市与公积金工作",
+   "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfhyft7189869.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "全国住房城乡建设工作会议提出努力稳住房地产市场，实行“一项目一策”推动库存处置，并进一步强化住房公积金的支持作用。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfhyft7189869.shtml",
+       "publisher": "上海证券报",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "全国住房城乡建设工作会议部署2027年楼市重点工作 努力稳住房地产市场 “一项目一策”推动库存处置",
+       "ref": "N177"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "住建部部署公积金支持与库存处置，你已婚且在公司上班可关注后续细则",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司上班且已婚，公积金支持政策强化与家庭住房规划有一定相关度",
+   "profile_refs": [
+    "family",
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-6b2td",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "七部门发文护航民营经济并明确社保缓缴",
+   "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfhiiz7395651.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家发改委等七部门印发通知推出30项举措护航民营经济，并明确符合条件的企业可按规定申请缓缴社保费。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfhiiz7395651.shtml",
+       "publisher": "每日经济新闻",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "七部门发文！30项举措护航民营经济，这类企业可按规定申请缓缴社保费",
+       "ref": "N252"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "七部门出台举措护航民营经济并支持社保缓缴，可作企业运营管理参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营管理岗，民营经济支持政策与企业社保缓缴规定属于日常管理关注事项",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-ejcw9",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "新版医保药品目录即将正式实施",
+   "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-25/doc-inkfieph7143738.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年版《国家基本医疗保险、生育保险和工伤保险药品目录》及商业健康保险创新药品目录即将实施，抗肿瘤新药进医保全面加速。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-25/doc-inkfieph7143738.shtml",
+       "publisher": "人民日报",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "事关医保！最新标准即将实施",
+       "ref": "N43"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、目录“上新”，用药选择更多负担更轻（权威发布）抗肿瘤新药进",
+       "ref": "N185"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxt6705344.shtml",
+       "publisher": "人民日报",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "人民日报：目录“上新”，用药选择更多负担更轻",
+       "ref": "N208"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "新版国家医保药品目录即将实施，为家庭医疗保障提供了更多报销覆盖",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚建立家庭，医保药品目录调整直接关系到家庭成员后续的用药报销支持",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-5cmgu",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "消费品以旧换新政策部署2027年优化",
+   "url": "https://wallstreetcn.com/livenews/3220636",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "家电等行业以旧换新政策迎来重要窗口期，中央经济工作会议已明确2027年将继续优化消费品以旧换新政策。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3220636",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "中信证券指出，本轮家电国补有效带动存量更新需求释放，但与上一轮家电普及周期不同，政策更多影响需求释放节奏。2026年以来",
+       "ref": "N112"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3220616",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "近期，家电板块持续活跃，行业以旧换新政策迎来重要窗口期。多位受访人士告诉记者，家电以旧换新政策导向兼顾消费提振与绿色智能",
+       "ref": "N180"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "【家电行业以旧换新政策迎来重要窗口期】近期，家电板块持续活跃，行业以旧换新政策迎来重要窗口期。多位受访人士告诉记者，家电",
+       "ref": "N182"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "消费品以旧换新政策将在2027年优化，后续置换家电大件可享补贴",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚有日常家庭消费需求，消费品以旧换新政策延续利好未来的家电等大件采购",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-h2ve0",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "绿联推出旧标准充电宝以旧换新补贴",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "绿联宣布面向线上购买非2026年新国标充电宝的用户推出以旧换新计划，按原订单金额分档发放30元至500元补贴。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "【绿联公布新国标充电宝以旧换新计划】12月25日，绿联宣布推出新国标充电宝以旧换新计划。在线上购买过非2026年新国标（",
+       "ref": "N16"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "绿联推出旧标准充电宝换新补贴，周末长途出游若持有旧款可关注补贴",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你周末常出远门钓鱼，如果手头持有绿联旧标准充电宝可关注线上订单补贴活动",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-tlmvz",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "公安部部署岁末年初食品安全打击行动",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754579.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "公安部环境资源和食品药品犯罪侦查局下发通知，要求在元旦和春节期间依法严厉打击节令食品与餐饮领域的违法犯罪活动。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754579.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "公安部环境资源和食品药品犯罪侦查局下发通知要求 依法严打元旦春节期间食品领域突出犯罪",
+       "ref": "N52"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "【公安机关依法严打元旦春节期间食品领域突出犯罪】公安部环境资源和食品药品犯罪侦查局日前下发通知，要求依法严厉打击元旦、春",
+       "ref": "N78"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3220653",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "公安部环境资源和食品药品犯罪侦查局日前下发通知，要求依法严厉打击元旦、春节期间市场食品领域突出犯罪活动，坚决守牢食品安全",
+       "ref": "N79"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "公安部严打岁末年初食品违法，保障了你和家人节日期间的餐饮消费安全",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你生活在长沙且已婚，双节期间家庭日常食品采买与餐饮消费环境更有保障",
+   "profile_refs": [
+    "city",
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-kue0b",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "湖北一企业应用AI后涨薪并缩短工时",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754495.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖北一企业在引入AI技术替代部分工作后未采取减员降薪措施，而是在给员工涨薪的同时缩短了工作时间。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754495.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "不因应用AI减员降薪！湖北一企业在涨薪同时缩短工时",
+       "ref": "N144"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "外省企业应用AI后实现提薪缩短工时，可作你优化运营流程的案例参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司做运营管理与流程改进，AI赋能提升组织效率的个案可供工作参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-tse42",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "OpenAI筹建转型学院推进企业AI落地",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "OpenAI正筹建“人工智能转型学院”，旨在为各类组织与企业借助AI实现业务与运营变革提供指导与支持。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "【招聘信息显示OpenAI筹建“人工智能转型学院”】根据本周发布的一则招聘启事，OpenAI正在筹建一所“人工智能转型学",
+       "ref": "N120"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "OpenAI筹建转型学院推进企业AI落地，为你从事的流程改进提供新动向",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司负责业务单元管理与流程改进，企业AI转型落地属于你的日常管理关注方向",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-spfvi",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "致远互联与海光信息合作拓展AI办公",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "致远互联与海光信息签署战略合作协议，双方将在产品与技术整合、方案与市场联合探索等方面合作推动AI办公场景落地。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "【致远互联与海光信息达成战略合作】12月24日，致远互联与海光信息技术股份有限公司（简称“海光信息”）正式签署战略合作协",
+       "ref": "N123"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "致远互联与海光合作推进AI办公，对你做企业办公流程改进有一定参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营与项目管理，日常协同办公软件与AI整合落地对提升管理效率有参考价值",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-01f9w",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "机织婴幼儿服装新国标发布",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754492.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "新版《机织婴幼儿服装》国家标准已批准发布，适用于36个月及以下婴幼儿服装，将于2027年12月1日起实施。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754492.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "事关36个月及以下婴幼儿服装 新国标将于明年12月实施",
+       "ref": "N147"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "婴幼儿服装新国标发布，因无法确认你是否有婴幼儿暂不判断影响",
+   "undetermined": {
+    "reason": "画像显示已婚，但未明确是否有3岁及以下婴幼儿",
+    "missing": "家庭子女情况及年龄区间"
+   },
+   "relevance": 0,
+   "relevance_reason": "你虽已婚，但目前画像信息未明确你是否有36个月及以下的婴幼儿",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261225-palfq",
+   "created_at": "2026-12-25T03:12:37.077Z",
+   "source": "auto",
+   "title": "曝光AI生成内容去标识灰色产业链",
+   "url": "https://wallstreetcn.com/livenews/3220594",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-25",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "媒体调查发现市场上存在AI生成内容“去标识、反检测”灰色产业链，卖家可提供去除AI水印标识及修改元数据的服务。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3220594",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "记者调查发现，AI内容“去标识、反检测”灰色产业链明码标价，最低仅需数元钱。记者以合规工具生成“双标识齐全”的AI视频，",
+       "ref": "N210"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-25",
+       "stance": "支持",
+       "note": "【实测AI视频去标识：最低5元 4个平台中2个未识别】记者调查发现，AI内容“去标识、反检测”灰色产业链明码标价，最低仅",
+       "ref": "N211"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "AI生成内容去标识黑产被曝光，你在运营管理中需注意AI应用合规",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理工作，AI工具在业务流程中使用时的内容合规与鉴别监管值得关注",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-25T03:12:37.077Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261224-hc0xn",
    "created_at": "2026-12-24T03:24:27.951Z",
@@ -40993,762 +41647,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-27T02:10:23.095Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261027-sz6dh",
-   "created_at": "2026-10-27T02:10:23.095Z",
-   "source": "auto",
-   "title": "央行10月27日开展超万亿逆回购操作",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-27/10721477.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-27",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行于10月27日开展了4120亿元7天期逆回购和10000亿元隔夜逆回购操作，当日实现净投放10140亿元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-27/10721477.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-27",
-       "stance": "支持",
-       "note": "10月27日央行开展4120亿元7天期逆回购操作",
-       "ref": "N10"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jryx/bank/2026-10-27/doc-iniwrqsu2045047.shtml",
-       "publisher": "金融一线",
-       "published_at": "2026-10-27",
-       "stance": "支持",
-       "note": "央行今日开展4120亿元7天期逆回购操作",
-       "ref": "N27"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3186551",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-27",
-       "stance": "支持",
-       "note": "中国央行今日开展4120亿元人民币7天期逆回购操作，利率1.40%（上次为1.40%）。 今日进行10000亿元人民币隔",
-       "ref": "N52"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-27",
-       "stance": "支持",
-       "note": "央行逆回购今日净投放10,140.0亿元人民币。",
-       "ref": "N53"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-27",
-       "stance": "支持",
-       "note": "央行今日开展4120亿元7天逆回购操作，投标量4120亿元，中标量4120亿元，操作利率为1.40%。同时，开展了100",
-       "ref": "N55"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行10月27日开展超万亿净投放，对你关注的家庭理财市场环境产生正面支撑",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "央行超万亿公开市场净投放有助于维持宏观流动性充裕，对你的家庭理财市场环境产生间接支撑。",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-27T02:10:23.095Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-deg52",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "中欧班列长沙前三季度增长",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "前三季度，中欧班列（长沙）共发运798列，同比增长10.1%，进出口货值137.6亿元，同比增长15.8%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "反映长沙外贸与物流通道平稳增长，编辑可关注本地物流态势。",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【中欧班列（长沙）前三季度发运量增长10.1%】星沙海关统计，前三季度，中欧班列（长沙）共发运798列，同比增长10.1",
-       "ref": "N247"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中欧班列长沙发运量保持增长，反映本地物流与外贸态势向好",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身处长沙，当地物流和外贸通道的发展反映了整体经济活力",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-86j1y",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "常德粮油企业重庆产销对接",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "常德粮油企业在重庆举办的2026“湘粮中国行·重庆站”产销对接活动中，达成意向成交额3.61亿元。",
-     "kind": "事实",
-     "level": "B",
-     "note": "关联常德本地农业产业及粮油经济动向。",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【常德粮油企业重庆产销对接达成意向成交额3.61亿元】据常德日报，10月23日，2026“湘粮中国行·重庆站”产销对接活",
-       "ref": "N257"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "常德粮油在重庆产销对接达成意向，关联你常去的家乡产业动态",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常去常德澧县、石门一带，当地的产业活动与你有关联",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-ukldb",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "张雪机车水上行驶破纪录",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-25/10720639.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-25",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "张雪机车创始人张雪在湖南麻阳锦江水域驾驶改装摩托车MX450完成40.74公里水上行驶，刷新吉尼斯世界纪录，并被聘为怀化文旅推广大使。",
-     "kind": "事实",
-     "level": "A",
-     "note": "发生在湖南麻阳的本地名人及文旅亮点事件。",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-25/10720639.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "40.74公里！张雪刷新“改装摩托车在开阔水域行驶最远距离”吉尼斯世界纪录",
-       "ref": "N207"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【张雪在家乡刷新吉尼斯纪录】10月25日，张雪机车创始人张雪在家乡湖南麻阳，驾驶改装摩托车MX450，成功刷新“改装摩托",
-       "ref": "N226"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【怀化市委书记为张雪颁发聘书】据“怀化新闻网”微信公众号消息，10月24日下午，湖南省怀化市委书记韦朝晖在麻阳会见张雪及",
-       "ref": "N246"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "张雪机车在湖南麻阳水上行驶破纪录，增添本地文旅看点",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在湖南长沙生活，省内发生的特色文旅亮点值得了解",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-ki7gy",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "上证综合指数新规今起实施",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-26/10720908.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-26",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "修订后的上证系列综合指数编制方案于10月26日起正式实施，其中增加单个样本权重不超过15%的权重上限规则。",
-     "kind": "事实",
-     "level": "A",
-     "note": "A股核心指数编制规则调整，影响市场行情观察。",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-26/10720908.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "上证系列综合指数新规今起实施！将带来哪些变化？详细解读→",
-       "ref": "N6"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "【上证系列综合指数新规今起实施】作为A股最核心的宽基指数，上证综合指数，就像观察市场冷暖的“温度计”。今天，上证系列综合",
-       "ref": "N14"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "【上证系列综合指数新规今起实施】10月26日，上证指数、科创综指等上证系列综合指数开始实施修订后的编制方案，相关指数基金",
-       "ref": "N37"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwnzec5740486.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "上证系列综合指数新规今起实施",
-       "ref": "N77"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3185173",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "26日，上交所将实施修订后的上证系列综合指数编制方案，修订指数包括上证指数、上证A股指数、上证流通指数、科创综指及衍生指",
-       "ref": "N228"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-25/10720603.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "重要调整！修订后的上证系列综合指数26日起实施",
-       "ref": "N232"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "上证系列综合指数编制方案新规实施，影响市场行情观察",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你可能会关注资本市场动态，核心指数规则调整知晓即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-w1ngn",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "国际油价与中东局势动态",
-   "url": "https://wallstreetcn.com/livenews/3185285",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-26",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受地缘局势和供应担忧影响，近期国际油价高位波动，美油布油一度显著上涨随后有所回落。",
-     "kind": "事实",
-     "level": "A",
-     "note": "直接关系到混动车主的周末出行燃油/用车成本决策。",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185285",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "油价飙升引发通胀忧虑，上周五美股、美债承压，道指收跌1.2%，苹果市值一度超英伟达；国际油价涨超3%；金价跌至7月以来最",
-       "ref": "N60"
-      },
-      {
-       "url": "https://finance.sina.com.cn/wm/2026-10-26/doc-iniwnzcy2519034.shtml",
-       "publisher": "21世纪经济报道",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "国际油价直线下挫，黄金重回4000美元，美股期指集体拉升，特朗普称美俄乌三方会谈很快举行",
-       "ref": "N75"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "【标普500股指期货周一早盘走高，原油价格走低】周一早盘，美国股票指数期货走高，原油合约下跌，原因是周末中东没有发生军事",
-       "ref": "N86"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-26/doc-iniwnuwa2632266.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "原油从六个月高点小幅回落 交易员评估伊朗风险",
-       "ref": "N87"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价近期高位波动，对你的混动车出行成本带来一定影响",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你开混动车且周末常跑长途，国际油价波动会直接影响你的出行花销",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "近期国际油价高位波动",
-      "direct": "国内成品油零售价面临调整或维持高位",
-      "intermediate": "你周末长途驾车出行的用油成本上升",
-      "user_effect": "长途往返常德的燃油开销增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-ud6c9",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "央行开展7000亿MLF操作",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行于10月26日以固定数量、利率招标、多重价位中标方式开展7000亿元1年期中期借贷便利（MLF）操作。",
-     "kind": "事实",
-     "level": "B",
-     "note": "反映央行保持银行体系流动性充裕的货币政策操作。",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "【央行今日开展7000亿元中期借贷便利操作】为保持银行体系流动性充裕，今天，中国人民银行将以固定数量、利率招标、多重价位",
-       "ref": "N40"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行开展7000亿MLF操作，保持银行体系流动性充裕",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你平时关注宏观经济与理财，了解央行货币政策变动有助于把握市场环境",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-mfm6n",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "A股震荡与机构策略分析",
-   "url": "https://wallstreetcn.com/livenews/3185287",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-26",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "券商研报显示，近期A股市场持续震荡后在周五出现放量反弹，情绪指数一度进入悲观区间，多项指标接近历史底部。",
-     "kind": "事实",
-     "level": "A",
-     "note": "反映近期资本市场整体情绪与机构观点。",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185287",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "华泰证券发布A股策略研报称，上周A股前弱后强，周五放量修复，但主要指数全周小幅收跌。测算A股情绪指数自8月以来首次进入悲",
-       "ref": "N47"
-      },
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-26/doc-iniwnzcz9314129.shtml",
-       "publisher": "第一财经",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "A股探底回升，释放了什么信号",
-       "ref": "N50"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【招商策略：A股多项指标已接近历史底部区间】招商策略研报认为，近期市场快速下跌后，A股多项指标已接近历史底部区间：成交明",
-       "ref": "N125"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "A股震荡后反弹情绪接近底部，市场整体波动持续",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你可能会关注股市情绪和行情变化，了解市场震荡情况即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-oqzyd",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "黄金价格跌破4000美元大关",
-   "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-10-26/doc-iniwnzef2532129.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-26",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "现货黄金价格近期跌破每盎司4000美元整数关口，创下三个月新低，国内金饰价格随之下调。",
-     "kind": "事实",
-     "level": "A",
-     "note": "贵金属市场价格变动，引发线下购买热潮。",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-10-26/doc-iniwnzef2532129.shtml",
-       "publisher": "滚动播报",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "黄金交易提醒：金价跌破4000大关！超级央行周来袭，多头能否守住最后防线？",
-       "ref": "N52"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【深圳水贝被挤爆 网友：金价大跌买金比菜市场人多】美东时间周五，现货黄金价格跌破每盎司4000美元关口，截至收盘，现货黄",
-       "ref": "N268"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "现货黄金价格跌破4000美元大关，贵金属价格有所下调",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为家庭成员可能会关注贵金属价格变动，了解市场行情即可",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-5jsfg",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "快递行业“反内卷”持续推进",
-   "url": "https://wallstreetcn.com/livenews/3185209",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-25",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "申通快递在业绩说明会上表示，快递行业本轮“反内卷”核心是禁止低于成本的恶性价格战，9月起部分核心区域揽收价有所修复。",
-     "kind": "事实",
-     "level": "A",
-     "note": "涉及电商物流与快递价格走势的行业动态。",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3185209",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "申通快递10月25日在业绩说明会表示，本轮“反内卷”核心是禁止低于成本的恶性价格战，淡旺季之间的价格波动乃是跟随电商促销",
-       "ref": "N143"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【申通快递：快递行业的“反内卷”预计有望持续】申通快递10月25日在业绩说明会表示，本轮“反内卷”核心是禁止低于成本的恶",
-       "ref": "N147"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-25",
-       "stance": "支持",
-       "note": "【申通快递：前三季度行业件量增速为4.3%，四季度预计件量增速环比有所回暖】申通快递10月25日在业绩说明会表示，202",
-       "ref": "N151"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "快递行业推进反内卷修复价格，部分核心区域揽收价上涨",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在企业从事运营管理与项目管理，关注行业成本变动有助于业务洞察",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-9p9n3",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "新就业形态人员参保推进",
-   "url": "https://finance.sina.com.cn/jjxw/2026-10-24/doc-iniwikck7993017.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "继征求意见稿后，多家平台联合倡议推动新就业形态人员（如骑手、司机等）参保医保，相关保障权益迎来新进展。",
-     "kind": "事实",
-     "level": "B",
-     "note": "关乎灵活用工与新就业形态劳动者保障的民生动向。",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-24/doc-iniwikck7993017.shtml",
-       "publisher": "一财网",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "七平台联合倡议推动新就业形态人员参保医保：责任明确化，骑手司机盼落地",
-       "ref": "N289"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "新就业形态人员参保推进，灵活用工保障迎来新进展",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在企业从事运营管理工作，了解灵活用工与社保动向有助于拓展管理视野",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261026-k464q",
-   "created_at": "2026-10-26T01:18:31.192Z",
-   "source": "auto",
-   "title": "AI应用与大模型动态集成",
-   "url": "https://wallstreetcn.com/livenews/3185128",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-24",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "近期字节跳动将AI短剧创作平台小云雀并入即梦平台，多款AI工具及智能体在各领域加快迭代适配。",
-     "kind": "事实",
-     "level": "A",
-     "note": "反映日常使用的办公和内容创作AI工具的最新更新。",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-26",
-       "stance": "支持",
-       "note": "【千问App宣布全面适配iPhone Duo】10月26日，阿里巴巴旗下个人AI助手千问App宣布，现已全面适配iPho",
-       "ref": "N1"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3185128",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "从知情人士处获悉，近期剪映内部完成了一次业务整合，AI短剧创作平台小云雀并入智能创作平台即梦，产品仍保留独立入口。此次调",
-       "ref": "N286"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3185127",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-24",
-       "stance": "支持",
-       "note": "10月24日，腾讯WorkBuddy宣布已接入模型Kimi-K3.1-Pro。据介绍，WorkBuddy同步接入高速版模",
-       "ref": "N287"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "AI工具与大模型加速迭代适配，日常办公与创作效率提升",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在企业担任运营管理和流程改进岗位，了解AI工具更新有助于提升日常办公效率",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-26T01:18:31.192Z"
    },
    "search_sources": []
   }
