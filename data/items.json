@@ -1,6 +1,319 @@
 {
- "updated_at": "2026-12-28T03:30:51.551Z",
+ "updated_at": "2026-12-29T04:41:18.474Z",
  "items": [
+  {
+   "id": "d20261229-7nn5y",
+   "created_at": "2026-12-29T04:41:18.463Z",
+   "source": "auto",
+   "title": "后续：WTI原油跌至79.89美元",
+   "url": "https://wallstreetcn.com/livenews/3222020",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月28日，WTI 2月原油期货收跌1.29%，报79.89美元/桶。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222020",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收跌1.04美元，跌幅1.29%，报79.89美元/桶。 布伦特2月原油期货收跌0.65美元，跌幅0",
+       "ref": "N58"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "布伦特2月原油期货收跌0.72%，报90.15美元/桶。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222020",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收跌1.04美元，跌幅1.29%，报79.89美元/桶。 布伦特2月原油期货收跌0.65美元，跌幅0",
+       "ref": "N58"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际油价单日走低，你跨市钓鱼开混动车的加油成本未来可能略有降低",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你开混动车且周末常跨市长途钓鱼，国际油价变化可能间接影响后续的用车加油支出",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "WTI与布伦特原油期货收盘价格单日回落 (idx 0, 1)",
+      "direct": "国内成品油调价参考的国际原油变化率承压",
+      "intermediate": "后续国内汽柴油零售限价存在小幅下调空间",
+      "user_effect": "你周末跨市钓鱼往返途中的加油成本可能略有下降"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "低"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T04:41:18.463Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-7m75k",
+   "created_at": "2026-12-29T04:41:18.463Z",
+   "source": "auto",
+   "title": "法院明确企业不得借AI转型规避裁员责任",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756381.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "司法裁判明确指出，企业不能将AI转型作为损害劳动者合法权益或规避法定义务的借口。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756381.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "“AI转型”不是随意辞退员工的借口",
+       "ref": "N32"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "技术更新产生的风险不应由企业单方转嫁给劳动者。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756381.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "“AI转型”不是随意辞退员工的借口",
+       "ref": "N32"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "法院明确AI转型不能规避裁员责任，你作为公司员工的合法权益更具保障",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你作为公司运营管理岗位的普通员工，该司法裁判保障了劳动者在企业技术转型中的合法权益",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "司法裁判明确企业不得将AI转型作为规避裁员法定义务的借口 (idx 0)",
+      "direct": "限制了企业借技术迭代随意裁减员工或规避补偿的行为",
+      "intermediate": "降低了运营管理类岗位因流程自动化而被无赔偿裁员的法务风险",
+      "user_effect": "你的岗位职业稳定性与离职保障在法律层面得到明确支持"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T04:41:18.463Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-72qkl",
+   "created_at": "2026-12-29T04:41:18.463Z",
+   "source": "auto",
+   "title": "网红加热马甲热销并引安全隐患关注",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "连接充电宝发热的温控加热马甲近期走红市场。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
+       "ref": "N45"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "此类产品存在温度控制失灵、烫伤及线路安全等安全隐患。",
+     "kind": "观点",
+     "level": null,
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756347.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "宣传能保暖、安全、可机洗 网红加热马甲暗藏哪些隐患？",
+       "ref": "N45"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "加热马甲冬日热销，可作为你跨市钓鱼防寒的备选装备",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你周末常去常德户外钓鱼防寒需求高，走红的温控加热马甲可作为保暖用品了解",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T04:41:18.463Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-0fj0i",
+   "created_at": "2026-12-29T04:41:18.463Z",
+   "source": "auto",
+   "title": "蚂蚁灵光2.0事务托管量突破千万",
+   "url": "https://wallstreetcn.com/livenews/3222220",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "蚂蚁集团个人AI助理灵光2.0上线60天，事务托管量突破1000万项。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222220",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "12月29日，蚂蚁集团个人 AI 助理灵光披露新进展：灵光 2.0上线60天，事务托管量突破1000万项。依托长周期任务",
+       "ref": "N7"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "灵光2.0依靠长周期任务调度与连接器生态，实现主动式事务托管与跨生态联动。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222220",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "12月29日，蚂蚁集团个人 AI 助理灵光披露新进展：灵光 2.0上线60天，事务托管量突破1000万项。依托长周期任务",
+       "ref": "N7"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "个人AI助理灵光2.0事务托管增加，可为你日常运营项目管理提供工具参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营与项目管理工作，此类主动式AI事务托管功能可为流程改进提供工具参考",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "灵光2.0具备长周期任务调度与跨生态主动事务托管能力 (idx 1)",
+      "direct": "提供了自动化跟进多步骤事务的智能体工具选型",
+      "intermediate": "有助于减少人工跨平台协调和日常项目跟进的工作量",
+      "user_effect": "可作为你提升个人项目管理及业务流程效率的辅助工具"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T04:41:18.463Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261228-4n64w",
    "created_at": "2026-12-28T03:30:51.535Z",
@@ -41769,327 +42082,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261030-o0vwq",
-   "created_at": "2026-10-30T02:41:05.972Z",
-   "source": "auto",
-   "title": "后续：国际原油价格回升至100美元以上",
-   "url": "https://wallstreetcn.com/livenews/3190917",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-30",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "截至2026年10月29日收盘，纽约WTI原油期货收报每桶102.00美元，布伦特原油期货收报每桶114.88美元，国际油价重回100美元以上。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3190917",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "国际油价走高，布油、WTI原油期货现涨约2.8%，分别报113.87美元/桶和104.86美元/桶。",
-       "ref": "N39"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "【国际油价29日微跌】截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格下跌78美分，收于每桶102.00美元，跌",
-       "ref": "N204"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收报102美元/桶。NYMEX 11月天然气期货收报2.9520美元/百万英热单位。NYMEX 1",
-       "ref": "N222"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3190710",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收跌0.78美元，跌幅0.76%，报102美元/桶。 布伦特12月原油期货收跌0.44美元，跌幅0",
-       "ref": "N223"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价重回100美元以上，你开混动车长途跑常德的加油成本预计将增加",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你开混动车且周末常去常德外出来回，国际油价上涨将增加你的加油开支",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "2026年10月29日国际原油价格大幅回升至每桶100美元以上（idx 0）",
-      "direct": "国内成品油调价参考的国际原油均价拉升",
-      "intermediate": "下一轮国内汽柴油零售限价上调概率加大",
-      "user_effect": "你驾驶混动车且常有长途行程，后续加油的单次开支与用油成本将有所上升"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-30T02:41:05.972Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261030-wu7sm",
-   "created_at": "2026-10-30T02:41:05.972Z",
-   "source": "auto",
-   "title": "两股冷空气接连袭我国带来降雨降温",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-30/10723113.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-30",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年10月30日至11月1日期间有两股冷空气接连影响我国，给黄淮至长江中下游一带带来明显降水。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-30/10723113.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "冷空气接连影响我国 西藏南部雨雪天气持续",
-       "ref": "N56"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-30/10723111.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "西藏降雪进入核心影响时段 两股冷空气接连来袭北方多地冷上加冷",
-       "ref": "N72"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "【西藏降雪进入核心影响时段 北方多地将迎立秋后最冷一天】今明天（10月30日至31日），受孟加拉湾特强气旋风暴和高空槽共",
-       "ref": "N75"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-30/10723103.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "西藏南部将有强雨雪天气 北方将有大风降温过程",
-       "ref": "N91"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "本周末长江中下游迎来降雨降温，可能影响你前往常德钓鱼的计划与出行安全",
-   "undetermined": null,
-   "relevance": 3,
-   "relevance_reason": "你常住长沙且周末常去常德澧县、石门钓鱼，本周末长江中下游降雨降温将影响你的长途出行与户外行程",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "10月30日至11月1日两股冷空气接连带来长江中下游明显降水（idx 0）",
-      "direct": "你常住的长沙及常德地区在本周末（10月31日-11月1日）出现降雨与降温",
-      "intermediate": "常德澧县、石门水域钓鱼环境变差，且长途高速驾车视线与路面状况受雨天影响",
-      "user_effect": "你本周末的常德户外钓鱼计划体验变差，且长途往返驾驶安全风险增加"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": {
-    "do": "关注常德澧县及石门本周末具体降雨时段预报，评估是否调整钓鱼行程，若出行需备好雨具与保暖衣物",
-    "trigger": "本周末（10月31日–11月1日）出发前往常德钓鱼前",
-    "basis": "避免在降雨降温恶劣天气下盲目长途驾车与户外钓鱼带来的体验损失及安全隐患",
-    "confidence": "高",
-    "review_on": "2026-11-01",
-    "status": "已降级"
-   },
-   "validation_notes": [
-    "待办建议超过 3 条，降为知道即可"
-   ],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-30T02:41:05.972Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261030-g068n",
-   "created_at": "2026-10-30T02:41:05.972Z",
-   "source": "auto",
-   "title": "多地公布11月代理购电价格明显上调",
-   "url": "https://wallstreetcn.com/livenews/3190831",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-30",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "全国多地公布的2026年11月电网企业代理购电价格较10月明显上调，部分地区最高涨幅达79.86%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "【多地代理购电价格上涨 行业有望迎来盈利修复】近日，全国各地2026年11月电网企业代理购电价格陆续公布，多地电价明显上",
-       "ref": "N128"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3190831",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "近日，全国各地2026年11月电网企业代理购电价格陆续公布，多地电价明显上调。与2026年10月相比，多地区电价均有不同",
-       "ref": "N129"
-      }
-     ]
-    }
-   ],
-   "status": "undetermined",
-   "one_liner": "多地公布11月代理购电价格上调，暂无法确认湖南及个人充电用电是否受影响",
-   "undetermined": {
-    "reason": "该新闻未说明是否包含湖南省，且未明确上调是否覆盖居民或私家车充电用电",
-    "missing": "湖南省2026年11月代理购电具体方案及是否涉及居民与个人充电桩"
-   },
-   "relevance": 1,
-   "relevance_reason": "你拥有混动车辆，电价政策变动可能影响用电充电成本，但该信息暂缺乏具体地区与适用对象说明",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-30T02:41:05.972Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261030-1pcgs",
-   "created_at": "2026-10-30T02:41:05.972Z",
-   "source": "auto",
-   "title": "财险公司保险产品开发新规11月1日施行",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-30/10723094.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-30",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "金融监管总局修订的《财产保险公司保险产品开发管理规定》将于2026年11月1日起施行。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-30/10723094.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "11月起，这些新规将影响你我生活",
-       "ref": "N109"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3190810",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "金融监管总局修订发布的《财产保险公司保险产品开发管理规定》将于11月1日起施行，这是财险业近十年来首次对产品开发管理规定",
-       "ref": "N161"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "财险产品开发新规11月1日起施行，规范车险等保险产品监管",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你拥有车辆，财险新规规范产品开发监管，与你后续投保或续保车险相关",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "中性",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "财产保险公司保险产品开发管理规定将于2026年11月1日起施行（idx 0）",
-      "direct": "财险公司保险产品开发与备案监管要求进一步规范",
-      "intermediate": "市场上车险等财险产品条款将更加严谨透明",
-      "user_effect": "你在未来为家庭车辆投保或续保时，保险产品的规范性和保障度更具透明度"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-30T02:41:05.972Z"
    },
    "search_sources": []
   }
