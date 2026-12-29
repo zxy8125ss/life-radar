@@ -1,6 +1,55 @@
 {
- "updated_at": "2026-12-29T04:41:18.474Z",
+ "updated_at": "2026-12-29T05:01:41.202Z",
  "items": [
+  {
+   "id": "d20261229-6psen",
+   "created_at": "2026-12-29T05:01:41.112Z",
+   "source": "auto",
+   "title": "2027年关税调整方案出台 明年元旦实施",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国务院关税税则委员会发布公告，自2027年1月1日起对部分商品的进口关税税率和税目进行调整。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+       "ref": "N197"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "2027年关税调整方案出台，因缺乏具体商品清单暂无法评估对你的影响",
+   "undetermined": {
+    "reason": "关税调整公告未包含具体降税或加税商品目录，无法推演对个人消费或相关供应链的具体影响",
+    "missing": "具体的关税调整商品税目及税率变化清单"
+   },
+   "relevance": 0,
+   "relevance_reason": "",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T05:01:41.112Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261229-7nn5y",
    "created_at": "2026-12-29T04:41:18.463Z",
@@ -42011,68 +42060,6 @@
    "profile_refs": [
     "family"
    ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-5kegk",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "美股纳指创6月以来最大单日跌幅",
-   "url": "https://finance.sina.com.cn/world/gjcj/2026-10-31/doc-inixakvf4120683.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "由于人工智能支出担忧及科技股财报引发抛售，纳斯达克综合指数大跌，创下6月以来最差单日表现。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/world/gjcj/2026-10-31/doc-inixakvf4120683.shtml",
-       "publisher": "21世纪经济报道",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "纳指跌超700点，英伟达市值一夜蒸发1.4万亿元，苹果市值重回全球第一，英特尔暴跌超28%，美股存储芯片重挫",
-       "ref": "N66"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【10月31日隔夜要闻一览】 1、三位美联储官员重申有必要进一步加息，同时主张采取渐进的紧缩方式，尽量减少对金融市场和经",
-       "ref": "N69"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-10-31/doc-inixaepi4234983.shtml",
-       "publisher": "环球市场播报",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "10月31日隔夜要闻：纳指创下6月以来最差单日表现 金价下跌 油价上涨 俄美乌三方会谈拟于11月举行",
-       "ref": "N78"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "美股纳指创6月以来最大单日跌幅，若你持有科技类基金需注意市场波动",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "美股纳指大跌反映全球科技资产波动加剧，可作为你关注金融理财市场的背景参考",
-   "profile_refs": [],
    "impacts": [],
    "action": null,
    "validation_notes": [],
