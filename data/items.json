@@ -1,6 +1,704 @@
 {
- "updated_at": "2026-12-29T05:01:41.202Z",
+ "updated_at": "2026-12-29T07:39:20.397Z",
  "items": [
+  {
+   "id": "d20261229-oo6ph",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "元旦起新一轮寒潮将袭",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756501.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月31日起，新一轮寒潮天气将影响中国，中东部大部地区将出现大风降温天气，局地降幅或超14℃。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756501.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "局地降幅或超14℃！多地将迎“断崖式”降温",
+       "ref": "N100"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756467.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "“跨年寒潮”蓄势待发 中国中东部大部将现大风降温天气",
+       "ref": "N144"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "元旦将迎强寒潮降温，你周末长途出行需防范低温冰冻影响",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，跨城长途出行会直接遭遇大范围寒潮降温。",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月31日起新一轮寒潮天气将影响中国，中东部大部出现大风降温局地降幅超14℃",
+      "direct": "气温骤降及可能伴随的雨雪冰冻会导致常德及周边高速公路路面湿滑或结冰",
+      "intermediate": "行车视线受阻、路面附着力下降，混动车辆电池在低温下效能也会受到一定影响",
+      "user_effect": "你周末驾车前往常德澧县、石门钓鱼时，通行安全风险增加，行程时间可能延长"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": {
+    "do": "检查混动车辆的防冻液、胎压及电池状况，提前规划周末出行的高速路线并备好防滑链",
+    "trigger": "气温跌至零度以下且有跨城高速出行需求时",
+    "basis": "提前排查车辆状态并防范低温冰冻，可降低路面打滑或车辆抛锚的概率，避免产生数百至数千元的道路救援及维修费用，并节省数小时的滞留时间",
+    "confidence": "高",
+    "review_on": "2027-01-01",
+    "status": "待办"
+   },
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-9ff80",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "12月29日农产品价格微降",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月29日农产品批发价格200指数为120.50，比前一日下降0.18个点，“菜篮子”产品批发价格指数为121.55，比前一日下降0.22个点。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【12月29日：“农产品批发价格200指数”比昨天下降0.18个点】据农业农村部监测，12月29日“农产品批发价格200",
+       "ref": "N60"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "今日农产品价格微降，对你的日常家庭生活开销影响较小",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已组建家庭，日常需要负责家庭消费，菜篮子价格小幅波动直接关系到你的生活成本。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-7nyxd",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "国际油价收盘走低",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfuexs1319684.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "纽约商品交易所2月交货的轻质原油期货价格收盘报每桶79.89美元，跌幅为1.29%。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfuexs1319684.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "光大期货：12月29日能源化工日报",
+       "ref": "N219"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【国际油价28日下跌】截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌1.04美元，收于每桶79.89美元，跌",
+       "ref": "N301"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际油价收盘走低，你近期驾车出行的油品成本有望略微下降",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你日常驾驶混动汽车，并经常长途自驾，国际油价变动会影响你的用车燃油成本。",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "纽约商品交易所2月交货的轻质原油期货价格收盘报每桶79.89美元，跌幅为1.29%",
+      "direct": "国际原油价格下行将传导至国内成品油调价预期，未来国内油价存在下调可能",
+      "intermediate": "成品油零售限价降低后，你在加油站加注燃油时的单价会相应减少",
+      "user_effect": "你在进行日常通勤及周末长途自驾时的总体燃油支出会有所节省"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-794qr",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "单抗生物药全国集采开标",
+   "url": "https://wallstreetcn.com/livenews/3222315",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "首次单克隆抗体类生物药全国集采在安徽合肥开标，覆盖治疗结直肠癌、肺癌、乳腺癌等重大疾病的7个通用名8个品种，24家企业的45个产品获得拟中选资格。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222315",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "今天（29日），首次单克隆抗体类生物药全国集采在安徽合肥开标产生拟中选结果。7个通用名8个品种的单抗类注射剂品种全部采购",
+       "ref": "N9"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【单抗联盟集采今日开标 24家企业45个产品拟中选】今天（29日），首次单克隆抗体类生物药全国集采在安徽合肥开标产生拟中",
+       "ref": "N10"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【单抗生物药首次全国集采今日开标】今日，单抗生物药首次全国集采在合肥开标，这个规模超300亿元的赛道，即将迎来格局重塑。",
+       "ref": "N220"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "单抗生物药全国集采开标，部分重大疾病用药成本将大幅降低",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "作为已婚家庭的一员，你需关注重大疾病用药及家庭医疗保障成本。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-xcrqk",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "长鑫存储被移出美军企清单",
+   "url": "https://wallstreetcn.com/livenews/3222107",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "美国国防部发布公告，决定将中国存储芯片制造商长鑫存储移出“中国军事企业”名单。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222107",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "上榜近2年，长鑫存储被美国移出军事企业清单。当地时间12月28日，美国国防部发布公告，将中国的半导体公司长鑫科技移出“中",
+       "ref": "N244"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【美国国防部将长鑫存储移出“中国军方企业”名单】当地时间12月28日，美国国防部发布公告，决定将中国存储芯片制造商长鑫存",
+       "ref": "N252"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长鑫存储被移出美企清单，芯片供应链环境改善利好国内科技行业",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在企业从事运营管理和项目管理，行业宏观供应链动态属于需要了解的背景信息。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-y1cdj",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "最高法发布商标法新司法解释",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756502.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "最高人民法院发布司法解释，明确新修订的商标法的时间效力，将于2027年1月1日起与新商标法同步施行。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756502.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "中国最高法发布司法解释明确适用商标法时间效力",
+       "ref": "N98"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【聚焦商标民事纠纷等法律适用问题 最高法发布司法解释】今天，最高人民法院发布《最高人民法院关于适用〈中华人民共和国商标法",
+       "ref": "N201"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "最高法发布商标法新司法解释，对企业合规及知识产权保护有指导意义",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事业务单元管理和项目管理，了解法律法规更新有利于你在工作中规避合规风险。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-1li8v",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "网购电动自行车CCC资质核查",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756443.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "市场监管总局近期对电动自行车、电线电缆、照明电器、玩具、童车类产品等5种CCC认证领域指定实验室组织开展了能力核查，依法注销了35家实验室有关指定资格。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756443.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
+       "ref": "N172"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【市场监管总局依法注销电动自行车等领域35家实验室有关指定资格】为深入实施强制性产品认证（CCC认证）守底线专项行动，市",
+       "ref": "N204"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "市场监管总局注销35家电动自行车CCC指定实验室，源头产品安全加强",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你家庭日常若涉及电动自行车等出行工具，相关安全监管收紧有助于提升产品质量可靠性。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-qz661",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "字节跳动发文规范内部账号",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "字节跳动企业纪律与职业道德委员会发布公开信，强调员工不得出借内部工作账号，不得从事经营性求职辅导活动。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动】字节跳动企业纪律与职业道德委员会再发公开信，指出为帮助员工",
+       "ref": "N53"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "字节跳动规范内部账号与兼职求职辅导，提醒你在职场中需注意合规底线",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营管理岗，企业内部风控与账号管理的规范对你日常管理行为有参考警示作用。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-kke6a",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "物流数字化两项国家标准发布",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "市场监管总局(国家标准委)批准发布了《物流企业数字化 第2部分：业务平台要求》和《物流企业数字化 第3部分：数据管理要求》两项国家标准。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
+       "ref": "N90"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "物流数字化两项国家标准发布，推动行业数字化转型升级",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在业务单元和项目管理岗位上，物流与供应链数字化标准的出台对相关业务流程改进有潜在参考价值。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-7uuau",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "英伟达正研发2万亿参数模型",
+   "url": "https://wallstreetcn.com/livenews/3222308",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "英伟达预训练研究员透露，该公司目前正在开发2万亿参数的Nemotron AI模型，预计于2027年发布。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222308",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布】据报道，英伟达依然将重心牢牢锁",
+       "ref": "N16"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【英伟达正研发2万亿参数旗舰级Nemotron模型 预计2027年发布】英伟达正持续发力开放权重（open-weight",
+       "ref": "N179"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "英伟达正研发2万亿参数AI模型，大模型技术持续迭代",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在企业担任运营管理和流程改进工作，前沿AI进展可能会在未来赋能你的项目管理和流程提效。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-n7t9j",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "摩尔线程发布旗舰GPU及集群",
+   "url": "https://wallstreetcn.com/livenews/3222184",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "摩尔线程在MDC 2026上发布了新一代旗舰级GPU MTT S6000、超节点C256以及夸娥十万卡级智算集群方案。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【摩尔线程发布旗舰级GPU S6000以及超节点C256】摩尔线程在MDC 2026上发布新一代旗舰级GPU MTT S",
+       "ref": "N165"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3222184",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "12月29日，摩尔线程在MDC 2026上发布新一代旗舰级GPU MTT S6000以及基于其打造的服务器MTT SGX",
+       "ref": "N167"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "摩尔线程发布旗舰GPU及智算集群，国产算力基础设施进一步丰富",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "国产算力硬件的发布有助于降低企业数字化转型过程中的算力成本，对你的日常项目和流程改进有宏观影响。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261229-hon2d",
+   "created_at": "2026-12-29T07:39:20.382Z",
+   "source": "auto",
+   "title": "蚂蚁灵波完成60亿元A轮融资",
+   "url": "https://wallstreetcn.com/livenews/3222164",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-29",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "蚂蚁灵波科技宣布完成60亿元A轮融资，资金将主要用于具身原生基础模型研发及商业化落地。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "【蚂蚁灵波完成60亿元A轮融资，蚂蚁集团持续参投，加速推进机器人“通用大脑”商业化】12月29日，蚂蚁灵波科技宣布完成6",
+       "ref": "N188"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3222164",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "12月29日，蚂蚁灵波科技宣布完成60亿元A轮融资，参投机构超过20家，包括中国电信人工智能基金、汇川产投、蓝思科技、深",
+       "ref": "N189"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "蚂蚁灵波完成60亿元A轮融资，具身智能商业化进程加速",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "具身智能和自动化技术的融资与商业化，未来可能会应用到你所处行业的流程改进与业务运营中。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.5-flash-lite",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-29T07:39:20.382Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261229-6psen",
    "created_at": "2026-12-29T05:01:41.112Z",
@@ -41069,1006 +41767,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-11-01T02:17:55.655Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261101-bg56l",
-   "created_at": "2026-11-01T02:17:55.655Z",
-   "source": "auto",
-   "title": "后续：新一股冷空气袭江南局地降温超10℃",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-01/10724131.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-01",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "11月1日冷空气进一步南下影响江南及西南东部等地，江南局地气温降幅可超10℃，多地最高气温降至20℃左右，并伴有中东部大范围降水。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "【降温、降水、降雪！冷空气来袭 出行记得添衣】今天（11月1日），随着冷空气进一步南下，江南、西南地区东部等地将开启降温",
-       "ref": "N23"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-01/10724131.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "中东部地区有大风降温 四川盆地江淮江南北部有中到大雨",
-       "ref": "N26"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "【中央气象台发布大风蓝色预警 多地阵风可达8级】中央气象台11月1日06时发布大风蓝色预警：预计，11月1日08时至2日",
-       "ref": "N42"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-31/10723855.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "大范围雨雪降温影响中国 局地降温10℃以上",
-       "ref": "N169"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【暴雨、大暴雪 新一股冷空气来袭 多地降温超10℃】周末两天（10月31日至11月1日），受新一股冷空气影响，黄淮至长江",
-       "ref": "N227"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "江南迎强降温与大范围降水，你周末赴常德钓鱼需防寒保暖并注意行车安全",
-   "undetermined": null,
-   "relevance": 3,
-   "relevance_reason": "你常住长沙且周末常去常德钓鱼，江南地区强降温和大范围降水将直接影响你的出行与户外活动",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "11月1日冷空气南下导致江南局地降温超10℃并伴有大范围降水（依据6-0）",
-      "direct": "长沙及常德等江南地区气温显著下降且伴随阴雨",
-      "intermediate": "道路湿滑视线受阻，且户外体感寒冷",
-      "user_effect": "增加你周末往返常德的长途驾驶风险，并降低户外钓鱼体验"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-01T02:17:55.655Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261101-4ut4m",
-   "created_at": "2026-11-01T02:17:55.655Z",
-   "source": "auto",
-   "title": "后续：国际油价10月累计大涨超17%",
-   "url": "https://wallstreetcn.com/livenews/3191843",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "截至10月30日收盘，纽约WTI原油期货收于每桶104.12美元，10月累计上涨超17.75%；伦敦布伦特原油收于每桶117.64美元。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【国际油价30日上涨】截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格上涨2.12美元，收于每桶104.12美元",
-       "ref": "N297"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收报104.12美元/桶。NYMEX 11月汽油期货收报3.3120美元/加仑，NYMEX 11月",
-       "ref": "N317"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191843",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收涨2.12美元，涨幅将近2.08%，报104.12美元/桶，（主力合约）10月份累计上涨超过17",
-       "ref": "N318"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价10月大涨超17%，你混动车型的后续日常加油成本可能增加",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你驾驶混动车辆仍需加油，国际油价大幅上涨预示国内后续油价面临上调压力",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "截至10月30日收盘国际油价10月累计上涨超17.75%（依据7-0）",
-      "direct": "国内成品油调价参考的原油变化率持续正向扩大",
-      "intermediate": "国内加油站汽油零售限价面临上调压力",
-      "user_effect": "增加你混动车辆燃油驱动时的加油用车成本"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-01T02:17:55.655Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261101-90k09",
-   "created_at": "2026-11-01T02:17:55.655Z",
-   "source": "auto",
-   "title": "后续：10月高技术与装备制造业PMI保持扩张",
-   "url": "https://finance.sina.com.cn/roll/2026-10-31/doc-inixcfyt7442878.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家统计局10月31日发布数据，10月份高技术制造业和装备制造业PMI分别为51.3%和50.6%，继续高于临界点；大型企业PMI为50.2%，保持扩张。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-31/doc-inixcfyt7442878.shtml",
-       "publisher": "券商中国",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "国家统计局，最新发布！10月PMI回落，解读来了",
-       "ref": "N121"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191914",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "国家统计局称，10月份，受“十一”假期前部分需求提前释放以及国际环境复杂多变等因素影响，制造业PMI降至49.3%。新动",
-       "ref": "N213"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191912",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "10月制造业大型企业PMI为50.2%，比上月下降0.4个百分点，仍位于扩张区间；中型企业和小型企业PMI分别为48.4",
-       "ref": "N214"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【国家统计局：新动能保持较快增长】2026年10月31日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理",
-       "ref": "N220"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191909",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "中国10月官方制造业PMI 49.3，前值 50.1。 中国10月官方非制造业PMI 49.7，前值 50.2。 中国1",
-       "ref": "N224"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "10月制造业PMI持续扩张，显示宏观产业环境保持稳定",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司运营管理岗，高技术与装备制造业PMI数据反映了宏观经济景气度",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "10月份高技术制造业和装备制造业PMI分别为51.3%和50.6%保持扩张（依据8-0）",
-      "direct": "装备与高技术制造领域生产经营活动持续活跃",
-      "intermediate": "宏观企业运营与供应链环境整体向好",
-      "user_effect": "为你所在公司的运营与项目管理提供相对稳健的大环境支撑"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "低"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-01T02:17:55.655Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261101-b4l3d",
-   "created_at": "2026-11-01T02:17:55.655Z",
-   "source": "auto",
-   "title": "后续：百余款川味好物将亮相长沙中部农博会",
-   "url": "https://www.chinanews.com.cn/gn/2026/10-31/10723769.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "第二十七届中部农博会举办在即，灯影牛肉、红心猕猴桃、羊肚菌等百余款四川特色农产品及好物将集中亮相长沙展区。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/10-31/10723769.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "第二十七届中部农博会启幕在即 百余款川味好物将亮相长沙",
-       "ref": "N207"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "百余款川味农产品将亮相长沙农博会，为你和家庭采买食材提供新选择",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你常住长沙且已婚，在本地举办的中部农博会可为你和家庭采购特色农产品提供新选择",
-   "profile_refs": [
-    "city",
-    "family"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "百余款四川特色农产品及好物将集中亮相长沙中部农博会展区（依据11-0）",
-      "direct": "本地农博展会增加了丰富优质的农产品供给",
-      "intermediate": "扩展了家庭日常选购特色食品的渠道与种类",
-      "user_effect": "你可与家人前往展会现场采购四川特色农产品丰富家庭饮食"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-01T02:17:55.655Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-zmjdh",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "新一股冷空气来袭，江南多地将迎降温",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-31/10723781.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受新一股冷空气影响，周末两天黄淮至长江中下游地区降水发展，局地有暴雨。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-31/10723781.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "新冷空气今日登场中东部降水发展 东北多地迎立秋后最冷一天",
-       "ref": "N27"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【暴雨、大暴雪 新一股冷空气来袭 多地降温超10℃】周末两天（10月31日至11月1日），受新一股冷空气影响，黄淮至长江",
-       "ref": "N29"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "下周初冷空气南下，江南多地降温将超10℃。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-31/10723781.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "新冷空气今日登场中东部降水发展 东北多地迎立秋后最冷一天",
-       "ref": "N27"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【暴雨、大暴雪 新一股冷空气来袭 多地降温超10℃】周末两天（10月31日至11月1日），受新一股冷空气影响，黄淮至长江",
-       "ref": "N29"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "周末江南局地有暴雨且降温超10℃，建议你调整前往常德的钓鱼与长途出行计划",
-   "undetermined": null,
-   "relevance": 3,
-   "relevance_reason": "你周末常驱车前往常德澧县和石门钓鱼，江南地区的暴雨降水与剧烈降温将直接影响你的出行安全和户外钓鱼行程",
-   "profile_refs": [
-    "city",
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "受冷空气影响周末江南局地有暴雨且下周初降温超10℃（依据[0][1]）",
-      "direct": "长途驾车沿途路面湿滑、视线不佳，户外气温急剧下降",
-      "intermediate": "往返常德的高速行驶安全风险增加，户外钓鱼体验与安全性下降",
-      "user_effect": "你本周末及下周初前往常德钓鱼的长途驾车出行面临安全隐患与体验恶化"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": {
-    "do": "推迟或取消本周末前往常德澧县、石门钓鱼的行程，若必须出行请提前检查车况并带足防寒保暖物资",
-    "trigger": "本周末（10月31日-11月1日）计划驾车前往常德钓鱼",
-    "basis": "暴雨导致高速驾驶风险增加，降温超10℃导致户外体感恶劣，调整行程可避免驾驶隐患与恶劣天气困扰",
-    "confidence": "高",
-    "review_on": "2026-11-02",
-    "status": "已降级"
-   },
-   "validation_notes": [
-    "待办建议超过 3 条，降为知道即可"
-   ],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-w0ety",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "国际油价上涨，纽约原油收于104美元",
-   "url": "https://wallstreetcn.com/livenews/3191843",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月30日，纽约商品交易所12月交货的轻质原油期货价格收于每桶104.12美元，涨幅为2.08%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【国际油价30日上涨】截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格上涨2.12美元，收于每桶104.12美元",
-       "ref": "N118"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191843",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收涨2.12美元，涨幅将近2.08%，报104.12美元/桶，（主力合约）10月份累计上涨超过17",
-       "ref": "N140"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "伦敦布伦特原油期货价格收于每桶117.64美元，涨幅为2.4%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【国际油价30日上涨】截至当天收盘，纽约商品交易所12月交货的轻质原油期货价格上涨2.12美元，收于每桶104.12美元",
-       "ref": "N118"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191843",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "WTI 12月原油期货收涨2.12美元，涨幅将近2.08%，报104.12美元/桶，（主力合约）10月份累计上涨超过17",
-       "ref": "N140"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际油价上涨超2%，你开混动车跑长途的加油成本后续可能有所增加",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你开混动车且周末常往返常德跑长途，国际油价上涨预示着后续国内汽油调价可能面临上调压力",
-   "profile_refs": [
-    "vehicle_type",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "10月30日国际原油期货价格涨幅超2%（依据[0][1]）",
-      "direct": "增加国内成品油调价周期的上涨概率",
-      "intermediate": "混动车长途跑高油耗路段时的加油支出可能小幅增加",
-      "user_effect": "你周末往返常德及日常用车的燃油开支后续可能小幅上升"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-kwc8m",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "10月中国制造业PMI降至49.3%",
-   "url": "https://wallstreetcn.com/livenews/3191914",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月份，中国官方制造业PMI为49.3%，比上月下降0.8个百分点。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3191914",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "国家统计局称，10月份，受“十一”假期前部分需求提前释放以及国际环境复杂多变等因素影响，制造业PMI降至49.3%。新动",
-       "ref": "N7"
-      },
-      {
-       "url": "https://finance.sina.com.cn/stock/roll/2026-10-31/doc-inixaray1747098.shtml",
-       "publisher": "国家统计局网站",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "国家统计局：10月中国采购经理指数(PMI)为49.3% 比上月下降0.8个百分点",
-       "ref": "N14"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3191909",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "中国10月官方制造业PMI 49.3，前值 50.1。 中国10月官方非制造业PMI 49.7，前值 50.2。 中国1",
-       "ref": "N24"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "高技术制造业和装备制造业PMI分别为51.3%和50.6%，继续高于临界点。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3191914",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "国家统计局称，10月份，受“十一”假期前部分需求提前释放以及国际环境复杂多变等因素影响，制造业PMI降至49.3%。新动",
-       "ref": "N7"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【国家统计局：新动能保持较快增长】2026年10月31日国家统计局服务业调查中心和中国物流与采购联合会发布了中国采购经理",
-       "ref": "N19"
-      }
-     ]
-    }
-   ],
-   "status": "undetermined",
-   "one_liner": "10月制造业PMI降至49.3%，暂无法评估对其所在行业及管理工作的影响",
-   "undetermined": {
-    "reason": "画像缺乏用户公司所处的具体行业，难以构建宏观PMI走势到具体业务管理和运营工作的完整影响路径",
-    "missing": "用户所在公司的行业类型"
-   },
-   "relevance": 1,
-   "relevance_reason": "你在公司从事运营管理岗位，但缺乏你所在行业的具体信息，难以评估宏观制造业PMI对你工作的确切影响",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-topti",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "苹果AI国行版将接入千问并于11月4日测试",
-   "url": "https://wallstreetcn.com/livenews/3191850",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "苹果公司宣布将阿里巴巴千问集成至Apple智能，中国用户可在Siri、写作工具及视觉智能中直接调用其能力。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3191850",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "10月31日，苹果和阿里巴巴宣布达成合作，将千问集成至Apple智能，中国用户可以在Siri、写作工具及视觉智能中，直接",
-       "ref": "N49"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【苹果智能国行测试版将至：端侧优先 + 千问扩展，Siri AI 暂缺席】苹果公司近日正式对外官宣，首批Apple智能功",
-       "ref": "N59"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【苹果AI官宣接入千问】10月31日，苹果宣布与阿里巴巴达成合作，将千问集成至Apple智能，中国用户可以在Siri、写",
-       "ref": "N79"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "相关功能将于11月4日起随最新iOS开发者Beta版开启测试。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3191850",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "10月31日，苹果和阿里巴巴宣布达成合作，将千问集成至Apple智能，中国用户可以在Siri、写作工具及视觉智能中，直接",
-       "ref": "N49"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【苹果智能国行测试版将至：端侧优先 + 千问扩展，Siri AI 暂缺席】苹果公司近日正式对外官宣，首批Apple智能功",
-       "ref": "N59"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【苹果AI官宣接入千问】10月31日，苹果宣布与阿里巴巴达成合作，将千问集成至Apple智能，中国用户可以在Siri、写",
-       "ref": "N79"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "苹果AI国行版接入千问并将于11月4日测试，可关注其对你办公效率的提升",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事运营管理与流程改进工作，国行Apple智能集成千问可能提供办公效率新工具，但尚无明确落地依赖",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-h211e",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "国际金价跌至一年来新低",
-   "url": "https://www.chinanews.com.cn/cj/2026/10-31/10723790.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受国际原油价格上涨、美国通胀加剧及加息预期升温影响，10月30日国际金价跌至一年来新低。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-31/10723790.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "金价银价，大跌",
-       "ref": "N9"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-10-31/doc-inixakuy5053012.shtml",
-       "publisher": "央视",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "国际金价跌至一年来新低",
-       "ref": "N39"
-      },
-      {
-       "url": "https://finance.sina.com.cn/wm/2026-10-31/doc-inixakvf4150907.shtml",
-       "publisher": "滚动播报",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "视频|金价银价，大跌",
-       "ref": "N44"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "纽商所12月黄金期货价格报每盎司3898.9美元，伦敦现货黄金一度跌至3970美元/盎司下方。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/10-31/10723790.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "金价银价，大跌",
-       "ref": "N9"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "【避险资金转投美债 金价短期或难改颓势】经过短暂反弹后，国际金价重返弱势，再度跌破4000美元/盎司。10月30日，伦敦",
-       "ref": "N41"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国际金价跌至一年新低，可作为你家庭理财与黄金消费观察的背景参考",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "国际金价创一年新低对家庭消费与理财观察有一定参考价值，但因缺乏你的资产配置与黄金消费需求信息，暂无直接关联",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-x0e5r",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "长沙前三季度持续深化城市文旅场景更新",
-   "url": "https://www.chinanews.com.cn/sh/2026/10-31/10723748.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "长沙近年来持续以城市更新培育文旅新业态、新空间，通过老旧厂房蝶变和老街古巷焕新，持续释放文旅魅力。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/10-31/10723748.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "长沙焕新文旅场景 持续拓展入境文旅新空间",
-       "ref": "N34"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙深化城市文旅场景更新，为你和家人在本地周末休闲提供了更多选择",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你常住长沙，本地城市文旅场景更新和老街巷焕新为你和家人提供了更多周末休闲去处",
-   "profile_refs": [
-    "city",
-    "family"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "长沙持续通过城市更新培育文旅新业态与新空间（依据[0]）",
-      "direct": "长沙本地老旧厂房和街巷打造了更多文旅休闲场所",
-      "intermediate": "丰富了本地周末休闲消费的场景与体验",
-      "user_effect": "为你和家人在长沙本地的周末活动提供了更多优质去处"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-v10u8",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "长沙银行前三季度归母净利润同比增长",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "长沙银行公告显示，2026年第三季度实现营业收入65.87亿元，归母净利润23.64亿元，同比增长6.07%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "【长沙银行：第三季度归母净利润23.64亿元，同比增长6.07%】长沙银行10月30日公告，2026年第三季度实现营业收",
-       "ref": "N297"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙银行前三季度净利润同比增长6.07%，反映你所在城市本土金融稳健",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "作为长沙本地的主要金融机构，长沙银行业绩稳健增长可作为你了解本地经济环境的参考",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261031-wgc1j",
-   "created_at": "2026-10-31T02:28:43.979Z",
-   "source": "auto",
-   "title": "中瑞自贸协定升级议定书正式签署",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "10月30日，中瑞双方在京签署中瑞自贸协定升级议定书，将在原协定基础上分别对近300个税目进一步降低关税水平。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "【商务部：中瑞双方将在原协定基础上，分别对近300个税目进一步降低关税水平】商务部国际司负责人解读中国—瑞士自由贸易协定",
-       "ref": "N219"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-10-30",
-       "stance": "支持",
-       "note": "【中国与瑞士签署自贸协定升级议定书】10月30日，在习近平主席和瑞士联邦主席帕姆兰的共同见证下，商务部部长王文涛与瑞士联",
-       "ref": "N262"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "中瑞自贸协定升级降低近300种商品关税，未来可能为你节省部分进口消费支出",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "中瑞自贸协定升级降低关税，未来可能影响瑞士进口消费品价格，为你的家庭消费提供潜在参考",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.5-flash-lite（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-10-31T02:28:43.979Z"
    },
    "search_sources": []
   }
