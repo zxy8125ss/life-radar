@@ -1,6 +1,1374 @@
 {
- "updated_at": "2026-12-29T07:39:20.397Z",
+ "updated_at": "2026-12-30T03:37:52.091Z",
  "items": [
+  {
+   "id": "d20261230-qynk0",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "2027年汽车国补升级：纯电最高补1.3万取消混动购置补",
+   "url": "https://wallstreetcn.com/livenews/3222905",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家发展改革委、财政部印发通知，2027年汽车“以旧换新”政策直接购买新能源车也可享受最高1.3万元补贴。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【2027年汽车国补升级：直接购买新能源车也可享受，最高补1.3万元】12月29日，国家发展改革委、财政部正式发布《关于",
+       "ref": "N2"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【中信证券：看好乘用车内需企稳与盈利修复带来的板块性机会】中信证券研报称，12月29日，国家发改委、财政部发布2027年",
+       "ref": "N187"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "2027年政策取消了燃油车与油电混动车的购置补贴，进一步扩大纯电动车相对价格优势。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222905",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "摩根士丹利称，中国2027年汽车补贴政策将加速新能源车替代燃油车，但随着春节淡季临近，政策驱动的股价反弹或难持续，维持新",
+       "ref": "N127"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "2027年汽车国补取消混动补贴，对你目前使用的混动旧车无直接影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你目前驾驶混动车型，2027年起国家将取消混动购车补贴",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "2027年政策取消了油电混动车的购置补贴",
+      "direct": "未来若换购混动车型将不再享受国家补贴",
+      "intermediate": "混动购车成本相对上升",
+      "user_effect": "若近期无换车计划，对你目前保有和使用混动车无直接影响"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-1myk6",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "个人消费等四项贷款贴息政策延续至2027年底",
+   "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-30/doc-inkfwiws0878105.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "财政部等六部门联合印发通知，自2027年1月1日起，延续并优化实施财政金融协同促内需政策。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-30/doc-inkfwiws0878105.shtml",
+       "publisher": "每日经济新闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "财金“组合拳”来了！四类贷款贴息政策延至2027年底",
+       "ref": "N178"
+      },
+      {
+       "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwiwn9381671.shtml",
+       "publisher": "上海证券报",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "六部门明确：4项贷款贴息政策延续实施至2027年底",
+       "ref": "N197"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "中小微企业、设备更新、服务业经营主体和个人消费等4项贷款贴息政策将延续实施至2027年底。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-30/doc-inkfwiws0878105.shtml",
+       "publisher": "每日经济新闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "财金“组合拳”来了！四类贷款贴息政策延至2027年底",
+       "ref": "N178"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
+       "ref": "N190"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "个人消费等贷款贴息延长至2027年底，若无大额贷款需求了解即可",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "个人消费贷款贴息政策延续，了解整体消费信贷环境即可",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "个人消费贷款贴息政策延续实施至2027年底",
+      "direct": "个人消费类贷款利息成本维持在较低水平",
+      "intermediate": "若有大额消费信贷需求可降低融资成本",
+      "user_effect": "在未计划申请消费贷款的情况下目前无直接财务变化"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-ruvee",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "跨年寒潮影响中东部 元旦假期大部以晴为主",
+   "url": "https://wallstreetcn.com/livenews/3222960",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "受强冷空气影响，12月30日至2027年1月2日我国中东部大部气温普遍下降6℃至8℃，局地降温可达14℃以上。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222960",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "受强冷空气影响，预计12月30日至2027年1月2日，我国中东部大部气温普遍下降6℃至8℃，内蒙古中东部、黑龙江、吉林东",
+       "ref": "N52"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【中国气象局启动重大气象灾害四级应急响应】中央气象台发布寒潮蓝色预警。经综合研判和应急会商，中国气象局于30日9时启动重",
+       "ref": "N64"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "元旦假期（1月1日至3日）我国大部地区天气以晴为主、降水稀少。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757124.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "中国气象局：元旦假期我国大部地区天气以晴为主 降水稀少",
+       "ref": "N10"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "跨年寒潮降温达6-8℃，你元旦若去常德钓鱼需做好防寒准备",
+   "undetermined": null,
+   "relevance": 3,
+   "relevance_reason": "你经常在周末前往常德钓鱼，元旦假期受跨年寒潮影响将大幅降温",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月30日至1月2日中东部大部气温大幅下降6℃至8℃",
+      "direct": "长沙及周边常德等地区气温骤降且伴有大风寒潮",
+      "intermediate": "水温骤降影响野钓出水率且自驾出行需注意防冻保暖",
+      "user_effect": "元旦假期自驾去常德野钓的行程体验和安全性受影响"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-stgsp",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "长沙提出2027年GDP预期增长3.5%左右",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757119.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "长沙市第十七届人民代表大会第一次会议政府工作报告提出，2027年长沙市地区生产总值预期增长3.5%左右。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757119.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "长沙2027年GDP预期增速3.5%左右",
+       "ref": "N20"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "长沙2027年GDP预期增长3.5%左右，你日常管理工作需更注重降本增效",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在长沙从事公司运营管理工作，本地经济目标反映整体经营大环境",
+   "profile_refs": [
+    "city",
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "2027年长沙市地区生产总值预期增长3.5%左右",
+      "direct": "当地经济增速预期保持平稳放缓趋势",
+      "intermediate": "企业整体业务拓展与运营预算倾向谨慎管理",
+      "user_effect": "你的日常流程改进与运营管理工作需更注重降本增效"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-mig2s",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "组合驾驶辅助系统首项强标2027年元旦实施",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757102.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准自2027年1月1日起实施。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757102.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
+       "ref": "N40"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该标准规定了数据记录要求，为还原事件过程、事故责任判定和缺陷调查提供技术依据。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222968",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "今天从国家标准委了解到，2027年1月1日起，《智能网联汽车组合驾驶辅助系统安全要求》强制性国家标准将实施。该标准规定了",
+       "ref": "N42"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "智能驾驶辅助新强标即将实施，规范数据记录不影响你当前既有车辆",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你驾驶混动车辆，新实施的辅助驾驶标准主要规范新车生产与责任认定",
+   "profile_refs": [
+    "vehicle_type"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "组合驾驶辅助系统强标自2027年1月1日起实施",
+      "direct": "新车智能驾驶系统的事故责任认定与数据记录有统一规范",
+      "intermediate": "已购既有车辆不受溯及约束",
+      "user_effect": "对你目前驾驶的现款车辆日常使用无直接影响"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-chsaw",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "电子产品信息清除技术要求强标2027年元旦实施",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "《数据安全技术 电子产品信息清除技术要求》强制性国家标准将于2027年1月1日起正式实施。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【电子产品信息清除技术要求强制性国家标准2027年1月1日起实施】自2027年1月1日起，《数据安全技术 电子产品信息清",
+       "ref": "N73"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该标准旨在规范二手电子产品流通、推进消费品以旧换新及保护消费者个人信息安全。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【电子产品信息清除技术要求强制性国家标准2027年1月1日起实施】自2027年1月1日起，《数据安全技术 电子产品信息清",
+       "ref": "N73"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "电子产品信息清除强标元旦起实施，有利于保障你二手电子设备处置安全",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "电子产品信息清除强标实施，有助于日常旧电子设备处置时的隐私保护",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "电子产品信息清除强制性国家标准将于2027年1月1日起实施",
+      "direct": "规范旧电子产品回收与以旧换新中的数据清除流程",
+      "intermediate": "提高个人旧设备处置时的信息安全保障",
+      "user_effect": "未来处理旧手机或电脑时个人隐私泄露风险降低"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-vzunw",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "三部门联合发布劳动法律监督典型案例",
+   "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757132.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "全国总工会、最高人民法院、最高人民检察院联合发布10个2026年劳动法律监督“一函两书”典型案例。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757132.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "2026年劳动法律监督“一函两书”十个典型案例发布",
+       "ref": "N9"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "三部门发布劳动监督典型案例，你在运营流程管理中需关注合规要求",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营与流程管理，监管合规案例对内部业务管理有参考作用",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "三部门联合发布10个劳动法律监督典型案例",
+      "direct": "监管部门加大对企业用工合规与劳动者权益保护的执法监督",
+      "intermediate": "企业内部运营与项目管理需同步强化用工合规防范",
+      "user_effect": "你在日常业务单元管理与流程设计中需注意符合相关劳动合规标准"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-ubbwp",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "11月办公智能体访问量榜单出炉",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "易观报告显示，2026年11月20款AI原生办公智能体多端访问量合计7.73亿次。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【机构：11月办公智能体访问量Workbuddy、千问办公、豆包工作、WPS灵犀位列前四】易观发布《中国智能体产业应用发",
+       "ref": "N46"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "Workbuddy、千问办公、豆包工作、WPS灵犀访问量位列行业前四。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【机构：11月办公智能体访问量Workbuddy、千问办公、豆包工作、WPS灵犀位列前四】易观发布《中国智能体产业应用发",
+       "ref": "N46"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "办公AI智能体访问量增长显著，可作为你日常流程管理与提效的工具",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营与流程改进工作，热门AI办公工具可用于日常管理提效",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "办公智能体多端访问量显著增长且主流工具位列前茅",
+      "direct": "AI办公工具在企业日常办公场景中的应用普及率持续提升",
+      "intermediate": "可用于辅助撰写项目文档、梳理流程图表与整理运营数据",
+      "user_effect": "了解并选用主流AI工具可帮助你提高日常运营管理工作效率"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-lcbxm",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "中国支付清算协会回应黑客借AI攻击企业财务系统",
+   "url": "https://wallstreetcn.com/livenews/3222920",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "近期有企业端财务系统遭到黑客借助AI攻击并引发资金安全关注。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222920",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "针对近期有黑客借助AI攻击多家银企直连账户的情况，中国支付清算协会12月30日表示，支付机构未接入企业与银行机构间的直连",
+       "ref": "N112"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwiwq5247970.shtml",
+       "publisher": "澎湃新闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "数说355起AI网络攻击事件：谁更容易被盯上，怎么防？",
+       "ref": "N182"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "中国支付清算协会表示支付机构未接入企业与银行直连通道，目前仅系企业端财务系统遭到零星攻击，将督促全面排查风险。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222920",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "针对近期有黑客借助AI攻击多家银企直连账户的情况，中国支付清算协会12月30日表示，支付机构未接入企业与银行机构间的直连",
+       "ref": "N112"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwqes1391336.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道，将督促全面排查风险隐患",
+       "ref": "N128"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "黑客借AI攻击企业财务系统，你配合日常资金审批时需严格合规",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司负责业务管理，企业财务与流程安全关乎项目合规防范",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "有企业端财务系统遭到黑客借AI攻击，协会督促排查风险",
+      "direct": "企业财务与业务审批系统面临潜在的网络攻击风险",
+      "intermediate": "公司可能加严资金支付与项目预算审批流程的安全核查",
+      "user_effect": "你在项目管理中需严格配合遵守资金审批与安全管控要求"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-b3jtg",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "公安部交通管理局发布元旦交通安全预警",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757111.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "公安部交通管理局提示，元旦假期各地自驾旅游与探亲出行增多，叠加年底客货运高峰，道路交通安全风险突出。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757111.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "假期旅游探亲增多 公安部交通管理局发布元旦交通安全预警",
+       "ref": "N11"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "元旦假期道路交通安全预警，你往返常德自驾出行需防范拥堵与风险",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你周末及假期常自驾往返常德，元旦期间公路交通拥堵与安全风险增加",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 2,
+     "horizon": "1周内",
+     "path": {
+      "fact": "元旦假期自驾出行增多，道路交通安全风险突出",
+      "direct": "长张高速等往返常德干线车流量剧增容易导致拥堵或事故",
+      "intermediate": "往返行车耗时增加且驾驶安全隐患上升",
+      "user_effect": "元旦假期自驾前往常德野钓时需合理安排出行时间防范风险"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-gxttq",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "后续：WTI原油2月期货收跌至78.93美元",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwqen5193887.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "12月29日国际油价下跌，纽约商品交易所2月交货的WTI轻质原油期货价格收跌1.2%，报78.93美元/桶。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-30/doc-inkfwqen5193887.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "光大期货：12月30日能源化工日报",
+       "ref": "N122"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【国际油价29日下跌】截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌96美分，收于每桶78.93美元，跌幅为",
+       "ref": "N258"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3222805",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收跌0.96美元，跌幅1.20%，报78.93美元/桶。 布伦特2月原油期货收跌0.78美元，跌幅0",
+       "ref": "N263"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油价格收跌1.2%，减轻你长途自驾往返常德的燃油成本压力",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你常驾驶混动车长途往返常德，国际油价走势直接影响后续国内加油开支",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "12月29日国际原油期货价格收跌1.2%",
+      "direct": "原油变化率走低压制国内成品油价格涨幅",
+      "intermediate": "未来国内汽油零售价格倾向下调或平稳",
+      "user_effect": "微幅降低你长途自驾往返常德的加油费用"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-x67lz",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "国家卫健委发布十五五健康口腔行动方案",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家卫生健康委发布《“十五五”时期健康口腔行动方案》，提出到2030年力争实现四大目标。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "我国将开展健康口腔行动 到2030年力争实现四大目标",
+       "ref": "N13"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "行动方案明确坚持预防为主、防治结合，推动构建全生命周期口腔疾病综合防控体系。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "我国将开展健康口腔行动 到2030年力争实现四大目标",
+       "ref": "N13"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3222937",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "国家卫生健康委今天发布了《关于“十五五”时期开展健康口腔行动的通知》和《“十五五”时期健康口腔行动方案》，提出坚持预防为",
+       "ref": "N76"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "健康口腔行动方案发布，有助于你和家人未来获取更好的口腔保健服务",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "方案倡导全生命周期口腔疾病防控，关注家庭健康预防即可",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "国家卫健委推动构建全生命周期口腔疾病综合防控体系",
+      "direct": "公共卫生体系将加大口腔疾病预防和筛查服务供给",
+      "intermediate": "家庭成员获取口腔预防保健与筛查服务的便利度提高",
+      "user_effect": "有助于你和家人日常更好地进行牙齿与口腔健康管理"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-zn76d",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "防范虚假资质 网络交易平台审核强标发布",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "市场监管总局批准发布《网络交易平台履行主体资质审核公示义务基本要求》强制性国家标准。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【防范“幽灵店铺”等虚假资质问题 这一强制性国家标准发布】市场监管总局批准发布《网络交易平台履行主体资质审核公示义务基本",
+       "ref": "N115"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该标准旨在从入驻核验、动态监测等环节入手，防范网络交易中“幽灵店铺”等虚假资质问题。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【防范“幽灵店铺”等虚假资质问题 这一强制性国家标准发布】市场监管总局批准发布《网络交易平台履行主体资质审核公示义务基本",
+       "ref": "N115"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "网络交易平台审核强标发布，提高你日常网购消费的商家资质保障",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "网络交易平台资质审核强标发布，有利于提升日常网购消费安全性",
+   "profile_refs": [],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "网络交易平台履行主体资质审核公示义务强标发布",
+      "direct": "网络交易平台加大对商家入驻资质与动态审查力度",
+      "intermediate": "防范虚假资质与劣质商户入驻",
+      "user_effect": "你日常在电商平台网购时的合法权益得到保障"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-sas55",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "格力官宣在售冰箱享受十年免费包修服务",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "格力电器发布公告，宣布即日起在中国大陆销售的格力牌冰箱提供十年免费包修服务。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【格力官宣：中国大陆在售冰箱享十年免费包修】格力电器发布公告，宣布即日起在中国大陆销售的格力牌冰箱提供十年免费包修服务。",
+       "ref": "N179"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "包修期内非人为质量问题将由格力官方售后免费上门维修并免收全部费用。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【格力官宣：中国大陆在售冰箱享十年免费包修】格力电器发布公告，宣布即日起在中国大陆销售的格力牌冰箱提供十年免费包修服务。",
+       "ref": "N179"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "格力冰箱推出十年免费包修，可作为你未来家电购置或维换的售后参考",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚组建家庭，家电长效包修政策可作为日后家庭消费置办的参考",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "格力在售冰箱提供十年免费包修服务",
+      "direct": "购买该品牌冰箱的售后维护保障与故障免付费期延长",
+      "intermediate": "降低家庭未来购置或维换家电后的长期维修成本",
+      "user_effect": "目前若无添置冰箱需求了解该售后保障政策即可"
+     },
+     "based_on": [
+      0,
+      1
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-ietkl",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "谷歌Gemini模型代码遭窃 FBI已接入调查",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwu1452045.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "谷歌披露其托管Gemini人工智能模型的云测试环境在假期期间遭网络入侵，两款Gemini模型代码副本被窃。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfwiwu1452045.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "谷歌发现黑客入侵其云测试环境 并窃取了Gemini AI模型代码副本",
+       "ref": "N184"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-30/doc-inkfvsyw5468756.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "谷歌称黑客窃取了两款Gemini模型代码，正与FBI合作追查攻击者",
+       "ref": "N269"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvnta1165974.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2026-12-29",
+       "stance": "支持",
+       "note": "谷歌发现黑客入侵其云测试环境 并获取了Gemini AI模型代码副本",
+       "ref": "N290"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "谷歌已向美国联邦调查局（FBI）报案并正配合调查该起代码泄露事件。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3222797",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "美国联邦调查局（FBI）正在调查谷歌遭遇的网络攻击事件：黑客窃取了谷歌两款顶级AI模型的专有代码。这暴露出全球大型科技企",
+       "ref": "N265"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "市场消息：美国联邦调查局（FBI）正在调查谷歌最先进人工智能模型代码副本泄露一事。",
+       "ref": "N266"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "谷歌AI模型代码遭窃，提示你在日常管理工作中使用AI工具需防范数据泄露",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你在公司从事运营管理，商业AI模型事件提醒日常工作中注意商业信息安全",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "谷歌Gemini模型代码遭网络入侵泄漏",
+      "direct": "云端AI服务的数据安全与代码保密风险引起关注",
+      "intermediate": "企业在使用外部AI工具辅助业务时需加严数据合规管理",
+      "user_effect": "你在日常运营管理中使用AI工具时需注意避免输入敏感数据"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20261230-kh7lr",
+   "created_at": "2026-12-30T03:37:52.009Z",
+   "source": "auto",
+   "title": "华为预测2026年营收超万亿 2027年聚焦AI基建",
+   "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-30/doc-inkfwqeq0890191.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-30",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "华为轮值董事长徐直军发表2027年新年致辞表示，2026年华为销售收入预计超过1万亿元人民币，创历史新高。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-30/doc-inkfwqeq0890191.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "华为2027年新年致辞：将聚焦AI算力基建，先进半导体供应或长期紧张（附全文）",
+       "ref": "N47"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【华为轮值董事长徐直军：2026年销售收入预计超过1万亿元人民币 创历史新高】华为轮值董事长徐直军在2027年新年致辞中",
+       "ref": "N98"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "华为预计先进半导体制程及材料供应将长期紧张，2027年将集中资源投入AI工厂及算力基础设施建设。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "【华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来】华为轮值董事长在新年致辞中表示",
+       "ref": "N101"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3222923",
+       "publisher": "华尔街见闻",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "华为轮值董事长徐直军发表2027年新年致辞：预计半导体先进制程、底层装备和材料将长时间持续紧张。 将集中资源解决供应瓶颈",
+       "ref": "N106"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2026-12-30",
+       "stance": "支持",
+       "note": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施。",
+       "ref": "N111"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "华为2027年聚焦AI基础设施，推动行业降本增效利于你优化内部流程",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你从事公司项目与流程管理，头部企业AI算力布局推动行业技术工具成熟",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "华为2027年将集中资源投入AI工厂及算力基础设施建设",
+      "direct": "企业级AI算力与基础设施供给持续增加",
+      "intermediate": "推动行业数字化转型与智能化工具应用成本逐步降低",
+      "user_effect": "有利于你后续在日常运营管理中引入成熟工具优化业务流程"
+     },
+     "based_on": [
+      1
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2026-12-30T03:37:52.009Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261229-oo6ph",
    "created_at": "2026-12-29T07:39:20.382Z",
@@ -40776,997 +42144,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-11-03T03:59:07.467Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261103-o7sso",
-   "created_at": "2026-11-03T03:59:07.467Z",
-   "source": "auto",
-   "title": "中南大学原副校长郭学益被公诉",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中南大学原党委常委、副校长郭学益涉嫌受贿、行贿、贪污一案，已被检察机关依法提起公诉。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-03",
-       "stance": "支持",
-       "note": "【涉嫌受贿、行贿、贪污 中南大学原副校长郭学益被提起公诉】从最高人民检察院获悉，中南大学原党委常委、副校长郭学益涉嫌受贿",
-       "ref": "N131"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙中南大学原副校长郭学益被提起公诉，对你个人决策无实质影响",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你生活在长沙，中南大学为本地知名高校，该高管被公诉属于本地关注资讯",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "中性",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "中南大学原副校长郭学益涉嫌受贿贪污被提起公诉（idx 17，事实 0）",
-      "direct": "本地高校反腐与廉政建设信息依法公开",
-      "intermediate": "进一步规范本地高校管理与科研经费使用",
-      "user_effect": "属于本地通报资讯，对你个人工作与生活无实质影响"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-03T03:59:07.467Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261103-9hup9",
-   "created_at": "2026-11-03T03:59:07.467Z",
-   "source": "auto",
-   "title": "中联航11月5日起调整燃油附加费",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国联合航空决定自2026年11月5日起，调整国内航线旅客运输燃油附加费征收标准。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-03",
-       "stance": "支持",
-       "note": "【中国联合航空：调整国内航线旅客运输燃油附加费收取标准】11月3日，中国联合航空发布通知，自2026年11月5日（含）起",
-       "ref": "N117"
-      }
-     ]
-    }
-   ],
-   "status": "undetermined",
-   "one_liner": "",
-   "undetermined": {
-    "reason": "新闻未说明燃油附加费是上调还是下调以及具体金额，无法判断对个人出行成本的影响",
-    "missing": "燃油附加费调整的具体方向（上调或下调）及变动金额"
-   },
-   "relevance": 0,
-   "relevance_reason": "",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-03T03:59:07.467Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261103-u23jz",
-   "created_at": "2026-11-03T03:59:07.467Z",
-   "source": "auto",
-   "title": "气象局预计11月将有4次冷空气",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-03/10725229.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-03",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国气象局预计11月将有4次冷空气过程影响我国，未来两周内包含两次，其中5日至7日将有一轮冷空气。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-03/10725229.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-03",
-       "stance": "支持",
-       "note": "中国气象局：预计11月有4次冷空气过程影响我国",
-       "ref": "N16"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-03",
-       "stance": "支持",
-       "note": "【11月将有4轮冷空气影响我国】中国气象局举办新闻发布会，预测11月气候趋势。中央气象台预计，11月将有4次冷空气过程影",
-       "ref": "N54"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "本周将有一轮冷空气来袭，你本周末去常德钓鱼及日常出行需注意防寒",
-   "undetermined": null,
-   "relevance": 3,
-   "relevance_reason": "你常住长沙且周末常去常德钓鱼，11月5-7日的冷空气降温将直接影响你本周末的长途出行与户外防寒安排",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "物价与家庭消费",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "11月5日至7日将有一轮冷空气影响我国（idx 21，事实 0）",
-      "direct": "长沙及常德地区气温将出现明显下降",
-      "intermediate": "体感温度降低，户外钓鱼受冻风险加大",
-      "user_effect": "你需要提前准备秋冬保暖衣物，并在本周末钓鱼出行时增添防风防寒装备"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": {
-    "do": "本周提前整理并准备好防风保暖外套，若本周末（11月7-8日）前往常德钓鱼需加带防寒及防雨装备",
-    "trigger": "11月5日冷空气过境导致长沙及常德气温显著下降",
-    "basis": "气温骤降叠加降雨易导致感冒，提前准备防寒装备可保障长途驾车与户外钓鱼的健康安全",
-    "confidence": "高",
-    "review_on": "2026-11-05",
-    "status": "已降级"
-   },
-   "validation_notes": [
-    "待办建议超过 3 条，降为知道即可"
-   ],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-03T03:59:07.467Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-fkclp",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "后续：央行政策利率正式“换锚”为隔夜逆回购",
-   "url": "https://www.chinanews.com.cn/cj/2026/11-02/10724557.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-02",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行自2026年11月2日起将政策利率“换锚”为隔夜逆回购操作利率（1.25%），并于当日开展5410亿元隔夜逆回购操作。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/11-02/10724557.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "11月2日央行开展5410亿元隔夜逆回购操作",
-       "ref": "N41"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jryx/bank/2026-11-02/doc-inixichz2318252.shtml",
-       "publisher": "金融一线",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "央行今日开展5410亿元隔夜逆回购操作",
-       "ref": "N49"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-11-02/doc-inixhwzh7283170.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "政策利率正式“换锚”",
-       "ref": "N132"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-11-02/doc-inixhnmi2572748.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "政策利率正式“换锚” 货币政策信号传导更加通畅",
-       "ref": "N162"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "专家表示，政策利率从7天期1.4%切换为隔夜1.25%旨在优化短端利率调控机制，不等同于降息。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "【专家称政策利率“换锚” 不等于降息】政策利率从原来的7天期逆回购操作利率1.4%切换为隔夜逆回购操作利率1.25%，并",
-       "ref": "N105"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行将政策利率换锚为隔夜逆回购，反映调控机制优化，对你日常决策影响有限",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这是央行公开市场操作政策利率调控机制的变化，了解宏观货币政策环境即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-cey3x",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "金融管理部门召开会议研究资本市场支持政策",
-   "url": "https://wallstreetcn.com/livenews/3192040",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-01",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行、金融监管总局、中国证监会于11月2日召集金融机构开会，研究推动支持资本市场工具使用及优化股票回购增持再贷款政策。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3192040",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "从业内获悉，金融管理部门11月2日将召开会议。有证券公司、基金公司接到通知，11月2日中国人民银行、中国证监会召开会议，",
-       "ref": "N231"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "【金融管理部门将召开会议 研究推动支持资本市场工具使用】记者从业内获悉，金融管理部门11月2日将召开会议。有证券公司、基",
-       "ref": "N232"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "【央行将召开股票回购增持再贷款座谈会】据业内人士透露，下周一央行将与金融监管总局、证监会召集各大银行开会，研究优化股票回",
-       "ref": "N250"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3192033",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "一些证券公司和基金公司接到通知，明天上午央行、证监会召开会议，研究推动支持资本市场工具使用。 (21世纪经济报道)",
-       "ref": "N252"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "【央行、证监会将于明天召开座谈会】一些证券公司和基金公司接到通知，明天上午央行、证监会召开会议，研究推动支持资本市场工具",
-       "ref": "N253"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "金融管理部门研讨资本市场支持政策，属于宏观金融动态，了解政策走向即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这是资本市场宏观政策研讨动态，作为金融环境背景了解即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-03hlj",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "冷空气与降雨袭江南，湖南等局地迎来大雨",
-   "url": "https://finance.sina.com.cn/money/future/hyxh/2026-11-02/doc-inixicih2977220.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-02",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中央气象台预报，受冷空气南下及降雨影响，长江以南地区最高气温普遍降至20℃左右，湖南西部等地局地出现大雨或强降雨。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/future/hyxh/2026-11-02/doc-inixicih2977220.shtml",
-       "publisher": "新浪",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "中央气象台：每 日 天 气 提 示（2026年11月02日）",
-       "ref": "N46"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-02/10724552.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "江汉江淮江南等地将有明显降雨 4日起北方地区将有大风降温",
-       "ref": "N64"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "【冷空气继续南下 气温将大面积刷新立秋以来新低】今天（11月2日），长江以南地区气温下降，多地最高气温在20℃左右，伴随",
-       "ref": "N69"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-02/10724543.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "中央气象台：江淮江汉江南有中到大雨",
-       "ref": "N94"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "冷空气南下导致湖南等地降温大雨，你周末驾车出行与户外钓鱼需提前防范",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你常住在长沙且周末常去常德石门、澧县一带钓鱼，湖南局地降雨降温会影响你的出行与户外活动",
-   "profile_refs": [
-    "city",
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 1,
-     "horizon": "1周内",
-     "path": {
-      "fact": "中央气象台预报冷空气影响下湖南西部等地局地出现大雨，最高气温降至20℃左右",
-      "direct": "长沙及去往常德、湘西部等路线将出现降雨与明显降温天气",
-      "intermediate": "雨天驾车行视线受阻、路面湿滑，且降温降雨会降低户外钓鱼舒适度与出游安全",
-      "user_effect": "你周末驾车往返常德、石门钓鱼时需注意行车安全并做好防雨保暖准备"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-w333r",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "我国AI推理数据量首超训练数据量",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国电子信息产业发展研究院报告显示，我国人工智能推理数据量首次超过训练数据量，标志着AI迈入规模化产业应用阶段。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "【最新报告显示我国人工智能推理数据量首超训练数据量】31日，中国电子信息产业发展研究院发布的《新域新质创新发展十大趋势》",
-       "ref": "N210"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "我国AI推理数据量首超训练数据量，标志AI迈入规模化应用，了解趋势即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事公司运营管理与流程改进工作，了解AI技术的规模化落地趋势有助于把握行业背景",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-yi7ll",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "DeepSeek公开Agent底层架构思路",
-   "url": "https://wallstreetcn.com/livenews/3191979",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "DeepSeek公开了Personal Agent（个人智能体）面向工程实践的底层架构思路。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3191979",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "DeepSeek，又有新动作了！ 而且这回，官方直接把Personal Agent的底层架构思路公开了。 要知道，此前不",
-       "ref": "N306"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "DeepSeek公开Agent底层架构思路，展示个人智能体工程实践，了解演进即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司负责运营管理与流程改进，了解AI智能体工具的技术架构演进可拓宽行业认知",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-lu7gx",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "华宇软件对接Kimi及WorkBuddy等工具",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "华宇软件表示已与Kimi、WorkBuddy等多家主流AI办公与语言模型工具平台完成技术对接。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "【华宇软件：已与Kimi、WorkBuddy等多家主流AI工具平台完成技术对接】华宇软件在投资者关系活动中表示，公司的业",
-       "ref": "N45"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "华宇软件对接Kimi等AI办公工具，展示办公自动化落地案例，了解应用即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在公司从事项目管理与流程改进，了解主流AI办公工具的对接情况有助于跟踪效率工具动态",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-m4xl3",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "企业招聘普遍增加AI面试与多轮测评",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-02/10724532.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-02",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "当前企业招聘中普遍引入行测、性格测试、智力测评及AI面试等环节，求职流程呈现多关卡测试趋势。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-02/10724532.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "行测、性格测试、智力测评、AI面试……找工作怎么成了无尽的“刷题闯关”？",
-       "ref": "N114"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-01/10724435.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "行测、性格测试、AI面试……年轻人找工作成了没完没了的“刷题闯关”",
-       "ref": "N205"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "企业招聘增加AI面试与多轮测评，体现求职测试关卡增加，了解市场动态即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为运营管理岗位员工，招聘测评工具的普遍引入可作为了解职场环境的背景信息",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-5bkhg",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "40年期房贷政策落地两月观望气氛浓厚",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "“828房贷新政”执行近两个月，40年期个人房贷已在银行层面全面落地，但整体申请人数占比不如预期。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "【40年房贷落地两月观望情绪仍浓厚，有全国性银行仅投放800笔，高总价购房者意愿更强】828房贷新政出台近两个月，40年",
-       "ref": "N6"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "银行人士透露，相比普通购房者，高总价购房者申请40年期房贷的意愿更强。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "【40年房贷落地两月观望情绪仍浓厚，有全国性银行仅投放800笔，高总价购房者意愿更强】828房贷新政出台近两个月，40年",
-       "ref": "N6"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "40年期房贷落地两月观望气氛浓厚，属于信贷市场动态，了解房贷政策变化即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这是房贷期限政策的市场反馈动态，了解相关金融与地产信息即可",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-bedug",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "A股上市银行前三季度超八成净利润增长",
-   "url": "https://www.chinanews.com.cn/cj/2026/11-02/10724548.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-02",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "42家A股上市银行三季报显示，前三季度合计实现归母净利润1.75万亿元，超八成银行实现同比正增长。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/11-02/10724548.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "超八成A股上市银行前三季度净利正增长",
-       "ref": "N79"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "A股上市银行前三季度超八成净利润增长，属于上市银行业绩公布，了解即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这是上市银行总体财报表现，了解金融行业整体盈利状况即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-mp1f2",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "股票ETF连续20日净流入且上周超千亿",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "Wind数据显示股票ETF已连续20个交易日实现资金净流入，上周单周净流入达1074.86亿元，沪深300ETF获集中买入。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-02",
-       "stance": "支持",
-       "note": "【股票ETF上周净流入1075亿元 沪深300ETF被集中买入】股票ETF已连续20个交易日净流入，Wind数据显示，上",
-       "ref": "N1"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "股票ETF连续20日净流入且上周超千亿，大盘获买入，了解资金动向即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "这是股票ETF市场的资金流向统计，作为宏观理财环境信息了解即可",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261102-qputf",
-   "created_at": "2026-11-02T02:35:14.230Z",
-   "source": "auto",
-   "title": "第六届长沙“企业家日”发布“长e企”平台",
-   "url": "https://www.chinanews.com.cn/cj/2026/11-01/10724446.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-01",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "第六届长沙“企业家日”活动集中发布了“长e企”平台与“五星服务行动”，旨在为企业创新与出海提供保障。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/cj/2026/11-01/10724446.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "从“场景机会”到出海保障 第六届长沙“企业家日”活动举行",
-       "ref": "N203"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "长沙发布长e企平台与五星服务行动，本地企业运营与政企服务通道进一步畅通",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你在长沙从事公司运营管理与项目管理工作，本地推出的企服平台可能为你所在单位的项目协作与政企对接提供新渠道",
-   "profile_refs": [
-    "city",
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "1-3个月",
-     "path": {
-      "fact": "第六届长沙“企业家日”活动发布了“长e企”平台与“五星服务行动”",
-      "direct": "长沙市整合推出了统一的企业服务平台及政企服务保障举措",
-      "intermediate": "企业在进行政策申报、业务办理及项目流程改进时获得了集中化的渠道支持",
-      "user_effect": "你所在公司或部门在推进运营管理与政企对接工作时，可关注该平台带来的办理便利"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-02T02:35:14.230Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261101-3fu26",
-   "created_at": "2026-11-01T02:17:55.655Z",
-   "source": "auto",
-   "title": "11月起“自愿放弃社保”协议无效",
-   "url": "https://finance.sina.com.cn/jjxw/2026-11-01/doc-inixepty4332340.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-01",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年11月1日起实施的市场监管与民生保障新规明确，“自愿放弃社保”协议属于无效协议。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-11-01/doc-inixepty4332340.shtml",
-       "publisher": "界面",
-       "published_at": "2026-11-01",
-       "stance": "支持",
-       "note": "11月新规：“自愿放弃社保”协议无效，有线电视不得播放开机广告",
-       "ref": "N40"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "放弃社保协议明确无效，你的法定社保权益获得确权保障",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为公司普通员工，自愿放弃社保协议无效的新规进一步保障了你的法定劳动权益",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利好",
-     "strength": 1,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "11月1日起“自愿放弃社保”协议属于无效协议（依据0-0）",
-      "direct": "规范了企业社保缴纳的法律合规底线",
-      "intermediate": "提升了劳动者社保参保的法定强制力与保障度",
-      "user_effect": "你的法定社保缴纳权益得到更明确的法律保障"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "高"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-01T02:17:55.655Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261101-ymjff",
-   "created_at": "2026-11-01T02:17:55.655Z",
-   "source": "auto",
-   "title": "自然人增值税代扣代缴机制11月1日施行",
-   "url": "https://finance.sina.com.cn/roll/2026-10-31/doc-inixavkw1736730.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-10-31",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国首次引入的自然人增值税代扣代缴机制于11月1日正式施行，部分个人收入将由单位代扣代缴增值税。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-10-31/doc-inixavkw1736730.shtml",
-       "publisher": "一财网",
-       "published_at": "2026-10-31",
-       "stance": "支持",
-       "note": "明天起这些个人收入将由单位代缴增值税",
-       "ref": "N170"
-      }
-     ]
-    }
-   ],
-   "status": "undetermined",
-   "one_liner": "增值税代扣代缴新规实施，因缺少你的非薪金收入数据暂无法评估影响",
-   "undetermined": {
-    "reason": "缺乏你是否有兼职劳务、独立咨询等非薪金类应税收入的数据，无法判断是否触发单位代扣代缴增值税",
-    "missing": "你的收入结构及是否有非薪金应税收入"
-   },
-   "relevance": 1,
-   "relevance_reason": "你作为公司员工，增值税代扣代缴新规是否涉及你取决于你是否有薪金以外的独立服务收入",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.6-flash",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-01T02:17:55.655Z"
    },
    "search_sources": []
   }
