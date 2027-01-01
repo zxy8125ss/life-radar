@@ -1,6 +1,598 @@
 {
- "updated_at": "2026-12-31T03:46:27.028Z",
+ "updated_at": "2027-01-01T04:08:50.219Z",
  "items": [
+  {
+   "id": "d20270101-1vn0v",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "后续：国际油价年末大涨WTI超80美元",
+   "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkharus0072993.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2026年最后一个交易日国际原油价格显著大涨，WTI 2月原油期货收于每桶80.87美元，布伦特2月原油期货收于每桶90.33美元。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkharus0072993.shtml",
+       "publisher": "新华社",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "国际油价31日显著上涨",
+       "ref": "N124"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【国际油价31日显著上涨】截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格上涨4.51美元，收于每桶80.87美元",
+       "ref": "N142"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收报80.87美元/桶。NYMEX 2月天然气期货收报2.6890美元/百万英热单位。NYMEX 1",
+       "ref": "N154"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3224503",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，主力合约12月份累计下跌超0.67%、四季度",
+       "ref": "N155"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "WTI原油期货2026年全年累计上涨超过42.07%，创下2021年以来的最大年度涨幅。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9975558.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "地缘火药桶再度引爆，国际油价创五年最大年度涨幅，美伊对抗与红海雷区或成2027年最大黑天鹅",
+       "ref": "N21"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3224503",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "WTI 2月原油期货收涨4.51美元，涨幅5.91%，报80.87美元/桶，主力合约12月份累计下跌超0.67%、四季度",
+       "ref": "N155"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际油价年末大涨，你后续长途出行的加油成本可能增加",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你开混动车且周末常长途前往常德，国际油价大涨预示国内油价上调压力，将增加你的后续加油成本。",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "2026年最后一个交易日国际原油价格显著大涨，WTI突破80美元/桶（idx 0）",
+      "direct": "国内成品油下一轮调价周期将面临上调压力",
+      "intermediate": "国内加油站汽油零售价格存在随之上调可能",
+      "user_effect": "你驾驶混动车且周末频繁长途往返常德，后续燃油支出成本有所增加"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270101-oonce",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "元旦假期全国寒潮及大风双预警持续",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758357.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中央气象台2027年1月1日06时继续发布寒潮蓝色预警和大风预警，预计南方大部迎明显降温，部分地区气温下降6℃～8℃。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758357.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧",
+       "ref": "N35"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3224552",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "中央气象台1月1日06时发布寒潮蓝色预警：受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏",
+       "ref": "N97"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【寒潮+大风双预警，部分地区风力可达9级】中央气象台1月1日06时发布寒潮蓝色预警：受寒潮影响，预计，2027年1月1日",
+       "ref": "N99"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkharun8604073.shtml",
+       "publisher": "央视",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "寒潮+大风双预警 部分地区风力可达9级",
+       "ref": "N117"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "元旦假期期间，我国中东部大部地区以晴朗干燥天气为主，局地风力可达9级。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758357.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧",
+       "ref": "N35"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【寒潮+大风双预警，部分地区风力可达9级】中央气象台1月1日06时发布寒潮蓝色预警：受寒潮影响，预计，2027年1月1日",
+       "ref": "N99"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkharun8604073.shtml",
+       "publisher": "央视",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "寒潮+大风双预警 部分地区风力可达9级",
+       "ref": "N117"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "元旦假期南方大部迎寒潮大风，你周末钓鱼长途出行需防寒防风",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "元旦假期南方迎寒潮降温和大风天气，影响你从长沙前往常德钓鱼的行程与户外体验。",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "中央气象台发布寒潮蓝色预警，预计南方大部降温6℃～8℃并伴有大风（idx 0）",
+      "direct": "湖南长沙及常德等地区在元旦假期迎来气温骤降和大风天气",
+      "intermediate": "长途驾车行程受强风降温影响且户外水域钓鱼体感气温骤降",
+      "user_effect": "你周末前往常德澧县和石门钓鱼的行车体验与户外钓鱼舒适度受到影响"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270101-38d2m",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "《中华人民共和国医疗保障法》今起施行",
+   "url": "https://wallstreetcn.com/livenews/3224564",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "我国医保领域的首部基础性、综合性法律《中华人民共和国医疗保障法》于2027年1月1日起正式施行。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3224564",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明",
+       "ref": "N58"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【医疗保障法今天正式施行】今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有",
+       "ref": "N62"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
+       "ref": "N66"
+      },
+      {
+       "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhawan4364478.shtml",
+       "publisher": "澎湃新闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "《医疗保障法》今起正式施行，影响多大？",
+       "ref": "N89"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该法明确了公民依法参加基本医疗保险的权利和义务，并为长期护理保险制度提供了法律支撑。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3224564",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明",
+       "ref": "N58"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【医疗保障法今天正式施行】今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有",
+       "ref": "N62"
+      },
+      {
+       "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
+       "ref": "N66"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "医疗保障法今起施行，为已婚家庭医保权益提供法治保障",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "医疗保障法施行完善了医保与长护险权益，你作为已婚家庭成员可作了解。",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270101-rbpi7",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "《涉企收费违法行为处理办法》今起施行",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "我国首部系统规范涉企收费违法行为的部门规章《涉企收费违法行为处理办法》于2027年1月1日起正式施行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【经济日报：绷紧依法收费这根弦，管住向企业乱伸手的冲动】2027年1月1日，《涉企收费违法行为处理办法》（以下简称《办法",
+       "ref": "N106"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该办法通过列清单、划红线等方式，旨在治理向企业乱收费、乱伸手的沉疴。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【经济日报：绷紧依法收费这根弦，管住向企业乱伸手的冲动】2027年1月1日，《涉企收费违法行为处理办法》（以下简称《办法",
+       "ref": "N106"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "涉企收费处理办法施行，有利于优化企业合规运营环境",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "涉企收费处理办法施行旨在规范企业收费，作为公司运营管理人员了解即可。",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270101-mh4ol",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "证监会发布《证券市场先行赔付指导意见》",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758203.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2026-12-31",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "中国证监会于2026年12月31日发布《证券市场先行赔付指导意见》，自公布之日起施行。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758203.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-31",
+       "stance": "支持",
+       "note": "中国推动证券市场先行赔付活动便捷、高效、规范实施",
+       "ref": "N264"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "该指导意见旨在推动我国证券市场先行赔付活动更加便捷、高效和规范地实施。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758203.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2026-12-31",
+       "stance": "支持",
+       "note": "中国推动证券市场先行赔付活动便捷、高效、规范实施",
+       "ref": "N264"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "证券市场先行赔付意见发布，完善资本市场投资者保护",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "证券市场先行赔付指导意见发布，规范了投资者维权救济，了解即可。",
+   "profile_refs": [],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270101-z3tco",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "湖北宜来高速公路全线贯通运营",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "湖北宜来高速宜昌段于2027年1月1日零时正式通车运营，标志着全程187.7公里的宜来高速全线贯通。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "湖北宜来高速宜昌段通车",
+       "ref": "N15"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【湖北宜来高速全线通车 便利沿线30万群众出行】12月31日24时，宜（都）来（凤）高速宜昌段正式通车，宜来高速实现全线",
+       "ref": "N28"
+      }
+     ]
+    },
+    {
+     "idx": 1,
+     "text": "全线贯通后，宜昌至恩施的车程由3个多小时缩短至约1.5小时。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "湖北宜来高速宜昌段通车",
+       "ref": "N15"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "湖北宜来高速全线通车，对你往返常德的路线无直接影响",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "湖北宜来高速全线通车缩短宜昌至恩施车程，与你往返常德的常态路线无关。",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270101-kcvbg",
+   "created_at": "2027-01-01T04:08:50.204Z",
+   "source": "auto",
+   "title": "全国医务人员摄影大展在长沙启幕",
+   "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "“我遇见最美的光”第十一届全国医务人员摄影大展于2026年12月31日在湖南长沙启幕。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "第十一届全国医务人员摄影大展在湘启幕",
+       "ref": "N27"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "全国医务人员摄影展在长沙启幕，了解即可",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "全国医务人员摄影展虽在长沙启幕，但为特定行业主题展览，知道即可。",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-01T04:08:50.204Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20261231-nizda",
    "created_at": "2026-12-31T03:46:27.002Z",
@@ -41758,416 +42350,6 @@
    "profile_refs": [
     "occupation"
    ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-054ek",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "ChatGPT搜索查询量已达谷歌20%",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "OpenAI高管证实，ChatGPT上的搜索类查询量已达到谷歌搜索查询量的20%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【OpenAI高管称ChatGPT搜索量已达到谷歌的20%】OpenAI挑战谷歌搜索现已“初见成效”。ChatGPT消费",
-       "ref": "N6"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "ChatGPT搜索查询量达谷歌20%，AI搜索生态正在快速发展",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身处互联网与企业运营相关行业，了解AI搜索渗透率有助于洞察行业变化",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-b4755",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "十五五时期我国拟新建2.1万公里高速",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家发改委宣布，“十五五”时期我国将新建约2.1万公里高速公路。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【国家发改委：“十五五”时期我国将新建约2.1万公里高速公路】国家发展改革委11月4日表示，“十五五”时期，我国将新建约",
-       "ref": "N16"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "建设重点包括加快沿江高速公路及都市圈环线建设，推动京港澳等高速公路扩能。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【国家发改委：“十五五”时期我国将新建约2.1万公里高速公路】国家发展改革委11月4日表示，“十五五”时期，我国将新建约",
-       "ref": "N16"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "十五五期间我国拟新建高速公路2.1万公里，未来长途出行基建将不断完善",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常跑常德澧县、石门等地，了解远期高速路网规划可以知晓未来长途出行变化",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-0vjys",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "预计十五五末社零总额达60万亿元",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "国家发改委预计到“十五五”末，我国社会消费品零售总额将提升至60万亿元左右。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【国家发改委：预计到“十五五”末，我国社会消费品零售总额达到60万亿元左右】11月4日，国家发展改革委召开奋进“十五五”",
-       "ref": "N21"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "预计十五五末社零总额达60万亿元，内需消费市场规模将持续扩容",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你从事业务单元管理与运营工作，了解宏观消费远期规模有助于把握整体行业大盘走势",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-dugvn",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "10月 RatingDog 服务业PMI为50.8",
-   "url": "https://wallstreetcn.com/livenews/3193707",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年10月 RatingDog 中国服务业PMI为50.8，较前值51.6有所回落。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "中国10月RatingDog服务业PMI 50.8，前值 51.6。中国10月RatingDog综合PMI 52，前值 ",
-       "ref": "N63"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "2026年10月 RatingDog 中国综合PMI录得52.0，前值为52.4。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "中国10月RatingDog服务业PMI 50.8，前值 51.6。中国10月RatingDog综合PMI 52，前值 ",
-       "ref": "N63"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3193707",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "中国10月RatingDog综合PMI 52，前值 52.4。",
-       "ref": "N64"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "10月中国服务业PMI小幅回落至50.8，经济景气度保持扩张但边际放缓",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身处企业运营管理岗位，服务业景气度数据可作为行业经营环境参考",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-wkmpy",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "惠誉称服务业重复流程AI替代风险最高",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "惠誉评级指出，服务业中的重复性工作流程面临的人工智能（AI）替代风险最高。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "惠誉评级：服务业的重复性工作流程导致人工智能替代风险最高。",
-       "ref": "N248"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "惠誉称服务业重复流程AI替代风险最高，对你的职业发展具有一定警示意义",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你从事公司运营管理与流程改进工作，重复性流程面临的AI替代风险直接关乎你的职业竞争力",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [
-    {
-     "dimension": "工作与行业",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "半年以上",
-     "path": {
-      "fact": "服务业中的重复性工作流程面临的人工智能替代风险最高",
-      "direct": "企业为了降本增效会加速用AI替代传统的标准化、重复性运营和流程改进工作",
-      "intermediate": "管理岗中单纯依赖流程复述和常规执行的岗位需求收缩",
-      "user_effect": "你作为运营管理人员，其常规流程改进工作面临来自AI技术的专业替代压力"
-     },
-     "based_on": [
-      0
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-rlr1u",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "公安部公布8起涉农非法集资典型案例",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-04/10725753.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "公安部经侦局公布8起涉农领域非法集资犯罪典型案例。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/11-04/10725753.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "公安部经侦局公布8起涉农领域非法集资犯罪典型案例",
-       "ref": "N77"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "警方重点严厉打击假借“乡村振兴”“助农惠农”“认养代种”及“云养经济”名义实施的非法集资。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/11-04/10725753.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "公安部经侦局公布8起涉农领域非法集资犯罪典型案例",
-       "ref": "N77"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "公安部公布涉农非法集资典型案例，提醒防范打着助农旗号的金融骗局",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你周末常去农村及乡镇地区钓鱼，知晓此类涉农诈骗案例有助于增强防范意识",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-mtmub",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "股票ETF单日净流入838亿元创近期新高",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "11月3日股票ETF净流入837.59亿元，创下自2024年“924行情”以来的单日第三高水平。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【股票ETF昨日净流入838亿元 924行情以来第三高】成交额大幅放量后，Wind数据显示，昨日（11月3日）股票ETF",
-       "ref": "N52"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "股票ETF单日净流入超837亿元创近期新高，市场资金面交投活跃",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为普通投资者可关注资金流向变化，了解市场情绪的阶段性波动",
-   "profile_refs": [],
    "impacts": [],
    "action": null,
    "validation_notes": [],
