@@ -1,6 +1,684 @@
 {
- "updated_at": "2027-01-01T04:08:50.219Z",
+ "updated_at": "2027-01-02T03:32:52.874Z",
  "items": [
+  {
+   "id": "d20270102-p610d",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "美以空袭伊朗致国际油价暗盘飙升",
+   "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfmri9248962.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-02",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "由于美以对伊朗多地发动空袭及中东局势升级，国际原油暗盘大幅飙升，纽约原油暗盘一度大涨超8%至87.3美元/桶，布伦特原油暗盘涨超6%至95.62美元/桶。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfmri9248962.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "国际油价，暗盘继续狂飙：美油一度涨超8%，报87.3美元/桶，布油涨超6%，报95.62美元/桶",
+       "ref": "N5"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "【国际油价暗盘持续飙升 WTI原油一度涨超8%】国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.",
+       "ref": "N10"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfmrp4864436.shtml",
+       "publisher": "21世纪经济报道",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹",
+       "ref": "N19"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "【分析师警告：打击伊朗或将推高原油与汽油价格】能源分析师表示，美以对伊朗发动大规模打击，有可能引发油价、汽油价格再度飙升",
+       "ref": "N22"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkheyzn3769189.shtml",
+       "publisher": "券商中国",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "刚刚，美伊战事升级！国际油价大幅飙升",
+       "ref": "N67"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "国际原油暗盘大涨，你周末前往常德钓鱼的驾车加油开支可能增加",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你驾驶混动车且周末经常远途前往常德钓鱼，油价飙升可能增加你的出行燃油成本",
+   "profile_refs": [
+    "vehicle_type",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "用车与油价",
+     "direction": "利空",
+     "strength": 1,
+     "horizon": "1-3个月",
+     "path": {
+      "fact": "美以空袭伊朗导致国际原油暗盘大幅飙升超6%-8%（依据idx 0声明0）",
+      "direct": "国内成品油调价周期的原油变化率面临上升压力",
+      "intermediate": "国内加油站汽油零售价格可能随之上调",
+      "user_effect": "你驾驶混动车前往常德钓鱼的长途加油费用将小幅增加"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-lgd0x",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "个人消费贷财政贴息政策实施细则落地",
+   "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-02",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "自2027年1月1日起，居民申请个人消费贷款和信用卡分期业务，符合条件的消费可享受最长1年的财政贴息，贴息比例为年化1个百分点，工商银行、农业银行、中国银行等多家银行已出台实施细则。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+       "ref": "N34"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "消费贷与信用卡分期获贴息1个百分点，可降低你家庭大额消费分期成本",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚建立家庭，若近期有大额家庭消费或分期计划，该政策可降低融资利息支出",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "个人消费贷及信用卡分期符合条件可享1年期1个百分点的财政贴息（依据idx 1声明0）",
+      "direct": "个人消费融资年化利率下降1个百分点",
+      "intermediate": "办理消费贷款或分期付款的利息支出减少",
+      "user_effect": "若你办理符合条件的家庭大额消费分期，可节省对应贴息金额"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-mx1fo",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "百万抗癌针CAR-T医保直接结算落地",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-02",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2027年1月1日起，新版国家基本医保药品目录正式落地实施，曾经百万元级的CAR-T“抗癌针”首次纳入医保并实现直接结算，患者总体治疗负担降低90%左右。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+       "publisher": "中国新闻网",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+       "ref": "N70"
+      },
+      {
+       "url": "https://wallstreetcn.com/livenews/3224633",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "作为新版医保目录最受关注的创新疗法之一，CAR‑T（嵌合抗原受体T细胞）治疗药品也首次被纳入国家基本医保。今天（1月1日",
+       "ref": "N144"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【患者总体治疗负担降90%左右 百万“抗癌针”医保支付今起落地】作为新版医保目录最受关注的创新疗法之一，CAR‑T（嵌合",
+       "ref": "N146"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【107种创新药今起迎降价 部分药品降价超六成】对于医院药学部来说，每年的跨年夜往往是最忙碌的时刻。 中山大学附属第一医",
+       "ref": "N276"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/med/2027-01-01/doc-inkhcakq0575791.shtml",
+       "publisher": "新华社",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "告别百万元定价！“抗癌针”医保支付新标准落地实施",
+       "ref": "N283"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "CAR-T抗癌针纳入医保直接结算且降价90%，提升了你家庭重疾保障防线",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚组建家庭，重大抗癌药纳入医保能有效降低极端大病对你家庭财务的冲击风险",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "曾经百万级的CAR-T抗癌针首次纳入医保直接结算且患者负担降低约90%（依据idx 4声明0）",
+      "direct": "重疾治疗中的高额自费药费用大幅下降",
+      "intermediate": "家庭因重疾招致灾难性医疗支出的风险降低",
+      "user_effect": "为你及家庭提供了更有力的医疗安全兜底"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-7drjh",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "依柯胰岛素等107种创新药降价进医保",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2027年1月1日起，诺和诺德基础胰岛素周制剂依柯胰岛素医保续约并扩展至2型糖尿病患者，价格降幅近40%；同时比奇珠单抗、米吉珠单抗等107种创新药也正式进入医保支付阶段。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【米吉珠单抗纳入新版医保目录】1月1日，新版国家医保药品目录今日起实施，礼来旗下药物米吉珠单抗（商品名：安妥来利、安妥来",
+       "ref": "N233"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【依柯胰岛素医保续约支付范围扩展为2型糖尿病患者，价格降幅近40%】2027年1月1日起，新版国家医保目录正式实施。其中",
+       "ref": "N251"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【比奇珠单抗进入医保支付阶段】2027年1月1日起，新版国家医保目录正式实施。由优时比自主研发，博锐生物进行在华商业推广",
+       "ref": "N252"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【107种创新药今起迎降价 部分药品降价超六成】对于医院药学部来说，每年的跨年夜往往是最忙碌的时刻。 中山大学附属第一医",
+       "ref": "N276"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "107种创新药降价进医保，为你及家庭提供了更低成本的慢性病用药选择",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你已婚组建家庭，了解创新药降价进医保信息有助于改善家庭成员慢性病用药的开支计划",
+   "profile_refs": [
+    "family"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "依柯胰岛素等107种创新药降价近40%并进入医保支付（依据idx 5声明0）",
+      "direct": "相关创新药药品零售价格与自费比例明显下降",
+      "intermediate": "常见慢性病及特定疾病用药费用降低",
+      "user_effect": "若家庭成员有相关用药需求，可直接减轻日常购药的医疗支出负担"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-80pmr",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "跨年寒潮趋于结束4日将有冷空气补充",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "跨年寒潮影响趋于结束，2027年1月2日至3日我国大部地区将迎来短暂升温；4日至6日将有新一轮冷空气影响我国，部分地区降温将超过8℃，未来7天全国大部降水稀少。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【寒潮影响趋于结束，还有冷空气和强降雪吗？】跨年寒潮影响将趋于结束，明后天，我国大部地区将迎来短暂的升温。4日至6日还有",
+       "ref": "N160"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "今明两天回暖但4日起冷空气带来超8℃降温，影响你周末钓鱼与防寒保暖",
+   "undetermined": null,
+   "relevance": 2,
+   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，今明升温适合户外活动，但下周初强降温需防范体感变化",
+   "profile_refs": [
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "1月2日至3日升温，4日至6日新一轮冷空气将使部分地区降温超8℃（依据idx 6声明0）",
+      "direct": "本周末天气短暂回暖，下周一开启大幅降温",
+      "intermediate": "常德等户外钓鱼水域气温与体感急剧转变",
+      "user_effect": "你本周末出游钓鱼体感适宜，但下周出外需及时增添衣物防寒"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-fdpyn",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "元旦假期首日湖南接待游客超760万人",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "2027年1月1日（元旦假期首日），湖南全省文旅市场当日共接待游客760.49万人次，其中本省游客为676.38万人次（占比88%），外省游客为84.11万人次（占比11.06%）。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "【元旦假期首日，湖南接待游客760.49万人次】据湖南日报，1月1日晚，湖南省文旅厅公布假期第一天全省文旅市场数据：全省",
+       "ref": "N29"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "元旦首日湖南接待游客超760万人，你常住长沙市内及周边出行可能较拥挤",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙，假期全省游客激增可能影响你所在城市的交通拥堵状况与周边消费体验",
+   "profile_refs": [
+    "city"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "1周内",
+     "path": {
+      "fact": "元旦首日湖南共接待游客760.49万人次，其中本省游客占比88%（依据idx 7声明0）",
+      "direct": "省内短途游及主要城市商圈、景区人流量显著上升",
+      "intermediate": "长沙市内道路交通及公共场所拥挤度增加",
+      "user_effect": "你在假期期间市内出行或消费可能遇到较长时间排队与拥堵"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-5yscu",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "铁路12306系统优化候补购票功能",
+   "url": "",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": null,
+   "claims": [
+    {
+     "idx": 0,
+     "text": "铁路12306系统近期优化了候补购票功能，新增了“接受夜间兑现和通知”自主选项、“关联候补订单”及“预填信息转候补”功能，并调整了候补订单的“车次+日期”组合数量。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【 铁路12306优化候补购票功能】 近期，铁路12306系统优化了候补购票功能，新增“接受夜间兑现和通知”自主选项和“",
+       "ref": "N270"
+      },
+      {
+       "url": "",
+       "publisher": "新浪财经",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "【12306新增接受夜间兑现功能】记者从中国铁路12306技术中心（以下简称“12306技术中心”）获悉，近期，铁路12",
+       "ref": "N274"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "12306优化候补购票功能，为你未来乘坐高铁远途出行提供了更高购票成功率",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙且周末常有远途出行习惯，候补购票功能优化能提升你公共交通出行的购票效率",
+   "profile_refs": [
+    "city",
+    "long_trip"
+   ],
+   "impacts": [
+    {
+     "dimension": "物价与家庭消费",
+     "direction": "利好",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "12306新增夜间兑现、关联订单及预填转候补等优化功能（依据idx 8声明0）",
+      "direct": "铁路候补购票兑现率与下单便捷度提升",
+      "intermediate": "热门时段铁路票务索取成功率增加",
+      "user_effect": "若你未来选择乘坐高铁远途出行，能够更高效地买到车票"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "高"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-ebnsd",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "OpenAI回应ChatGPT桌面端上传代码漏洞",
+   "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-02",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "针对安全机构发现ChatGPT桌面端在用户仅发送“hi”时即上传电脑中未保存本地代码改动的问题，OpenAI回应称该现象系程序错误导致，相关数据已存储但未被使用，目前正分批删除。",
+     "kind": "事实",
+     "level": "A",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml",
+       "publisher": "环球市场播报",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "私自上传用户未提交代码？OpenAI回应",
+       "ref": "N41"
+      },
+      {
+       "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffim9317284.shtml",
+       "publisher": "市场资讯",
+       "published_at": "2027-01-02",
+       "stance": "支持",
+       "note": "OpenAI回应“打包上传用户隐私数据”：系程序错误，已存储但未使用，正分批删除",
+       "ref": "N42"
+      }
+     ]
+    }
+   ],
+   "status": "undetermined",
+   "one_liner": "OpenAI回应桌面端自动上传代码漏洞，因缺少你是否使用该工具信息暂不判断",
+   "undetermined": {
+    "reason": "你从事运营管理与流程改进工作可能涉及自动化脚本或流程代码，但无法确定你是否在办公电脑上安装使用 ChatGPT 桌面端",
+    "missing": "你日常工作是否使用 ChatGPT 桌面客户端，以及是否包含未保存的本地代码或敏感项目脚本"
+   },
+   "relevance": 1,
+   "relevance_reason": "你从事公司运营管理与流程改进工作，若在日常工作中使用 ChatGPT 桌面端处理项目代码或脚本可能涉及数据安全",
+   "profile_refs": [
+    "occupation"
+   ],
+   "impacts": [],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
+  {
+   "id": "d20270102-z31uz",
+   "created_at": "2027-01-02T03:32:52.860Z",
+   "source": "auto",
+   "title": "国家统计局今年继续开展全国劳动力调查",
+   "url": "https://wallstreetcn.com/livenews/3224567",
+   "raw_text": "",
+   "source_type": "新闻报道",
+   "published_at": "2027-01-01",
+   "claims": [
+    {
+     "idx": 0,
+     "text": "国家统计局发布公告，为真实准确监测和反映我国就业状况，今年将继续在全国31个省（自治区、直辖市）的城镇和乡村组织开展劳动力调查。",
+     "kind": "事实",
+     "level": "B",
+     "note": "",
+     "evidence": [
+      {
+       "url": "https://wallstreetcn.com/livenews/3224567",
+       "publisher": "华尔街见闻",
+       "published_at": "2027-01-01",
+       "stance": "支持",
+       "note": "国家统计局发布公告，为真实准确地监测和反映我国的就业状况，为党和政府制定就业政策、完善就业服务、保障和改善民生提供基础依",
+       "ref": "N293"
+      }
+     ]
+    }
+   ],
+   "status": "ok",
+   "one_liner": "全国劳动力调查继续开展，你作为长沙城镇在职员工有概率入户配合抽样",
+   "undetermined": null,
+   "relevance": 1,
+   "relevance_reason": "你常住长沙且在公司担任运营管理岗位，作为城镇常住人口有概率抽中配合劳动力调查",
+   "profile_refs": [
+    "city",
+    "occupation"
+   ],
+   "impacts": [
+    {
+     "dimension": "工作与行业",
+     "direction": "中性",
+     "strength": 1,
+     "horizon": "半年以上",
+     "path": {
+      "fact": "国家统计局今年在全国城镇和乡村开展劳动力调查（依据idx 11声明0）",
+      "direct": "统计部门抽取部分社区和家庭进行例行现场调查",
+      "intermediate": "被抽中的城镇居民需配合如实填报就业状况",
+      "user_effect": "若你居住社区被抽中，需抽出短暂时间配合统计人员完成问卷"
+     },
+     "based_on": [
+      0
+     ],
+     "confidence": "中"
+    }
+   ],
+   "action": null,
+   "validation_notes": [],
+   "trace": {
+    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
+    "analyze_model": "gemini-3.6-flash",
+    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
+    "profile_version": 1,
+    "analysis_time": "2027-01-02T03:32:52.860Z"
+   },
+   "search_sources": []
+  },
   {
    "id": "d20270101-1vn0v",
    "created_at": "2027-01-01T04:08:50.204Z",
@@ -41672,693 +42350,6 @@
     "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
     "profile_version": 1,
     "analysis_time": "2026-11-05T03:34:01.138Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261105-wv9dy",
-   "created_at": "2026-11-05T03:34:01.138Z",
-   "source": "auto",
-   "title": "第十届国际调解高峰论坛在长沙举办",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-04/10726260.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "第十届国际调解高峰论坛于11月4日在长沙举行，中外法律界、调解界及企业界代表共同研讨商事调解发展之道。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/gn/2026/11-04/10726260.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "第十届国际调解高峰论坛在长沙举行",
-       "ref": "N310"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "第十届国际调解高峰论坛在长沙举办，展示了本地商事法律服务的发展",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你在长沙常住，该国际性论坛在当地举办是你了解行业法治环境的一个窗口",
-   "profile_refs": [
-    "city"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-05T03:34:01.138Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261105-9hbzj",
-   "created_at": "2026-11-05T03:34:01.138Z",
-   "source": "auto",
-   "title": "央行开展3000亿元买断式逆回购",
-   "url": "https://finance.sina.com.cn/roll/2026-11-05/doc-inixrumy8899350.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-05",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行于11月5日开展3000亿元3个月期（91天）买断式逆回购操作，到期日为2027年2月4日。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-11-05/doc-inixrumy8899350.shtml",
-       "publisher": "市场资讯",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "央行11月5日开展3000亿元3个月期买断式逆回购，净回笼2000亿元",
-       "ref": "N103"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "【央行将开展3000亿元买断式逆回购操作】11月4日，中国人民银行发布公告称，将在5日以固定数量、利率招标、多重价位中标",
-       "ref": "N175"
-      },
-      {
-       "url": "https://finance.sina.com.cn/jjxw/2026-11-05/doc-inixrqea8960742.shtml",
-       "publisher": "证券日报",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "央行缩量续做3个月期买断式逆回购",
-       "ref": "N183"
-      },
-      {
-       "url": "https://finance.sina.com.cn/roll/2026-11-05/doc-inixrcqs6516562.shtml",
-       "publisher": "上海证券报",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "3个月期买断式逆回购缩量续作",
-       "ref": "N240"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行开展3000亿元买断式逆回购，释放流动性以维护市场资金面平稳",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "央行货币政策操作会影响整体市场利率，与你的家庭理财和资产配置相关",
-   "profile_refs": [
-    "family"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-05T03:34:01.138Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261105-sjfzp",
-   "created_at": "2026-11-05T03:34:01.138Z",
-   "source": "auto",
-   "title": "前三季度中国新能源车占全球份额63%",
-   "url": "",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": null,
-   "claims": [
-    {
-     "idx": 0,
-     "text": "乘联会崔东树表示，2026年1至9月中国新能源乘用车占世界市场的份额达到63%，其中7至9月达65.5%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "【崔东树：2026年1—9月中国新能源乘用车世界份额达到63% 2026年7—9月达到65.5%的较好水平】2026年1",
-       "ref": "N6"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "前三季度中国新能源车占全球份额过半，产业保持高速增长",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你驾驶混动汽车，了解新能源汽车的全球市场份额有助于你把握行业整体趋势",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-05T03:34:01.138Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261105-qu0k3",
-   "created_at": "2026-11-05T03:34:01.138Z",
-   "source": "auto",
-   "title": "行业预计2027年高端磷酸铁锂供给偏紧",
-   "url": "https://wallstreetcn.com/livenews/3194549",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-05",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "锂电上市公司在业绩会上表示，预计2027年高端磷酸铁锂电池正极材料仍将处于供应偏紧的状态。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "【高端磷酸铁锂供应偏紧 上市公司积极扩产】“综合来看，预计2027年高端磷酸铁锂仍将处于供应偏紧的状态。”11月2日，湖",
-       "ref": "N136"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3194549",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "“综合来看，预计2027年高端磷酸铁锂仍将处于供应偏紧的状态。”11月2日，湖南一家正极材料上市公司在三季度业绩说明会上",
-       "ref": "N153"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "随着储能市场需求增长及固态电池中试推进，锂电池行业竞争重心正从单纯规模扩张转向结构性增长。",
-     "kind": "观点",
-     "level": null,
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "【锂电企业业绩会释放趋势信号：储能市场增量明确 固态电池成必然方向】近日，锂电企业在三季报业绩会上释放多重趋势信号：储能",
-       "ref": "N138"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3194540",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-05",
-       "stance": "支持",
-       "note": "近日，锂电企业在三季报业绩会上释放多重趋势信号：储能市场增长预期确定性增强、固态电池中试稳步推进、高端产品供应偏紧……折",
-       "ref": "N171"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "行业预计高端磷酸铁锂2027年供给偏紧，反映出产业链结构性分化",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你拥有混动汽车，核心电池材料的供需状况与新能源车后市供应链发展相关",
-   "profile_refs": [
-    "vehicle_type"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-05T03:34:01.138Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-1cxih",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "南方持续阴雨局地有大雨",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725741.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "受两股冷空气接连影响，南方大范围阴雨持续，湖南、贵州、江西等地局地有中到大雨。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725741.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "冷空气侵袭北方 贵州湖南江西降雨较强",
-       "ref": "N96"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725739.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "两股冷空气接连影响我国 南方大范围阴雨持续",
-       "ref": "N98"
-      },
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725723.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "贵州湖南江西等地有中到大雨 冷空气将影响内蒙古和东北地区等地",
-       "ref": "N116"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "11月6日起新一轮降雨将接踵而至，降雨强度也将有所增强。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725739.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "两股冷空气接连影响我国 南方大范围阴雨持续",
-       "ref": "N98"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "南方多地将迎持续阴雨天气，你周末往返常德澧县及石门钓鱼出行时需注意湿滑路况",
-   "undetermined": null,
-   "relevance": 2,
-   "relevance_reason": "你周末常去常德澧县、石门一带钓鱼，南方大范围阴雨会对你的长途行车产生影响",
-   "profile_refs": [
-    "long_trip"
-   ],
-   "impacts": [
-    {
-     "dimension": "用车与油价",
-     "direction": "利空",
-     "strength": 2,
-     "horizon": "1周内",
-     "path": {
-      "fact": "湖南、贵州、江西等地局地有中到大雨并伴有新一轮降雨",
-      "direct": "高速及国道因雨雾天气导致视线变差、路面湿滑",
-      "intermediate": "行车阻力增加、突发拥堵概率上升以及湿滑路段事故风险增加",
-      "user_effect": "你周末长途驾车前往钓鱼地点的行车安全和通行效率受到干扰"
-     },
-     "based_on": [
-      0,
-      1
-     ],
-     "confidence": "中"
-    }
-   ],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-wl6rr",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "电子劳动合同与纸质合同具同等效力",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725743.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "劳动用工解答明确，企业与员工仅签署电子劳动合同而不签署纸质劳动合同属于合规行为。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725743.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "不签纸质劳动合同只签电子劳动合同可以吗？",
-       "ref": "N79"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "电子劳动合同与传统纸质劳动合同具有同等的法律效力。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://www.chinanews.com.cn/sh/2026/11-04/10725743.shtml",
-       "publisher": "中国新闻网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "不签纸质劳动合同只签电子劳动合同可以吗？",
-       "ref": "N79"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "劳动用工解答明确电子合同与纸质同等效力，知晓即可",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身为管理岗人员，了解电子劳动合同的合规性对你的日常业务团队管理有一定参考价值",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-pjh1w",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "央行下调股票回购增持再贷款利率",
-   "url": "https://finance.sina.com.cn/jryx/bank/2026-11-04/doc-inixprpa6202772.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "中国人民银行自2026年11月4日起，将股票回购增持再贷款利率下调0.25个百分点至1%。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/jryx/bank/2026-11-04/doc-inixprpa6202772.shtml",
-       "publisher": "金融一线",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "中国人民银行加力实施股票回购增持再贷款政策",
-       "ref": "N75"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "中国人民银行:下调股票回购增持再贷款利率0.25个百分点至1%。",
-       "ref": "N94"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3193675",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "为维护资本市场平稳运行，中国人民银行加力实施股票回购增持再贷款政策。 一、自2026年11月4日起，下调股票回购增持再贷",
-       "ref": "N95"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "股票回购增持再贷款的支持对象为21家全国性银行和5家系统重要性城商行，支持比例为100%。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3193675",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "为维护资本市场平稳运行，中国人民银行加力实施股票回购增持再贷款政策。 一、自2026年11月4日起，下调股票回购增持再贷",
-       "ref": "N95"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "央行下调股票回购增持再贷款利率，对大盘流动性有正面支持",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为普通投资者或可关注宏观政策对市场整体流动性的间接传导",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-wxtkw",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "多家上市银行存款付息率下降超30BP",
-   "url": "https://wallstreetcn.com/livenews/3193622",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "2026年上市银行三季报显示，兴业银行、平安银行等多家银行前三季度存款付息率呈现下降态势。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3193622",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "据中证报，上市银行2026年三季报披露已收官，兴业银行、平安银行等多家银行前三季度存款付息率呈现下降态势，不少银行下降3",
-       "ref": "N155"
-      },
-      {
-       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-04/doc-inixpexh6305649.shtml",
-       "publisher": "中国证券报-中证网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "存款付息率普降 银行“控息”迈向精细化",
-       "ref": "N192"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "部分上市银行存款付息率降幅超过30个基点，高息存款压降与长期存款结构优化持续推进。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3193622",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "据中证报，上市银行2026年三季报披露已收官，兴业银行、平安银行等多家银行前三季度存款付息率呈现下降态势，不少银行下降3",
-       "ref": "N155"
-      },
-      {
-       "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-11-04/doc-inixpexh6305649.shtml",
-       "publisher": "中国证券报-中证网",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "存款付息率普降 银行“控息”迈向精细化",
-       "ref": "N192"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "多家上市银行存款付息率下降，长期存款优化持续推进",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你作为普通储户，银行整体存款利率下行会影响你的闲置资金收益预期",
-   "profile_refs": [],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
-   },
-   "search_sources": []
-  },
-  {
-   "id": "d20261104-icd89",
-   "created_at": "2026-11-04T03:04:36.572Z",
-   "source": "auto",
-   "title": "后续：苹果iOS27.3测试版接入通义千问",
-   "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-04/doc-inixprpf8213040.shtml",
-   "raw_text": "",
-   "source_type": "新闻报道",
-   "published_at": "2026-11-04",
-   "claims": [
-    {
-     "idx": 0,
-     "text": "苹果iOS 27.3开发者测试版上线，国行Apple智能正式接入阿里通义千问。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://finance.sina.com.cn/money/fund/etf/2026-11-04/doc-inixprpf8213040.shtml",
-       "publisher": "新浪基金",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "重磅！苹果接入国产大模型——阿里通义千问！端侧AI受提振，科创人工智能ETF华宝（589520）资金关注度高！",
-       "ref": "N8"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【苹果智能Beta版上线，千问APP为Siri增强能力】11月4日凌晨，苹果智能随最新iOS开发者Beta版开放测试，用",
-       "ref": "N56"
-      },
-      {
-       "url": "https://finance.sina.com.cn/tech/mobile/n/n/2026-11-04/doc-inixpmfa9521221.shtml",
-       "publisher": "新浪数码",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "国行版Apple智能终于到来 这是一篇快速上手",
-       "ref": "N103"
-      }
-     ]
-    },
-    {
-     "idx": 1,
-     "text": "用户可在Siri、写作工具及视觉智能中直接调用通义千问的文本与图像理解、内容生成能力。",
-     "kind": "事实",
-     "level": "B",
-     "note": "",
-     "evidence": [
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "【苹果智能Beta版上线，千问APP为Siri增强能力】11月4日凌晨，苹果智能随最新iOS开发者Beta版开放测试，用",
-       "ref": "N56"
-      }
-     ]
-    },
-    {
-     "idx": 2,
-     "text": "苹果同步上线Siri Recap和Live Rewind等音频AI工具，并向开发者开放Siri AI预览。",
-     "kind": "事实",
-     "level": "A",
-     "note": "",
-     "evidence": [
-      {
-       "url": "https://wallstreetcn.com/livenews/3193541",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "苹果公司向所有开发者开放Siri AI预览。",
-       "ref": "N212"
-      },
-      {
-       "url": "",
-       "publisher": "新浪财经",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "苹果向所有开发者开放Siri人工智能预览版。",
-       "ref": "N213"
-      },
-      {
-       "url": "https://wallstreetcn.com/livenews/3193533",
-       "publisher": "华尔街见闻",
-       "published_at": "2026-11-04",
-       "stance": "支持",
-       "note": "苹果推出iOS 27.3和watchOS 27.3的首个开发者测试版，将“始终聆听”的AI工具等新功能投入广泛测试。新的",
-       "ref": "N229"
-      }
-     ]
-    }
-   ],
-   "status": "ok",
-   "one_liner": "国行苹果智能正式接入通义千问，终端AI功能进一步丰富",
-   "undetermined": null,
-   "relevance": 1,
-   "relevance_reason": "你身为运营管理人员，知晓主流AI工具在手机终端的落地进展有助于日常办公效率提升",
-   "profile_refs": [
-    "occupation"
-   ],
-   "impacts": [],
-   "action": null,
-   "validation_notes": [],
-   "trace": {
-    "verify_model": "gemini-3.6-flash（只引用抓取的新闻）",
-    "analyze_model": "gemini-3.5-flash-lite",
-    "prompt_version": "日更新闻源-v1.0 / 分析-v1.0",
-    "profile_version": 1,
-    "analysis_time": "2026-11-04T03:04:36.572Z"
    },
    "search_sources": []
   }
